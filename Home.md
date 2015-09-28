@@ -3,6 +3,7 @@ Welcome to the sw360portal wiki!
 ### Documentation
 
 1. For development, please see the [README.md](https://github.com/siemens/sw360/blob/master/README.md) file of the project first.
+1. Then check the pages on the right widget of pages. Not every page there has a link on this page!
 
 ### Setup and installation: vagrant-based
 
