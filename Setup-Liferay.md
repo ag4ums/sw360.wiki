@@ -72,13 +72,13 @@ This part describes how to setup a new liferay instance after you went through t
     1. The hash here means "t"
     1. The GID is called external Id in the thrift-based datamodel
 
-# Some notes and troubleshooting #
+### Some notes and troubleshooting
 
-### Liferay crashes at startup with exception: Dockbar
+#### Liferay crashes at startup with exception: Dockbar
 
 If the dockbar error occurs, the file named in the error log must be replaced with an original one, because it is corrupted. Note that this represents a bug of the Liferay 6.2 (search in your favorite search engine for dockbar liferay problem ...).
 
-### Strange behavior
+#### Strange behavior
 
 If the server has problems in terms of long running requests, maybe the memory setting is not allright, consider:
 
@@ -90,6 +90,6 @@ CATALINA_OPTS="$CATALINA_OPTS -Xms2048m -Xmx2048m
 
 if you run Java prior to 8.
 
-### Surfing to the main page shows blank page with exception message
+#### Surfing to the main page shows blank page with exception message
 
 If the "null pointer page" shows up (just a simple white page saying a null pointer exception occurred), remove the hsql folder inside the data folder from the liferay distro (shutdown before and restart after).
