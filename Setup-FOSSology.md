@@ -32,7 +32,7 @@ Note that ```sudo -i``` may not work in your environment, try ```sudo su sw360``
 
 ### On the sw360 server 
 
-here we need to edit the file [src]/backend/src/src-fossology/src/main/resources/fossology.properties
+Here we need to edit the file [src]/backend/src/src-fossology/src/main/resources/fossology.properties
 
 ```
 #!java
@@ -43,7 +43,7 @@ fossology.user = sw360
 fossology.key.file = /fossology.id_rsa
 fossology.key.pub.file = /fossology.id_rsa.pub
 ```
-Note the the paths are relative to the resources folder.
+Note the the paths are relative to the resources folder. In addition, the fossology user must be configured (note the user on the ubuntu server, but the user created in the fossology application: This setting is set in the script ```backend/src/src-fossology/src/main/resources/scripts/utilsSW360```.
 
 ### The w360 FossologyAdmin UI
 
