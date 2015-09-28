@@ -1,0 +1,73 @@
+### Configuration of sw360 and FOSSology
+
+To enable interaction between fossology and sw360 we need to prepare both sides.
+
+We need to create a key with 
+
+```
+#!bash
+
+ssh-keygen
+```
+and the public key should be put in the authorized_keys file, for simplicity we use the transparently mounted folder on the host machine of our vagrant deployment. The following snippet creates a user sw360, and copies the prepared authorized_keys file to the right location.
+
+### On the FOSSology server 
+
+```sh
+#!bash
+ssh vagrant@127.0.0.1 -p 2222
+sudo useradd -m sw360 -g fossy
+sudo -i sw360
+mkdir ~/.ssh
+chmod 700 ~/.ssh
+
+cp /vagrant/sw360ssh/authorized_keys ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+```
+
+Note that ```sudo -i``` may not work in your environment, try ```sudo su sw360``` instead.
+
+### On the sw360 server 
+
+here we need to edit the file [src]/backend/src/src-fossology/src/main/resources/fossology.properties
+
+```
+#!java
+
+fossology.host = 127.0.0.1
+fossology.port = 2222
+fossology.user = sw360
+fossology.key.file = /fossology.id_rsa
+fossology.key.pub.file = /fossology.id_rsa.pub
+```
+Note the the paths are relative to the resources folder.
+
+### The w360 FossologyAdmin UI
+
+here we can trust the finger print of the fossology server, after trusting it we copy the deployment scripts.
+They are placed in the folder 
+  [src[/backend/src/src-fossology/src/main/resources/scripts
+Here the password for the sw360 user is stored in the file 
+  utilsSW360
+we can change it here or, after copying to the server, change the password there.
+
+### Fossology Admin
+
+Add user sw360 (Read + Write ), passwd sw360 (or what is configured in the shell script utilsSW360)
+Add the user to the clearing team groups.
+
+### Troubleshooting
+
+In the sw360, there is an error?
+
+First of all, try to establish the connection manually by using the shell command ssh, may look like the follwing:
+
+```
+ssh sw360@your.fossology.server.com -p 2222 -i fossologyprivatekey.id_rsa
+```
+
+and check the outcome. In case, adjust the ```fossology.properties``` file with the corrected data. Any other things worth to check:
+
+* Are the access rights for the private key correct? (should be 600)
+* Is the fingerprint of the server accepted? Try to load the Admin / Fossology page to see and check in case.
+* Maybe the release does not have an all right attachment or there are two source files attachments? In such cases, also an "Error" will be shown, however, not revealing the entire information the user may change the attachment configuration of the release.
