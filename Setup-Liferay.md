@@ -1,0 +1,95 @@
+### Liferay administrator steps
+
+This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details.
+
+1. Login as administrator using the just setup password
+
+2. Go to
+     
+     Control Panel -> (Users) Password Policies -> Default Password Policy -> Actions -> Edit
+ 
+3. Then 
+
+     uncheck ```Change Required``` and then 
+     save
+
+4. Then we need to grant new users the right to see SW360
+
+     Control Panel -> Configuration -> Users(on the right) ->  Default User Associations
+
+     check ```Apply``` to Existing Users 
+     write in Sites: ```SW360 ```
+     save (on the right)
+
+5. Then we go to 
+
+    My Sites -> SW360
+
+6. Then we go to 
+
+    Site Administration
+
+7. and import the lar files from
+
+   ```
+   frontend/configuration/public_pages_sw360.lar
+   frontend/configuration/private_pages_sw360.lar
+   ```
+   for the respective pages. Please note that these provided *.lar files are for Liferay 6.2 GA3, not GA4 (fun!). If you run the GA4, you will need to add the portlets manually until the *.lar files are updated manually.
+
+8. We check on first page
+
+    Pages -> Change -> Delete Missing Pages
+
+    Application Configuration -> Choose Applications (leave all checked)
+
+    Permissions -> Permissions
+
+    Permissions -> Permissions Assigned to Roles
+
+    => Click Continue
+
+9. We check on second page of the import agent:
+
+     Update Data -> Mirror with overwriting
+
+     Authorship of the Content -> Use the Current User as Author
+
+10. If this was successful we can go to 
+    
+    Private Pages -> users
+    
+11. We can then import a csv file that looks like that
+     
+    ```
+     GivenName,Lastname,Email,Department,UserGroup,GID,isMale,PasswdHash
+     Johannes,Najjar,johannes.najjar@tngtech.com,TOP ORG CODE TEAM,USER,TNG0004,true,AAAAoAAB9ACem9mZj9zptlEjFSMEF5MdOSUzgyxFDmKDGQDK
+    ```
+
+   Note that
+
+    1. The GID must be unique
+    1. The hash here means "t"
+    1. The GID is called external Id in the thrift-based datamodel
+
+# Some notes and troubleshooting #
+
+### Liferay crashes at startup with exception: Dockbar
+
+If the dockbar error occurs, the file named in the error log must be replaced with an original one, because it is corrupted. Note that this represents a bug of the Liferay 6.2 (search in your favorite search engine for dockbar liferay problem ...).
+
+### Strange behavior
+
+If the server has problems in terms of long running requests, maybe the memory setting is not allright, consider:
+
+```
+CATALINA_OPTS="$CATALINA_OPTS -Xms2048m -Xmx2048m
+- -XX:NewSize=512m -XX:MaxNewSize=512m -XX:PermSize=512m
+- -XX:MaxPermSize=512m"
+```
+
+if you run Java prior to 8.
+
+### Surfing to the main page shows blank page with exception message
+
+If the "null pointer page" shows up (just a simple white page saying a null pointer exception occurred), remove the hsql folder inside the data folder from the liferay distro (shutdown before and restart after).
