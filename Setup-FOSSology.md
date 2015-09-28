@@ -10,7 +10,7 @@ We need to create a key with
 ssh-keygen
 ```
 and the public key should be put in the authorized_keys file, for simplicity we use the transparently mounted folder on the host machine of our vagrant deployment. The keys will be in the vagrant deployment ```/opt/apache-tomcat-7.0.X/webapps/fossology/WEB-INF/classes```
-note that you will need usually to create them there. If you deploy from source and would like to have packaged as part of the service (for whatever reason), the keys could be placed in ```backend/backend/src/src-fossology/src/main/resources```
+note that you will need usually to create them there. If you deploy from source and would like to have packaged as part of the service (for whatever reason), the keys could be placed in ```backend/backend/src/src-fossology/src/main/resources```.
 
 ### On the FOSSology server 
 
