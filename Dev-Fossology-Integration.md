@@ -44,6 +44,7 @@ File uploaded from SW360 are placed inside a folder with the same name as the gr
     In order to make the clearing decisions available a reuser needs to be scheduled from the Jobs menu. [ it could be possible to schedule the job from SW360: its user is member of all the groups; but it is not currently implemented since there is no cli interface for reuser yet ]
 * when the current status is requested using the Thrift method `Release getStatusInFossology(1: string releaseId, 2: string clearingTeam )` the newest status is fetched from FOSSology and it is stored in the map for the relative clearingTeam
 
-### notes
+### Notes
+
 * Releases have a ClearingState field, but this is ignored by the Thrift service and used only in the SW360 user interface. 
 * Projects link to Releases and the summary of their FOSSology status can be monitored. This is also ignored by the FOSSology Thrift service and handled by the Component service: the FOSSology service just updates the status of the Release objects.
