@@ -13,7 +13,7 @@ In order to install sw360 you would need the following prerequisites:
 * Vagrant
 * Presumeably a git client
 
-Getting the Software: the software itself will be fetched using the vagrant-based deplyoment. In order to prepare this, you would need to: 
+Getting the Software: the software itself will be fetched using the vagrant-based deployment. In order to prepare this, you would need to: 
 
 1. Please get first the virtual box VM,  [sw360-trusty.box](...)
 2. Add this box to your list of boxes in vagrant (see: [Vagrant documentation](http://docs.vagrantup.com/v2/boxes.html))
