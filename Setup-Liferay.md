@@ -35,7 +35,7 @@ This part describes how to setup a new liferay instance after you went through t
    frontend/configuration/public_pages.lar
    frontend/configuration/private_pages.lar
    ```
-   for the respective pages. Please note that these provided *.lar files are for Liferay 6.2 GA3, not GA4 (fun!). If you run the GA4, you will need to add the portlets manually until the *.lar files are updated manually.
+   for the respective pages. Please note that the provided *.lar files are for Liferay 6.2 GA5 only (fun!). If you run a different liferay version, you will need to add the portlets manually until the *.lar files are updated manually.
 
 8. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
     
@@ -63,7 +63,7 @@ This part describes how to setup a new liferay instance after you went through t
      
     ```
      GivenName,Lastname,Email,Department,UserGroup,GID,isMale,PasswdHash
-     Johannes,Najjar,johannes.najjar@tngtech.com,TOP ORG CODE TEAM,USER,TNG0004,true,AAAAoAAB9ACem9mZj9zptlEjFSMEF5MdOSUzgyxFDmKDGQDK
+     user last name, user first name, first.last@sw360.org,TOP ORG CODE TEAM,USER,SW360_0004,true,AAAAoAAB9ACem9mZj9zptlEjFSMEF5MdOSUzgyxFDmKDGQDK
     ```
 
    Note that
