@@ -37,10 +37,10 @@ This part describes how to setup a new liferay instance after you went through t
    ```
    for the respective pages. Please note that these provided *.lar files are for Liferay 6.2 GA3, not GA4 (fun!). If you run the GA4, you will need to add the portlets manually until the *.lar files are updated manually.
 
-8. We check on first page
-
-    Pages -> Change -> Delete Missing Pages
-
+8. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
+    
+    We check on first page
+    
     Application Configuration -> Choose Applications (leave all checked)
 
     Permissions -> Permissions
