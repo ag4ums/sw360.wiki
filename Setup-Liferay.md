@@ -32,8 +32,8 @@ This part describes how to setup a new liferay instance after you went through t
 7. and import the lar files from
 
    ```
-   frontend/configuration/public_pages_sw360.lar
-   frontend/configuration/private_pages_sw360.lar
+   frontend/configuration/public_pages.lar
+   frontend/configuration/private_pages.lar
    ```
    for the respective pages. Please note that these provided *.lar files are for Liferay 6.2 GA3, not GA4 (fun!). If you run the GA4, you will need to add the portlets manually until the *.lar files are updated manually.
 
