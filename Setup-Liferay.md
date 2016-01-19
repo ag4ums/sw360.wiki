@@ -35,7 +35,7 @@ This part describes how to setup a new liferay instance after you went through t
    frontend/configuration/public_pages.lar
    frontend/configuration/private_pages.lar
    ```
-   for the respective pages. Please note that the provided *.lar files are for Liferay 6.2 GA5 only (fun!). If you run a different liferay version, you will need to add the portlets manually until the *.lar files are updated manually.
+   for the respective pages, using the tabs ```Public Pages``` and ```Private Pages```. Please note that the provided *.lar files are for Liferay 6.2 GA5 only (fun!). If you run a different liferay version, you will need to add the portlets manually until the *.lar files are updated manually.
 
 8. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
     
