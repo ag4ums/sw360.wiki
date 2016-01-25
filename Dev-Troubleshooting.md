@@ -12,7 +12,7 @@ Before building the sw360portal with maven, ensure that the following components
 ### Development: problems using Eclipse?
 
 Please do not use Eclipse, because the integration of Apache Thrift is an open issue and we found no plugin for Eclipse to solve the shown compiler errors.
-Recommended is IntelliJ IDEA.
+Recommended is IntelliJ IDEA or NetBeans.
 
 ### Liferay: problems with displaying changes to page?
 
