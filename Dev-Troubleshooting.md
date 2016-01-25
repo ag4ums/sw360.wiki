@@ -1,5 +1,19 @@
 This page shall list small issues / tips when developing for sw360.
 
+### Development: problems building sw360portal with maven?
+
+Before building the sw360portal with maven, ensure that the following components are installed in the development environment:
+* A git client
+* Apache Maven 3.0.X
+* Apache Thrift 0.9.3
+* Java 1.8.X
+* CouchDB, at least 1.5 (only if the tests will be executed locally)
+
+### Development: problems using Eclipse?
+
+Please do not use Eclipse, because the integration of Apache Thrift is an open issue and we found no plugin for Eclipse to solve the shown compiler errors.
+Recommended is IntelliJ IDEA.
+
 ### Liferay: problems with displaying changes to page?
 
 When developing changes to a page and these changes do not show in browser - even after redeployment, then the internal liferay optimisation mechanisms may kick in. Try to add to the URL string the following key value parameters:
