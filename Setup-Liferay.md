@@ -1,6 +1,6 @@
 ### Liferay administrator steps
 
-This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details.
+This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details. If you have setup SW360 with vagrant, see the (vagrant repository)[https://github.com/siemens/sw360vagrant] for the admin account.
 
 1. Login as administrator using the just setup password
 
