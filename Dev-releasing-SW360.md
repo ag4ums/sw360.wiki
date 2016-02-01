@@ -17,6 +17,7 @@ Might not be necessary any more.
 <pre>
 $ mvn install
 </pre>
+or even better: use vagrant.
 
 ### 3. Create and push the tag
 <pre>
