@@ -31,5 +31,5 @@ $ git commit **/pom.xml -m "set version to <b>1.3.0-SNAPSHOT</b>"
 </pre>
 
 
-
+--
 ⁽¹⁾ based on: https://axelfontaine.com/blog/final-nail.html
