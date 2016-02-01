@@ -10,6 +10,9 @@ $ git commit **/pom.xml -m "set version to <b>1.2.0</b>"
 </pre>
 This will actually edit all pom.xml files and change the versions to **1.2.0**, i.e. remove the SNAPSHOT.
 
+### 1.a Update the lar-files
+Might not be necessary any more.
+
 ### 2. Test the project
 <pre>
 $ mvn install
