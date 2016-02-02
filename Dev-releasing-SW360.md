@@ -37,3 +37,12 @@ $ git commit **/pom.xml -m "set version to <b>1.3.0-SNAPSHOT</b>"
 
 --
 ⁽¹⁾ based on: https://axelfontaine.com/blog/final-nail.html
+
+# How to deploy/distribute binarys
+TODO
+
+# How to communicate the new release
+TODO
+
+# How to modify the github release page
+TODO
