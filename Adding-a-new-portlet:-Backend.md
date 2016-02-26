@@ -6,7 +6,7 @@ This explanation follows bottom up approach where we first add the backend metho
 
 1. Add methods to the thrift idl definition
 1. Add methods to the data handler interface
-1. Add implmentation
+1. Add implementation
 1. Add tests
 
 #### Thrift
@@ -40,7 +40,7 @@ public Map<String, List<String>> getDuplicateReleases() throws TException {
 The methods there are only a reference to the ComponentDatabaseHandler.java. 
 In the ComponentHandler we only assert that the input is correct. 
 Since we implement methods without parameters, there is nothing else for us to do.
-In the ComponentDatabaseHandler.java we acutally do some work and implement the methods
+In the ComponentDatabaseHandler.java we actually do some work and implement the methods
 
 ```    
 public Map<String, List<String>> getDuplicateComponents() {
