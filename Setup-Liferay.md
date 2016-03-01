@@ -21,15 +21,22 @@ This part describes how to setup a new liferay instance after you went through t
      write in Sites: ```SW360 ```
      save (on the right)
 
-5. Then we go to 
+5. Then, to deactivate self registration
 
-    My Sites -> SW360
+   Control Panel -> Authentication -> remove checkmarks for creating accounts by strangers
+   save (on the right)
+
+   Note, disabling self registration is required because the current Liferay self registration does not create accounts in the backend service. (hence using the importer is required)
 
 6. Then we go to 
 
+    My Sites -> SW360
+
+7. Then we go to 
+
     Site Administration
 
-7. and import the lar files from
+8. and import the lar files from
 
    ```
    frontend/configuration/public_pages.lar
@@ -37,7 +44,7 @@ This part describes how to setup a new liferay instance after you went through t
    ```
    for the respective pages, using the tabs ```Public Pages``` and ```Private Pages```. Please note that the provided *.lar files are for Liferay 6.2 GA5 only (fun!). If you run a different liferay version, you will need to add the portlets manually until the *.lar files are updated manually.
 
-8. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
+9. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
     
     We check on first page
     
@@ -49,17 +56,17 @@ This part describes how to setup a new liferay instance after you went through t
 
     => Click Continue
 
-9. We check on second page of the import agent:
+10. We check on second page of the import agent:
 
      Update Data -> Mirror with overwriting
 
      Authorship of the Content -> Use the Current User as Author
 
-10. If this was successful we can go to 
+11. If this was successful we can go to 
     
     Private Pages -> users
     
-11. We can then import a csv file that looks like that
+12. We can then import a csv file that looks like that
      
     ```
      GivenName,Lastname,Email,Department,UserGroup,GID,isMale,PasswdHash
