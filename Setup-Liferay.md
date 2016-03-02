@@ -30,13 +30,9 @@ This part describes how to setup a new liferay instance after you went through t
 
 6. Then we go to 
 
-    My Sites -> SW360
+    Admin -> Pages
 
-7. Then we go to 
-
-    Site Administration
-
-8. and import the lar files from
+7. and import the lar files from
 
    ```
    frontend/configuration/public_pages.lar
@@ -44,7 +40,7 @@ This part describes how to setup a new liferay instance after you went through t
    ```
    for the respective pages, using the tabs ```Public Pages``` and ```Private Pages```. Please note that the provided *.lar files are for Liferay 6.2 GA5 only (fun!). If you run a different liferay version, you will need to add the portlets manually until the *.lar files are updated manually.
 
-9. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
+8. ( DO NOT CHECK Pages -> Change -> Delete Missing Pages)
     
     We check on first page
     
@@ -56,17 +52,17 @@ This part describes how to setup a new liferay instance after you went through t
 
     => Click Continue
 
-10. We check on second page of the import agent:
+9. We check on second page of the import agent:
 
      Update Data -> Mirror with overwriting
 
      Authorship of the Content -> Use the Current User as Author
 
-11. If this was successful we can go to 
+10. If this was successful we can go to 
     
     Private Pages -> users
     
-12. We can then import a csv file that looks like that
+11. We can then import a csv file that looks like that
      
     ```
      GivenName,Lastname,Email,Department,UserGroup,GID,isMale,PasswdHash
