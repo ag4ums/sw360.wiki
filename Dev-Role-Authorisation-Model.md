@@ -27,11 +27,11 @@ In contrast, the contributor cannot delete data items.
 
 The role access rules are put into _lib-datahandler_. In the package, com.siemens.sw360.datahandler.permission there are implementing classes of a template class _DocumntPermission_. As an example, _ProjectPermission_ is a templated _DocumentPermission_.
 
-At runtime, a permissions object consisting of a document and a user is created.
+At runtime, a permissions object consisting of a document and a user is created. This object is evaluatd by a _DocumentPermission_ instance.
 
-### Addtional Project Visibility
+### Additional Project Visibility
 
-In addtion to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
+In addition to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
 
 1. private - no one but the creator can read
 2. me and moderators - as the name says
