@@ -49,7 +49,7 @@ Note that the general application of these permission operations runs in the bac
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------------- | ----- |
 | create | - | - | - | PCR | PCRL | PCRL |
-| read | P | P | P | CRL | PCRL | PCRL |
+| read | P | P | P | (P^1)CRL | PCRL | PCRL |
 | edit | PCRL? | PCRL | PCRL | - | L | PCRL |
 | delete | - | PCRL | PCRL | - | L | PCRL |
 | edit users | - | PCRL | PCRL | - | - | PCRL |
