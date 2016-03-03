@@ -60,8 +60,9 @@ P² : only if the user is member of the group of the project (or has created the
 | P | project |
 | C | component|
 | R | release |
+| V | vendor |
 | L | license |
-| V | unsure |
+
 
 ### Further plans
 
