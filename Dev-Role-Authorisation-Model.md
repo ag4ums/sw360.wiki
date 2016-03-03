@@ -36,9 +36,7 @@ In addition to the roles mentioned above, each project has a separate visibility
 
 The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
 
-At runtime, a permissions object consisting of a document and a user is created. This object is evaluatd by a `DocumentPermission` instance.
-
-In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. With the received permissions object, the referring instance of a documnt permissions class can be asked if a particular operation is allowed.
+At runtime, a permissions object consisting of a document and a user is created: In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. The received permissions object instance can be asked if a particular operation is allowed.
 
 Note that the general application of these permission operations runs in the backend (Thrift services). An application in the frontend of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin). Then the portlet makes plain use of the `lib-datahandler` library.
 
