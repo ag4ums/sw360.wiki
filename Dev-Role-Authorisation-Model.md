@@ -23,6 +23,15 @@ In contrast, the contributor cannot delete data items.
 
 `group (department)`, `contributor`, `moderator` and `owner` roles are entity specific, `user`, `clearing admin` and `admin` are roles assigned to a user.
 
+### Additional Project Visibility
+
+In addition to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
+
+1. private - no one but the creator can read.
+2. me and moderators - as the name says.
+3. Departmnt / Business unit (should be renamed) - refer to the group the users are in.
+4. Public - all registered users of the liferay / sw360 application (login required).
+
 ### Technical Info
 
 The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
@@ -35,14 +44,7 @@ Note that the general application of these permission operations runs in the bac
 
 
 
-### Additional Project Visibility
 
-In addition to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
-
-1. private - no one but the creator can read.
-2. me and moderators - as the name says.
-3. Departmnt / Business unit (should be renamed) - refer to the group the users are in.
-4. Public - all registered users of the liferay / sw360 application (login required).
 
 |     | business unit | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ------------- | ----------- | --------- | ----- | ---- | -------------- | ----- |
