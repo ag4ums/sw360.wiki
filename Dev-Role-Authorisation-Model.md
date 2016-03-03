@@ -44,9 +44,9 @@ Note that the general application of these permission operations runs in the bac
 
 ### Overall Access Matrix
 |     |document based permissions | general roles|
-
+| --- | ----------------------| -------------------- |
 |     | contributor | moderator | creator | user | clearing admin | admin |
-| --- | ----------- | --------- | ----- | ---- | -------------- | ----- |
+| --- | ----------- | --------- | ----- | ---- | -------- ------ | ----- |
 | create | - | - | - | PCR | PCRL | PCRL |
 | read | P | P | P | (P²)CRL | PCRL | PCRL |
 | edit | PCRL? | PCRL | PCRL | - | L | PCRL |
