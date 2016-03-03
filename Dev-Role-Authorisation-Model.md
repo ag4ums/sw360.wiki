@@ -51,14 +51,6 @@ Note that the general application of these permission operations runs in the bac
 | edit | PCR | PCR | PCR | - | PCRL | PCRL |
 | delete | - | PCR | PCR | - | L | PCRL |
 
-|     | contributor | moderator | creator | user | clearing admin | admin |
-| --- | ----------- | --------- | ----- | ---- | -------- | ----- |
-| edit users | - | PCRL | PCRL | - | - | PCRL |
-| send to clearing | - | P | P | - | - | PCRL |
-| edit clearing report | - | R | R | - | R? | PCRL |
-| download OSS sources | - | - | - | R | R | R |
-| download internal sources | R | R | R | - | - | R |
-
 P² : only if the user is member of the group of the project (or has created the project)
 
 ## legend
@@ -70,3 +62,22 @@ P² : only if the user is member of the group of the project (or has created the
 | R | release |
 | L | license |
 | ? | unsure |
+
+h3. Further plans
+
+[Issue #101](https://github.com/siemens/sw360portal/issues/101) for
+
+|     | contributor | moderator | creator | user | clearing admin | admin |
+| --- | ----------- | --------- | ----- | ---- | -------- | ----- |
+| download OSS sources | - | - | - | R | R | R |
+| download internal sources | R | R | R | - | - | R |
+
+[Issue #102](https://github.com/siemens/sw360portal/issues/102) for
+
+|     | contributor | moderator | creator | user | clearing admin | admin |
+| --- | ----------- | --------- | ----- | ---- | -------- | ----- |
+| send to clearing | - | P | P | - | - | PCRL |
+| edit clearing report | - | R | R | - | R? | PCRL |
+
+
+
