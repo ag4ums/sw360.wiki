@@ -77,6 +77,11 @@ P² : only if the user is member of the group of the project (or has created the
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | send to clearing | - | P | P | - | - | PCRL |
+
+[Issue #103](https://github.com/siemens/sw360portal/issues/103) for
+
+|     | contributor | moderator | creator | user | clearing admin | admin |
+| --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | edit clearing report | - | R | R | - | R? | PCRL |
 
 
