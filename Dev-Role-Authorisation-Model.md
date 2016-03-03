@@ -45,7 +45,7 @@ The access rules are implemented in`lib-datahandler`. In the package, `com.sieme
 
 P² : only if the user is member of the group of the project (or has created the project)
 
-#### legend
+#### Legend
 
 | acronym | description |
 | ------- | ----------- |
@@ -65,20 +65,22 @@ Note that the general application of these permission operations runs in the bac
 
 ### Further plans
 
-[Issue #101](https://github.com/siemens/sw360portal/issues/101) for
+1. Actually, creating stuff should be checked in lib-datahandler, starting with creation of licenses,which should ot be permitted to users: [Issue #106](https://github.com/siemens/sw360portal/issues/106)
+
+2. [Issue #101](https://github.com/siemens/sw360portal/issues/101) for
 
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | download OSS sources | - | - | - | R | R | R |
 | download internal sources | R | R | R | - | - | R |
 
-[Issue #102](https://github.com/siemens/sw360portal/issues/102) for
+3. [Issue #102](https://github.com/siemens/sw360portal/issues/102) for
 
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | send to clearing | - | P | P | - | - | PCRL |
 
-[Issue #103](https://github.com/siemens/sw360portal/issues/103) for
+4. [Issue #103](https://github.com/siemens/sw360portal/issues/103) for
 
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
