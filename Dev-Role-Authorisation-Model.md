@@ -29,7 +29,7 @@ The role access rules are put into `lib-datahandler`. In the package, `com.sieme
 
 At runtime, a permissions object consisting of a document and a user is created. This object is evaluatd by a `DocumentPermission` instance.
 
-In `PermissionUtils` (same package) there is a static method that creates a permissions object.
+In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. With the received permissions object, the referring instance of a documnt permissions class can be asked if a particular operation is allowed.
 
 ### Additional Project Visibility
 
