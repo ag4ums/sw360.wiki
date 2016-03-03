@@ -49,6 +49,7 @@ Note that the general application of these permission operations runs in the bac
 | read | P | P | P | (P²)CRL | PCRL | PCRL |
 | edit | PCR | PCR | PCR | - | PCRL | PCRL |
 | delete | - | PCR | PCR | - | L | PCRL |
+| edit users | - | PCRL | PCRL | - | - | PCRL |
 | send to clearing | - | P | P | - | - | PCRL |
 | edit clearing report | - | R | R | - | R? | PCRL |
 | download OSS sources | - | - | - | R | R | R |
