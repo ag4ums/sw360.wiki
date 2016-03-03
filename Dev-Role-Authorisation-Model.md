@@ -27,10 +27,12 @@ In contrast, the contributor cannot delete data items.
 
 In addition to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
 
-1. private - no one but the creator can read.
-2. me and moderators - as the name says.
-3. Departmnt / Business unit (should be renamed) - refer to the group the users are in.
+1. Private - no one but the creator can read.
+2. Me and moderators - involves all moderators and contributors, basically all names that are named among the attributes (lead architect, project responsible, contributors)
+3. Department / business unit (should be renamed) - refer to the group the users are in.
 4. Public - all registered users of the liferay / sw360 application (login required).
+
+The access rules are implemented in`lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` this is implemented in `ProjectPermissions`. See methods `isVisible` and `userIsEquivalentToModeratorinProject()` for the actual rules.
 
 ### Technical Info
 
