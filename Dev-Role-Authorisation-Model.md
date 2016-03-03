@@ -14,7 +14,7 @@ In addition there are ACL-style roles, meaning that per data item access setting
 
 1. **creator** - a creator can modify in addition to the user's read abilities, a user can be creator of a data item
 2. **moderator** - a creator can define moderators for a data item. Moderators can change a data item as a creator can. 
-3. **contributor** (Component) - a contributor is a contributor to a software project, similar to a moderator. In addition to contributor, this role has been added to identify contributors (or that contributors get the fame).
+3. **contributor** (Component) - is a contributor to a component, project, similar (but not the same) to a moderator. In addition to contributor, this role has been added to identify contributors (or that contributors get the fame).
 In contrast, the contributor cannot delete data items.
 4. **co-moderator** - deprecated, should be pulled off. does not make sense anymore.
 5. **project responsible** (Project) - is a contributor, just named differently to identify the responsible person.
