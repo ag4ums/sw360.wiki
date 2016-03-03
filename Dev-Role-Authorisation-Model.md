@@ -46,17 +46,17 @@ Note that the general application of these permission operations runs in the bac
 
 
 
-|     | business unit | contributor | moderator | creator | user | clearing admin | admin |
-| --- | ------------- | ----------- | --------- | ----- | ---- | -------------- | ----- |
-| create | - | - | - | - | PCR | PCRL | PCRL |
-| read | P | P | P | P | CRL | PCRL | PCRL |
-| edit | - | PCRL? | PCRL | PCRL | - | L | PCRL |
-| delete | - | - | PCRL | PCRL | - | L | PCRL |
-| edit users | - | - | PCRL | PCRL | - | - | PCRL |
-| send to clearing | - | - | P | P | - | - | PCRL |
-| edit clearing report | - | - | R | R | - | R? | PCRL |
-| download OSS sources | - | - | - | - | R | R | R |
-| download internal sources | - | R | R | R | - | - | R |
+|     | contributor | moderator | creator | user | clearing admin | admin |
+| --- | ----------- | --------- | ----- | ---- | -------------- | ----- |
+| create | - | - | - | PCR | PCRL | PCRL |
+| read | P | P | P | CRL | PCRL | PCRL |
+| edit | PCRL? | PCRL | PCRL | - | L | PCRL |
+| delete | - | PCRL | PCRL | - | L | PCRL |
+| edit users | - | PCRL | PCRL | - | - | PCRL |
+| send to clearing | - | P | P | - | - | PCRL |
+| edit clearing report | - | R | R | - | R? | PCRL |
+| download OSS sources | - | - | - | R | R | R |
+| download internal sources | R | R | R | - | - | R |
 
 ## legend
 
