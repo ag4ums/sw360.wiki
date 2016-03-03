@@ -6,15 +6,15 @@ The row specifies which action to take, the column the role of the actor. Cell e
 
 There are two main types of roles. The first type are general roles on the system that apply in the default case:
 
-1. **user **- a user is the default, in order to apply modifications, a user can pose moderation requests, except for the data items that a user has created.
+1. **user** - a user is the default, in order to apply modifications, a user can pose moderation requests, except for the data items that a user has created.
 2. **clearing admin** - a clearing admin has the rights to work on the projects of the own group and to edit licenses
 3. **admin** - an admin has full rights on all data items
 
 In addition there are ACL-style roles, meaning that per data item access settings can be made:
 
-1. **creator **- a creator can modify in addition to the user's read abilities, a user can be creator of a data item
-2. **moderator **- a creator can define moderators for a data item. Moderators can change a data item as a creator can. 
-3. **contributor **- a contributor is a contributor to a software project, similar to a moderator. In addition to contributor, this role has been added to identify contributors (or that contributors get the fame).
+1. **creator** - a creator can modify in addition to the user's read abilities, a user can be creator of a data item
+2. **moderator** - a creator can define moderators for a data item. Moderators can change a data item as a creator can. 
+3. **contributor** - a contributor is a contributor to a software project, similar to a moderator. In addition to contributor, this role has been added to identify contributors (or that contributors get the fame).
 4. **co-moderator** - deprecated, should be pulled off. does not make sense anymore.
 
 `group (department)`, `contributor`, `moderator` and `owner` roles are entity specific, `user`, `clearing admin` and `admin` are roles assigned to a user.
