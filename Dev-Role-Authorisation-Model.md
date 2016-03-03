@@ -46,10 +46,10 @@ Note that the general application of these permission operations runs in the bac
 
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
-| create | - | - | - | PCR | PCRL | PCRL |
-| read | P | P | P | (P²)CRL | PCRL | PCRL |
-| edit | PCR | PCR | PCR | - | PCRL | PCRL |
-| delete | - | PCR | PCR | - | L | PCRL |
+| create | - | - | - | PCRV | PCRVL | PCRVL |
+| read | P | P | P | (P²)CRVL | PCRVL | PCRVL |
+| edit | PCR | PCR | PCR | - | PCRVL | PCRVL |
+| delete | - | PCR | PCR | - | L | PCRVL |
 
 P² : only if the user is member of the group of the project (or has created the project)
 
@@ -61,7 +61,7 @@ P² : only if the user is member of the group of the project (or has created the
 | C | component|
 | R | release |
 | L | license |
-| ? | unsure |
+| V | unsure |
 
 ### Further plans
 
