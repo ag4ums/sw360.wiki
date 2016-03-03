@@ -4,7 +4,7 @@ The following table presents the SW360 Role-Authorisation-Model.
 
 The row specifies which action to take, the column the role of the actor. Cell entries specify which entity type can be acted upon.
 
-`business unit`, `contributor`, `moderator` and `owner` roles are entity specific, `user`, `clearing admin` and `admin` are roles assigned to a user.
+`group (department)`, `contributor`, `moderator` and `owner` roles are entity specific, `user`, `clearing admin` and `admin` are roles assigned to a user.
 
 |     | business unit | contributor | moderator | owner | user | clearing admin | admin |
 | --- | ------------- | ----------- | --------- | ----- | ---- | -------------- | ----- |
