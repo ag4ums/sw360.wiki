@@ -161,11 +161,12 @@ Admin -> Site administration
 -> Private Pages
 
 ```
-We change the theme to Welcome and add select Add Page. We can drag and drop it under the Admin Page.
+To add the portlet to the page, we first change the theme of Private Pages to Classic, then select Add Page. We can drag and drop it under the Admin Page.
 Then we select the Private Pages under My Sites.
 We can then go to the page we have just created. 
 On the left side there is a plus sign, which opens a side menu with the available portlets that we can add to our page.
 Under SW360 we find the portlet DatabaseSanitation and we click add.
 Then we can change the option (The cog symbol on the right) Look and Feel  to Show Borders -> No and we save that.
+Then we change the theme of Private Pages back to SW360-Theme.
 
 Now we can change the theme back and export a new lar file as described else where.
