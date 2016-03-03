@@ -43,9 +43,6 @@ At runtime, a permissions object consisting of a document and a user is created:
 Note that the general application of these permission operations runs in the backend (Thrift services). An application in the frontend of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin). Then the portlet makes plain use of the `lib-datahandler` library.
 
 ### Overall Access Matrix
-|     |document based permissions | general roles|
-| --- | ----------------------| -------------------- |
-
 |     | contributor | moderator | creator | user | clearing admin | admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | create | - | - | - | PCR | PCRL | PCRL |
