@@ -19,6 +19,7 @@ In contrast, the contributor cannot delete data items.
 4. **co-moderator** - deprecated, should be pulled off. does not make sense anymore.
 5. **project responsible** (Project) - is a contributor, just named differently to identify the responsible person.
 6. **lead architect** (Project) - is a contributor, just named differently to identify the responsible person. an architect refers to the person who has that role of the project or product. This role has been added to identify architects to have a contact person for technical questions.
+7. **contact** (Release) - deprecated, should be renamed to contributor see #100
 
 `group (department)`, `contributor`, `moderator` and `owner` roles are entity specific, `user`, `clearing admin` and `admin` are roles assigned to a user.
 
