@@ -34,14 +34,6 @@ In addition to the roles mentioned above, each project has a separate visibility
 
 The access rules are implemented in`lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` this is implemented in `ProjectPermissions`. See methods `isVisible` and `userIsEquivalentToModeratorinProject()` for the actual rules.
 
-### Technical Info
-
-The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
-
-At runtime, a permissions object consisting of a document and a user is created: In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. The received permissions object instance can be asked if a particular operation is allowed.
-
-Note that the general application of these permission operations runs in the backend (Thrift services). An application in the frontend of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin). Then the portlet makes plain use of the `lib-datahandler` library.
-
 ### Overall Access Matrix
 
 |     | contributor | moderator | creator | user | clearing admin | admin |
@@ -53,7 +45,7 @@ Note that the general application of these permission operations runs in the bac
 
 P² : only if the user is member of the group of the project (or has created the project)
 
-### legend
+#### legend
 
 | acronym | description |
 | ------- | ----------- |
@@ -63,6 +55,13 @@ P² : only if the user is member of the group of the project (or has created the
 | V | vendor |
 | L | license |
 
+### Technical Info
+
+The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
+
+At run time, a permissions object consisting of a document and a user is created: In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. The received permissions object instance can be asked if a particular operation is allowed.
+
+Note that the general application of these permission operations runs in the backend (Thrift services). An application in the front end of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin). Then the portlet makes plain use of the `lib-datahandler` library.
 
 ### Further plans
 
