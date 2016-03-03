@@ -47,8 +47,8 @@ Note that the general application of these permission operations runs in the bac
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | create | - | - | - | PCR | PCRL | PCRL |
 | read | P | P | P | (P²)CRL | PCRL | PCRL |
-| edit | PCRL? | PCRL | PCRL | - | L | PCRL |
-| delete | - | PCRL | PCRL | - | L | PCRL |
+| edit | PCR | PCR | PCR | - | L | PCRL |
+| delete | - | PCR | PCR | - | L | PCRL |
 | edit users | - | PCRL | PCRL | - | - | PCRL |
 | send to clearing | - | P | P | - | - | PCRL |
 | edit clearing report | - | R | R | - | R? | PCRL |
