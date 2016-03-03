@@ -25,7 +25,7 @@ In contrast, the contributor cannot delete data items.
 
 ### Technical Info
 
-The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permission` there are implementing classes of a template class `DocumentPermission`. As an example, `ProjectPermission `is a templated `DocumentPermission`.
+The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permission` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
 
 At runtime, a permissions object consisting of a document and a user is created. This object is evaluatd by a `DocumentPermission` instance.
 
