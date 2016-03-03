@@ -53,7 +53,7 @@ Note that the general application of these permission operations runs in the bac
 
 P² : only if the user is member of the group of the project (or has created the project)
 
-## legend
+### legend
 
 | acronym | description |
 | ------- | ----------- |
@@ -63,7 +63,7 @@ P² : only if the user is member of the group of the project (or has created the
 | L | license |
 | ? | unsure |
 
-h3. Further plans
+### Further plans
 
 [Issue #101](https://github.com/siemens/sw360portal/issues/101) for
 
