@@ -31,6 +31,10 @@ At runtime, a permissions object consisting of a document and a user is created.
 
 In `PermissionUtils` (same package) there is a static method `makePermissions<T>()` that creates a permissions object. With the received permissions object, the referring instance of a documnt permissions class can be asked if a particular operation is allowed.
 
+Note that the general application of these permission operations runs in the backend (Thrift services). Application in the frontent of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin)
+
+
+
 ### Additional Project Visibility
 
 In addition to the roles mentioned above, each project has a separate visibility setting (technically an attribute of the project document). There are four project visibility levels:
