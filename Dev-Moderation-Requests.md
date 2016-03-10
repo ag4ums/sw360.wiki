@@ -13,9 +13,12 @@ A user changes a moderated document, which are component, release, project and t
 
 * The user switches in edit mode and applies a change.
 * The user submits the change by clicking "Update ..."
-* The application checks, if there is sufficient permissions
+* The application checks, if the permissions are sufficient
 * For sufficient permissions, see here: https://github.com/siemens/sw360portal/wiki/Dev-Role-Authorisation-Model
 * If the permissions do not allow the edit right away, a moderation request is created.
+
+* moderators can see the moderation request in the moderation portlet
+* having selected the moderation request, the moderator can accept the request, decline, postpone or remove himself from the list of moderators
 
 ## Technical Description
 ### Checking Document Permissions
