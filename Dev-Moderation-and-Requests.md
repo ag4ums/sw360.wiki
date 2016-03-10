@@ -45,6 +45,10 @@ Each moderation requests has recipients. The moderation handler selects the mode
 
 The moderation request is a document in the couchdb. Technically, the moderation requests holds the affected document as field where the values is a nested JSON dictionary.
 
+The following screen shot shows an example for a moderation request for a project.
+
+
+
 
 
 
