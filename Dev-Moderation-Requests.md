@@ -17,7 +17,8 @@ A user changes a moderated document, which are component, release, project and t
 * For sufficient permissions, see here: https://github.com/siemens/sw360portal/wiki/Dev-Role-Authorisation-Model
 * If the permissions do not allow the edit right away, a moderation request is created.
 
-### Technical Description: Creating a Moderation Request
+## Technical Description
+### Checking Document Permissions
 
 If a moderation requests needs to be created, because the user does not have sufficient permissions:
 
@@ -28,20 +29,20 @@ If a moderation requests needs to be created, because the user does not have suf
 
 Every moderation request is created using the thrift-based API.
 
-### Technical Description: Writing a Moderation Request to the Database
+### Writing a Moderation Request to the Database
 
 The generation of moderation request is performed by the moderation service. The moderation service handles incoming request in the following way:
 
 * The requests arrives in the `ModerationDatabaseHandler`.
 * This handler writes the request to the database.
 
-#### Creation Details in the Service
+### Creation Details in the Service
 
 The handler writes one moderation request per user and document. If a moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
 
 Each moderation requests has recipients, the moderators. The moderation database handler selects the moderators depending on the document type, which are usually the creator of the document and the listed moderators for this document. See details in the `ModerationDatabaseHandler` class. At the same location the check for deletion is performed. 
 
-#### What is in the database?
+### What is in the Database?
 
 The moderation request is a document in the couchdb. Technically, the moderation requests holds the affected document as field where the values is a nested JSON dictionary.
 
