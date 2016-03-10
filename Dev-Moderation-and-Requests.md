@@ -47,7 +47,7 @@ The moderation request is a document in the couchdb. Technically, the moderation
 
 The following screen shot shows an example for a moderation request for a project.
 
-
+![Example Moderation Request in Database](https://raw.githubusercontent.com/wiki/siemens/sw360portal/images/036-oss-sw360-20160310-screenshot-moderation-reqeust-document-example.png)
 
 
 
