@@ -17,8 +17,8 @@ A user changes a moderated document, which are component, release, project and t
 * For sufficient permissions, see here: https://github.com/siemens/sw360portal/wiki/Dev-Role-Authorisation-Model
 * If the permissions do not allow the edit right away, a moderation request is created.
 
-* moderators can see the moderation request in the moderation portlet
-* having selected the moderation request, the moderator can accept the request, decline, postpone or remove himself from the list of moderators
+* Moderators can see the moderation request in the moderation portlet
+* Having selected the moderation request, the moderator can accept the request, decline, postpone or remove himself from the list of moderators
 
 ## Technical Description
 ### Checking Document Permissions
