@@ -22,24 +22,24 @@ A user changes a moderated document, which are component, release, project and t
 If a moderation requests needs to be created, because the user does not have sufficient permissions:
 
 * The request goes through the stack, for example: project portlet, project handler, project database handler.
-* Then the project database check for permissions using `makePermission()` (`DocumentPermission` is the base class, then `ProjectPermissions` is the referring here for projects) and `isActionAllowed()`.
+* Then the project database handler checks for permissions using `makePermission()` (`DocumentPermission` is the base class, then `ProjectPermissions` is the referring here for projects) and `isActionAllowed()`.
 * For moderation requests, we assume that this action is not allowed. Then, the `ProjectModerator` is called (see package `...sw360.datahandler.entitlement`).
 * This class (which is part of the project service) creates a thrift client to the moderation service (also on the backend) and creates a moderation request using this client.
 
-Every moderation request is created using the thrift-ased API.
+Every moderation request is created using the thrift-based API.
 
-### Technical Description: Handling a Moderation Request
+### Technical Description: Writing a Moderation Request to the Database
 
-The handling of moderation request is performed by the moderation service. The moderation service handles incoming request in the following way:
+The generation of moderation request is performed by the moderation service. The moderation service handles incoming request in the following way:
 
-* The requests lands in the `ModerationDatabaseHandler`.
+* The requests arrives in the `ModerationDatabaseHandler`.
 * This handler writes the request to the database.
 
 #### Creation Details in the Service
 
-The handler writes one moderation request per user and document. If an existing moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
+The handler writes one moderation request per user and document. If a moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
 
-Each moderation requests has recipients. The moderation handler selects the moderators, which are usually the creator of the document and the listed moderators for this document. See details in the `ModerationDatabaseHandler` class. At the same location, the check for deletion is performed. 
+Each moderation requests has recipients, the moderators. The moderation database handler selects the moderators depending on the document type, which are usually the creator of the document and the listed moderators for this document. See details in the `ModerationDatabaseHandler` class. At the same location the check for deletion is performed. 
 
 #### What is in the database?
 
