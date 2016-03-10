@@ -16,3 +16,12 @@ A user changes a moderated document, which are component, release, project and t
 * The application checks, if there is sufficient permissions
 * For sufficient permissions, see here: https://github.com/siemens/sw360portal/wiki/Dev-Role-Authorisation-Model
 * If the permissions do not allow the edit right away, a moderation request is created.
+
+### Technical Description
+
+If a moderation requests needs to be created, because the user does not have sufficient permissions:
+
+* The request goes through the stack, for example: project portlet, project handler, project database handler.
+* Then the project database check for permissions using `makePermission()` (`DocumentPermission` is the base class, then `ProjectPermissions` is the referring here for projects) and `isActionAllowed()`.
+* For moderation requests, we assume that this action is not allowed. Then, the `ProjectModerator` is called (see package `...sw360.datahandler.entitlement`).
+* This class creates a thrift client to the moderation service on the backend and creates a moderation request.
