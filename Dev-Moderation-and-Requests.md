@@ -9,11 +9,10 @@ Allowing every user to edit opposed to propose edits would lad to a large number
 
 ## Application Flow
 
-A user changes a moderated document, which are component, release, project and todo's of licenses (and the white list). There are two possibilities then how to handle this edit:
+A user changes a moderated document, which are component, release, project and todo's of licenses (and the white list):
 
-* The user is creator of the document. Then, the edit is applied right away.
-* The user is admin or clearing admin. Then, the edit is applied right away.
-* The user is list listed among the moderators. Then the edit is applied right away.
-* The user is one of the listed persons (see role access model). Then, the edit is applied right away Note that the deletion is not possible for contributors, or similar roles.
-* The user is none of the above, then, a moderation request is created.
-
+* The user switches in edit mode and applies a change.
+* The user submits the change by clicking "Update ..."
+* The application checks, if there is sufficient permissions
+* For sufficient permissions, see here: https://github.com/siemens/sw360portal/wiki/Dev-Role-Authorisation-Model
+* If the permissions do not allow the edit right away, a moderation request is created.
