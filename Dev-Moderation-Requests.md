@@ -54,11 +54,11 @@ The following screen shot shows an example for a moderation request for a projec
 
 On the moderation portlet all moderations will be shown, for which the user is a moderator.
 Only open moderation requests can be selected. Approved and declined moderation requests will only be shown.
-On selecting the moderation requests both documents (original and the updated out of the moderation request) will be compared in the `merge.jsp` and all differences will be shown to the moderator. This is done via tags such as the `sw360:CompareProject`-tag. while opening the detailed view of the moderation request the logged in moderator will be assigned to this requests so that no other moderator can edit the moderation request.
+On selecting the moderation requests both documents (original and the updated out of the moderation request) will be compared in the `merge.jsp` and all differences will be shown to the moderator. This is done via tags such as the `sw360:CompareProject`-tag. while opening the detailed view of the moderation request changes the state to `in progress` to show other moderators that the moderation request is in work.
 
 the following actions are possible:
-* accept request: the differences will be accepted and written to the DB via `ProjectService`
-* Remove Me from Moderators: the moderation requests is pending again and the logged in moderator will be removed from the moderation list
+* accept request: the document within the moderation request will be accepted and written to the DB via `ProjectService`
+* Remove Me from Moderators: the moderation requests is pending again and the logged in moderator will be removed from the moderation list.
 * decline request: the moderation requests will be set to `REJECTED` and still shown in the list
-* Postpone request: the moderation requests will be still assigned to the logged in moderator and state will be still `in progress`
+* Postpone request: the state will be still `in progress`.
 * cancel: the moderation request assignment is removed and and will be still shown in the moderation request list
