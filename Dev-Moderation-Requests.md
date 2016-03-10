@@ -50,6 +50,6 @@ The following screen shot shows an example for a moderation request for a projec
 ![Example Moderation Request in Database](https://raw.githubusercontent.com/wiki/siemens/sw360portal/images/036-oss-sw360-20160310-screenshot-moderation-reqeust-document-example.png)
 
 
-
+### Evaluating the Moderation Request
 
 
