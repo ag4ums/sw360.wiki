@@ -52,4 +52,6 @@ The following screen shot shows an example for a moderation request for a projec
 
 ### Evaluating the Moderation Request
 
-
+On the moderation portlet all moderations will be shown which associated with the user.
+Only open moderations requests can be selected. approved and declined moderation requests will only be shown.
+On selecting the moderation requests both documents (original and the updated out of the moderation requetst) will be compared in the `merge.jsp` and all differences will be shown to the moderator.
