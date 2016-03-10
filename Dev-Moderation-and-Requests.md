@@ -35,9 +35,13 @@ The handling of moderation request is performed by the moderation service. The m
 * The requests lands in the `ModerationDatabaseHandler`.
 * This handler writes the request to the database.
 
-NOTE: The handler writes one moderation request per user and document. If an existing moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
+#### Creation Details in the Service
+
+The handler writes one moderation request per user and document. If an existing moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
 
 The moderation request is a document in the couchdb.
+
+Each moderation requests has recipients. The moderation handler selects the moderators, which are usually the creator of the document and the listed moderators for this docusment. See details in the `ModerationDatabaseHandler` class. At the same location, the check for deletion is performed. 
 
 
 
