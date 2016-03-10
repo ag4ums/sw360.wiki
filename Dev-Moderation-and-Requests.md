@@ -30,6 +30,17 @@ Every moderation request is created using the thrift-ased API.
 
 ### Technical Description: Handling a Moderation Request
 
-The handling of moderation request is performed by the moderation service.
+The handling of moderation request is performed by the moderation service. The moderation service handles incoming request in the following way:
+
+* The requests lands in the `ModerationDatabaseHandler`.
+* This handler writes the request to the database.
+
+NOTE: The handler writes one moderation request per user and document. If an existing moderation request from the same user for the same document exists, added moderation requests are merged. Or, the request is new either with a new user, new document or both, then the moderation request is created.
+
+The moderation request is a document in the couchdb.
+
+
+
+
 
 
