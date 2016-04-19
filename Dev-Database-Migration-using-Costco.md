@@ -26,22 +26,26 @@ The following examples show some costco code from the use with sw360.
 
 In order to rename a field's key, the following code might be helpful. In the following example, the field's key ```developement``` into ```development``` (correcting a typo in the datamodel).
 
-> function(doc) {
->   if(doc.type == 'todo') {
->     doc.development = doc.developement;
->     delete doc.developement;
->    }
->  return doc;
->}
+```
+function(doc) {
+   if(doc.type == 'todo') {
+     doc.development = doc.developement;
+     delete doc.developement;
+    }
+  return doc;
+}
+```
 
 #### Renaming a key in a subdocument
 
-> function(doc) {
->  if (doc.type == 'release') {
->     for (var f = 0, len = doc.attachments.length; f < len; f +=1 ) {
->       doc.attachments[f].createdComment = doc.attachments[f].comment;
->       delete  doc.attachments[f].comment;
->     }
->  }
->  return doc;
-> }
+```
+function(doc) {
+  if (doc.type == 'release') {
+     for (var f = 0, len = doc.attachments.length; f < len; f +=1 ) {
+       doc.attachments[f].createdComment = doc.attachments[f].comment;
+       delete  doc.attachments[f].comment;
+     }
+  }
+  return doc;
+}
+```
