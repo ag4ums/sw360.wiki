@@ -38,6 +38,8 @@ function(doc) {
 
 #### Renaming a key in a subdocument
 
+Similar thing as above, rename a key from ```comment``` to ```createdcomment```, but this time inside a nested list of documents.
+
 ```
 function(doc) {
   if (doc.type == 'release') {
