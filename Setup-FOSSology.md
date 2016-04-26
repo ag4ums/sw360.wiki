@@ -63,6 +63,8 @@ Add the user to the clearing team groups.
 
 In the sw360, there is an error?
 
+#### Error shown after transfer to FOSSology
+
 First of all, try to establish the connection manually by using the shell command ssh, may look like the follwing:
 
 ```
@@ -74,3 +76,5 @@ and check the outcome. In case, adjust the ```fossology.properties``` file with 
 * Are the access rights for the private key correct? (should be 600)
 * Is the fingerprint of the server accepted? Try to load the Admin / Fossology page to see and check in case.
 * Maybe the release does not have an all right attachment or there are two source files attachments? In such cases, also an "Error" will be shown, however, not revealing the entire information the user may change the attachment configuration of the release.
+
+If you even have trouble with the ssh login, try to check what the ssh client does with using the ```-v``` option. Also, checking what happens on the server using ```tail –f –n 100 /var/log/auth.log``` can be super helpful.
