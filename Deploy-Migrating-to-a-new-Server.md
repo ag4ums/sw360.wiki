@@ -24,5 +24,20 @@ There are configuration files in all services, please check if you have more fil
 
 As a step you could copy these to some preserving location.
 
-#### Database
+#### Database: The real data: components, projects, etc.
 
+Th real data should be migrated too. Originally, this part should ave been covered by the CSV Import / Export in the Admin menu of the sw360 (not the liferay admin menue). However, in version 1.2 and 1.3 of sw360, the changes to the data model were considerable intensive that adjustments of the CSV import export have been suspended. In other words, not everything in your database gets exported properly and therefore the subsquent import would be incomplete.
+
+Luckily, the coucdbdb files can be copied, so far without hazzle. In order to copy the couchdb files, consider the following steps:
+
+1. Stop the sw360 application (shutdown tomcat).
+2. Shutdown couchdb
+3. Change to root.
+4. Copy the following couchdb files out of the machine:
+```
+sw360attachments.couch
+sw360db.couch
+sw360fossologykeys.couch
+```
+The file ```sw360users``` is already by the CSV export (see above).
+5. Restart the machine if you prefer.
