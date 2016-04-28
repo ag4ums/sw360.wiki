@@ -16,8 +16,8 @@ With the CSV export the password that users have set for themselves is exported 
 
 The main services that require special configuration file handling are:
 
-* **sw360-portlets**: There is the sw360properties and some configuration files
-* **fossology service**: there is the configuration where the fossology server is and the keys for logging in
+* **sw360-portlets**: There is the sw360properties and some configuration files. usually, ```sw360.properties``` is the most likely changed file (for setting the clearing organizations for example), but it depends what you have set in the files.
+* **fossology service**: there is the configuration where the fossology server is in the file ```fossology.properties``` and the keys for logging in (public / private key).
 * **moderation service**: There is configuration for the e-mail sending fr example.
 
 There are configuration files in all services, please check if you have more files to preserve for migration. Usually these are set at deployment of the vagrant in an uniform manner, so no special handling would be required in normally.
@@ -41,3 +41,7 @@ sw360fossologykeys.couch
 ```
 The file ```sw360users``` is already by the CSV export (see above).
 5. Restart the machine if you prefer.
+
+### Setting data on Server B
+
+For the new server, the service should be shut down for 
