@@ -14,7 +14,19 @@ First of all, the scripts of the sw360vagrant will not likely execute. A shell e
 2. When installing cygwin, make sure that you selct **wget** as this tool is used to download the dependencies.
 3. Then as second step you will need to install a git client to download the sw360vagrant project. Alternatively, you could also download the *.zip file from the github page of the current master.
 4. Install VirtualBox. Versions such as 4.3.30 or 5.0.18 are used frequently and should be problem free.
-5. Install vagrant (https://www.vagrantup.com/) for Virtual box and Windows hosts. Although you will run sw360 on an ubuntu system, please do not be confused, because the ubuntu VM will run as guest and the vagrant download selection refers to the host OS. In case you have a proxy-ied environment, please not that older versions of vagrant do not support the proxy configuration section.
+5. Install vagrant (https://www.vagrantup.com/) for Virtual box and Windows hosts. Although you will run sw360 on an ubuntu system, please do not be confused, because the ubuntu VM will run as guest and the vagrant download selection refers to the host OS.
+
+In case you have a proxy-ied environment, please not that older versions of vagrant do not support the proxy configuration section. Moreovoer you may receive the following error:
+
+```
+ Unknown configuration section ‘proxy’.
+```
+
+In this case, you will need to install a vagrant plugin that adds the missing support. Enter:
+
+```
+vagrant plugin install vagrant-proxyconf
+```
 
 ### Configuration and Setup of Vagrant
 
