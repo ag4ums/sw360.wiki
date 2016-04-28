@@ -51,6 +51,8 @@ SW360_gitURL="https://github.com/siemens/sw360portal.git"
 ```
 Then, you can go ahead with the ```download-packages.sh``` and ```generate-box/generate_box.sh``` scripting
 
+#### Troubleshooting
+
 When executing the generate_box.sh script you may receive the following error:
 
 ```
@@ -63,6 +65,8 @@ In this case, you will need to install the referring vagrant plugin that adds th
 vagrant plugin install vagrant-proxyconf
 ```
 In case ruby is not happy downloading this gem, because it complains that it cannot fetch the spec from Hashicorp,  please check the following page for help: https://github.com/mitchellh/vagrant/issues/5966
+
+When executing the generate box part, there might be an error message, complaining about that ```vboxsf``` could not be installed due to a problem with guest additions. That is likely a too old version of VirtualBox. Versions 4.3.36 or 5.0.18 will be certainly fine.
 
 ### Start Up
 
