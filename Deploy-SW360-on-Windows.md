@@ -62,7 +62,7 @@ In this case, you will need to install the referring vagrant plugin that adds th
 ```
 vagrant plugin install vagrant-proxyconf
 ```
-
+In case ruby is not happy downloading this gem, because it complains that it cannot fetch the spec from Hashicorp,  please check the following page for help: https://github.com/mitchellh/vagrant/issues/5966
 
 ### Start Up
 
