@@ -18,7 +18,7 @@ The main services that require special configuration file handling are:
 
 * **sw360-portlets**: There is the sw360properties and some configuration files. usually, ```sw360.properties``` is the most likely changed file (for setting the clearing organizations for example), but it depends what you have set in the files.
 * **fossology service**: there is the configuration where the fossology server is in the file ```fossology.properties``` and the keys for logging in (public / private key).
-* **moderation service**: There is configuration for the e-mail sending fr example.
+* **moderation service**: There is configuration for the e-mail sending for example, most likely in sw360.properties. Check for yourself if you have changed the other files.
 
 There are configuration files in all services, please check if you have more files to preserve for migration. Usually these are set at deployment of the vagrant in an uniform manner, so no special handling would be required in normally.
 
@@ -26,14 +26,14 @@ As a step you could copy these to some preserving location.
 
 #### Database: The real data: components, projects, etc.
 
-Th real data should be migrated too. Originally, this part should ave been covered by the CSV Import / Export in the Admin menu of the sw360 (not the liferay admin menue). However, in version 1.2 and 1.3 of sw360, the changes to the data model were considerable intensive that adjustments of the CSV import export have been suspended. In other words, not everything in your database gets exported properly and therefore the subsquent import would be incomplete.
+Th real data should be migrated too. Originally, this part should ave been covered by the CSV Import / Export in the Admin menu of the sw360 (not the liferay admin menue). However, in version 1.2 and 1.3 of sw360, the changes to the data model were considerable intensive that adjustments of the CSV import export have been suspended. In other words, not everything in your database gets exported properly and therefore the subsequent import would be incomplete.
 
 Luckily, the coucdbdb files can be copied, so far without hazzle. In order to copy the couchdb files, consider the following steps:
 
 1. Stop the sw360 application (shutdown tomcat).
 2. Shutdown couchdb
 3. Change to root.
-4. Copy the following couchdb files out of the machine:
+4. Copy the following couchdb files out of the machine from ```/var/log/couchdb```:
 ```
 sw360attachments.couch
 sw360db.couch
@@ -44,4 +44,13 @@ The file ```sw360users``` is already by the CSV export (see above).
 
 ### Setting data on Server B
 
-For the new server, the service should be shut down for 
+For the new server, the service should be shut down for moving the files in: the tomcat and the couchdb in this order actually.
+
+Then, copy the files to the same location where they were copied from.
+
+#### Copying the couchdb files back
+
+* make sure couchdb is not running.
+* Copy the database files into the ```/var/log/couchdb```.
+* Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files).
+* start couch db.
