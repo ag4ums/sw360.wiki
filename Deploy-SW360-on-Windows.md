@@ -12,5 +12,4 @@ First of all, the scripts of the sw360vagrant will not likely execute. A shell e
 
 1. Download and install cygwin. In case you are in an enterprise network and have much fun with proxies: The cygwin installer can take your IE settings or have your proxy settings handy.
 2. When installing cygwin, make sure that you selct **wget** as this tool is used to download the dependencies.
-
-2. 
+3. Then as second step you will need to install a git client to download the sw360vagrant project. Alternatively, you could also download the *.zip file from the github page of the current master.
