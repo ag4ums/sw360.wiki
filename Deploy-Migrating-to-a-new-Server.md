@@ -59,9 +59,18 @@ Then, copy the files to the same location where they were copied from.
 The couchdb files should be copied back to the machine. Since the couchdb user is not (should not) be enabled for login, you will likely need to copy this first to your user location, then log in and move the files to the actualy target location of the couchdb server using root.
 
 * make sure couchdb is not running.
-* Copy the database files into the ```/var/lib/couchdb```.
-* Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files).
-* start couch db.
+* Copy the database files into the ```/var/lib/couchdb```. If you prefer you could have the original (empty database files preserved). Most likely you will use:
+```
+$ mv /home/siemagrant/sw360attachemnts.couch /var/lib/couchdb
+...
+```
+* Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files). Most likely you will need:
+```
+$ chown couchdb:couchdb sw360attachemnts.couch
+...
+```
+* bascically it is about to have this like the other files that are there (for example ```sw360users.couch```)
+* start couch db again
 
 #### Copying the config files back
 
