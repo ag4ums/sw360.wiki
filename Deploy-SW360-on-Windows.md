@@ -13,8 +13,10 @@ First of all, the scripts of the sw360vagrant will not likely execute. A shell e
 1. Download and install cygwin. In case you are in an enterprise network and have much fun with proxies: The cygwin installer can take your IE settings or have your proxy settings handy.
 2. When installing cygwin, make sure that you selct **wget** as this tool is used to download the dependencies.
 3. Then as second step you will need to install a git client to download the sw360vagrant project. Alternatively, you could also download the *.zip file from the github page of the current master.
+4. Install VirtualBox. Versions such as 4.3.30 or 5.0.18 are used frequently and should be problem free.
+5. Install vagrant (https://www.vagrantup.com/) for Virtual box and Windows hosts. Although you will run sw360 on an ubuntu system, please do not be confused, because the ubuntu VM will run as guest and the vagrant download selection refers to the host OS. In case you have a proxy-ied environment, please not that older versions of vagrant do not support the proxy configuration section.
 
-### Configuration
+### Configuration and Setup of Vagrant
 
 The configuration of the sw360 happens using the file ```shared/configuration.rb```. The following are the most popular settings for installation:
 
@@ -45,8 +47,9 @@ SW360_https_port=8443
 SW360_gitURL="https://github.com/siemens/sw360portal.git"
 ...
 ```
+Then, you can go ahead with the ```download-packages.sh``` and ```generate-box/generate_box.sh``` scripting
 
-Please note that the proxy configuration support in Vagrant requires a newer version of this (1.6.0) does not work for example.
+### Start Up
 
-Then, you can go ahead with the ```download-packages.sh``` and ```generate-box/generate_box.sh``` scripting before you finally start up with ```vagrant up``` executed in ```sw360-single```.
+Finally start up with ```vagrant up``` executed in ```sw360-single```.
 
