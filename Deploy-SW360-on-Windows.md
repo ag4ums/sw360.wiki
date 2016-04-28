@@ -22,33 +22,30 @@ The configuration of the sw360 happens using the file ```shared/configuration.rb
 # This file will be parsed as Ruby __and__ Bash for configuration puroses. This
 # means that it has to be syntactically valid for both
 ...
-
 # Set this to "true" if you want vagrant to install sw360 automatically
 SW360_install=true
-
 # Set this to "true" when working with a network behind a proxy
 SW360_proxy=true
 SW360_proxy_http="http://yourproxy..."
 SW360_proxy_https="https://yourproxy..."
 SW360_proxy_bypass="localhost,127.0.0.1"
-
 ...
-
 SW360_default_password="sw360fossy-pleasechange"
 SW360_admin_name="setup"
-
+...
 SW360_vm_name="sw360-single-20160408-cleandemo-2222-8443"
 SW360_basebox_name="sw360-trusty"
 SW360_vagrant_user="siemagrant"
 ...
-
 SW360_CPUs=2
 SW360_RAM=4096
-
+...
 SW360_https_port=8443
-
 ...
-
 SW360_gitURL="https://github.com/siemens/sw360portal.git"
-
 ...
+
+Please note that the proxy configuration support in Vagrant requires a newer version of this (1.6.0) does not work for example.
+
+Then, you can go ahead with the ```download-packages.sh``` and ```generate-box/generate_box.sh``` scripting before you finally start up with ```vagrant up``` executed in ```sw360-single```.
+
