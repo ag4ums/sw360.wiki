@@ -33,7 +33,7 @@ Luckily, the coucdbdb files can be copied, so far without hazzle. In order to co
 1. Stop the sw360 application (shutdown tomcat).
 2. Shutdown couchdb
 3. Change to root.
-4. Copy the following couchdb files out of the machine from ```/var/log/couchdb```:
+4. Copy the following couchdb files out of the machine from ```/var/lib/couchdb```:
 ```
 sw360attachments.couch
 sw360db.couch
@@ -51,6 +51,6 @@ Then, copy the files to the same location where they were copied from.
 #### Copying the couchdb files back
 
 * make sure couchdb is not running.
-* Copy the database files into the ```/var/log/couchdb```.
+* Copy the database files into the ```/var/lib/couchdb```.
 * Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files).
 * start couch db.
