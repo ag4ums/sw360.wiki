@@ -44,6 +44,7 @@ SW360_https_port=8443
 ...
 SW360_gitURL="https://github.com/siemens/sw360portal.git"
 ...
+```
 
 Please note that the proxy configuration support in Vagrant requires a newer version of this (1.6.0) does not work for example.
 
