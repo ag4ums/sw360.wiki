@@ -68,7 +68,6 @@ In case ruby is not happy downloading this gem, because it complains that it can
 
 When executing the generate box part, there might be an error message, complaining about that ```vboxsf``` could not be installed due to a problem with guest additions. That is likely a too old version of VirtualBox. Versions 4.3.36 or 5.0.18 will be certainly fine.
 
-### Start Up
+### Start Up and Further Steps
 
-Finally start up with ```vagrant up``` executed in ```sw360-single```.
-
+Finally start up with ```vagrant up``` executed in ```sw360-single```. Then you will need to go through the standard vagrant installation steps, which can be seen in the [the readme of the sw360vagrant project](https://github.com/sw360/sw360vagrant/blob/master/README.md).
