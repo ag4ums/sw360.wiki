@@ -54,3 +54,7 @@ Then, copy the files to the same location where they were copied from.
 * Copy the database files into the ```/var/lib/couchdb```.
 * Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files).
 * start couch db.
+
+#### Copying the config files back
+
+#### Reimport the Users CSV
