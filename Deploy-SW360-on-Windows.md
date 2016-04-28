@@ -16,17 +16,7 @@ First of all, the scripts of the sw360vagrant will not likely execute. A shell e
 4. Install VirtualBox. Versions such as 4.3.30 or 5.0.18 are used frequently and should be problem free.
 5. Install vagrant (https://www.vagrantup.com/) for Virtual box and Windows hosts. Although you will run sw360 on an ubuntu system, please do not be confused, because the ubuntu VM will run as guest and the vagrant download selection refers to the host OS.
 
-In case you have a proxy-ied environment, please not that older versions of vagrant do not support the proxy configuration section. Moreovoer you may receive the following error:
-
-```
- Unknown configuration section ‘proxy’.
-```
-
-In this case, you will need to install a vagrant plugin that adds the missing support. Enter:
-
-```
-vagrant plugin install vagrant-proxyconf
-```
+In case you have a proxy-ied environment, please not that older versions of vagrant do not support the proxy configuration section. 
 
 ### Configuration and Setup of Vagrant
 
@@ -60,6 +50,19 @@ SW360_gitURL="https://github.com/siemens/sw360portal.git"
 ...
 ```
 Then, you can go ahead with the ```download-packages.sh``` and ```generate-box/generate_box.sh``` scripting
+
+When executing the generate_box.sh script you may receive the following error:
+
+```
+ Unknown configuration section ‘proxy’.
+```
+
+In this case, you will need to install the referring vagrant plugin that adds the missing support for proxy configuration. Enter:
+
+```
+vagrant plugin install vagrant-proxyconf
+```
+
 
 ### Start Up
 
