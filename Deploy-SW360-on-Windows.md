@@ -10,5 +10,7 @@ As for Linux and macosx, this project prepares a vagrant box and uses this to in
 
 First of all, the scripts of the sw360vagrant will not likely execute. A shell environment needs to be installation. For our case, we have tested this with Cygwin (https://cygwin.com/). So the preparation steps are as follows:
 
-1. Download and install cygwin.
+1. Download and install cygwin. In case you are in an enterprise network and have much fun with proxies: The cygwin installer can take your IE settings or have your proxy settings handy.
+2. When installing cygwin, make sure that you selct **wget** as this tool is used to download the dependencies.
+
 2. 
