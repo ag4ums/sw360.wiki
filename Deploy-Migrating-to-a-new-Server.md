@@ -16,8 +16,14 @@ With the CSV export the password that users have set for themselves is exported 
 
 The main services that require special configuration file handling are:
 
-* **sw360-portlets**: There is the sw360properties and some configuration files. usually, ```sw360.properties``` is the most likely changed file (for setting the clearing organizations for example), but it depends what you have set in the files.
-* **fossology service**: there is the configuration where the fossology server is in the file ```fossology.properties``` and the keys for logging in (public / private key).
+* **sw360-portlets**: There is the sw360properties and some configuration files. usually, ```sw360.properties``` is the most likely changed file (for setting the clearing organizations for example), but it depends what you have set in the files. You will find the configuration files here:
+```
+/opt/apache-tomcat-.../webapp/sw360-portlet/WEB-INF/classes
+```
+* **fossology service**: there is the configuration where the fossology server is in the file ```fossology.properties``` and the keys for logging in (public / private key). Location is:
+```
+/opt/apache-tomcat-.../webapp/fossology/WEB-INF/classes
+```
 * **moderation service**: There is configuration for the e-mail sending for example, most likely in sw360.properties. Check for yourself if you have changed the other files.
 
 There are configuration files in all services, please check if you have more files to preserve for migration. Usually these are set at deployment of the vagrant in an uniform manner, so no special handling would be required in normally.
@@ -50,11 +56,24 @@ Then, copy the files to the same location where they were copied from.
 
 #### Copying the couchdb files back
 
+The couchdb files should be copied back to the machine. Since the couchdb user is not (should not) be enabled for login, you will likely need to copy this first to your user location, then log in and move the files to the actualy target location of the couchdb server using root.
+
 * make sure couchdb is not running.
 * Copy the database files into the ```/var/lib/couchdb```.
 * Adjust the rights and the ownership and the group on the couchdb files (the same as the other *.couch files).
 * start couch db.
 
 #### Copying the config files back
+
+As mentioned about the referring files need to be copied into the service locations at deployment (note: fully aware of that this configuration handling is odd or classic to be euphemistic. Maybe we will make a config service at some time).
+
+1. **sw360-portlet**: the file location on the server is here:
+```
+/opt/apache-tomcat-.../webapp/sw360-portlet/WEB-INF/classes
+```
+2. **fossology service**: also the location is likely here:
+```
+/opt/apache-tomcat-.../webapp/fossology/WEB-INF/classes
+```
 
 #### Reimport the Users CSV
