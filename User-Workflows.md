@@ -6,7 +6,7 @@ So, the user would like to create an entry for zlib-1.2.8 for example in sw360. 
 
 Therefore, for a new component the user needs to create a component entry first, and then add a release to it. Just adding a release will not work. If a component with a different release already exists, the users add a release to the existing component.
 
-![worklfow-adding-component-and-release-to-a-project](https://github.com/sw360/sw360portal.wiki/images-workflow/worklfow-adding-component-and-release-to-a-project.png)
+![worklfow-adding-component-and-release-to-a-project](https://github.com/sw360/sw360portal/wiki/images-workflow/worklfow-adding-component-and-release-to-a-project.png)
 
 ### Create a Project
 
