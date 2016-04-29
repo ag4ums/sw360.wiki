@@ -18,6 +18,13 @@ More information
 
 Note that costco does not allow to perform operations involving several documents at once, for example, setting values in one document that results from querying from several other documents. Costco is perfect for corrections on the couchdb document 'schema' (not in the classic sense as there is no schema in couchdb).
 
+### Troubleshooting
+
+If you try to install costco, you try to install couchapp mst likely. However, it might be that some python packages are missing which results in a 'not-so-obvious' python error during install of couchapp. The following line could be th dependencies that you might need:
+```
+sudo apt-get install python-dev libxml2-dev libxslt-dev
+```
+
 ### Examples in sw360
 
 The following examples show some costco code from the use with sw360.
