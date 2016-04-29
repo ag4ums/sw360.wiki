@@ -9,3 +9,7 @@ Therefore, for a new component the user needs to create a component entry first,
 The intended roles for this can be a developer that would like to start caring for an OSS component or release. In addition a project owner / project owner can care for the components and releases part of the product or process.
 
 ![worklfow-adding-component-and-release-to-a-project](https://github.com/sw360/sw360portal/wiki/images-workflow/worklfow-adding-component-and-release-to-a-project.png)
+
+### Create a Project
+
+A project is a structure to keep track on releases inside project, as well as other projects. As for the integration case with the OSS software FOSSology, 
