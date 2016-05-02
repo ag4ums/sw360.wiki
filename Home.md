@@ -62,7 +62,7 @@ As basic introduction, the dev ops works as following:
 
 How to get into the sw360 development:
 
-1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet%3A-Frontend/_edit)
+1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Frontend)
 1. [Adding a new backend service](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
 1. [Changing the data model](Dev Adding Fields to New Classes)
 1. [Infrastructure overview](Dev Infrastructure Overview)
