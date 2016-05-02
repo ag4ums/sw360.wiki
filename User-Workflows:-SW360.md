@@ -29,3 +29,26 @@ A project it self does not need much information, it is just about the name and 
 * Important Dates for the project
 
 ![workflow-add-project](https://github.com/sw360/sw360portal/wiki/images-workflow/workflow-add-project.png)
+
+### Moderation
+
+The moderation is the basic way of applying changes if the document is not created by someone else. In sw360 the following person can edit documents right away (without moderation request):
+
+* The creator of a document (document is a project entry, a release entry etc)
+* Admins
+* Clearing admins
+* Moderators of this document
+* Other special roles, such as project responsible 
+
+Please see the page [about the Role Authorization Model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model) for more information.
+
+If the user who wishes to change a document and is not one of these, the moderator workflow kicks in. Then changes applied to the document are not really applied, but are sent to a moderator. Moderators are:
+
+* The creator of a document (document is a project entry, a release entry etc)
+* Admins
+* Clearing admins
+* Moderators of this document
+
+The moderator can review, approve or decline the request. Then, the requesting user can delete the request. The moderator request workflow is shown below.
+
+![workflow-moderation](https://github.com/sw360/sw360portal/wiki/images-workflow/workflow-moderation.png)
