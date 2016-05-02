@@ -25,7 +25,7 @@ In order to install sw360, you can choose between two ways:
  * Presumeably a git client
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
 
-### Portal Deployment: Further Steps
+#### Portal deployment: next steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
@@ -34,24 +34,40 @@ Once the vagrant deployment is ready, a couple of additional steps need to be ap
 1. [Setup Secure Deployment](Deploy-Secure-Deployment)
 1. [More information on how to user sw360vagrant on Windows](Deploy sw360 on Windows (with Vagrant))
 
-### Setup and installation: Source-based
+#### Portal deployment: adminstration issues
 
-### Deployment basics
+After installing sw360portal more topics may include:
 
-1. Always start Backend before Liferay, shutdown Liferay before Backend.
-2. Check the logs:
-   ```
-   tail -f -n 1000 /opt/apache-tomcat-X.Y.Z/logs/catalina.out
-   tail -f -n 1000 /opt/liferay-ga2-.../apache-tomcat-X.Y.Z/logs/catalina.out
-   ```
-3. Liferay needs a while until uploaded. Wait a little and check the liferay log (and / or the CPU utilization).
-4. It is a security feature that liferay / sw360 server should not be able to access the Internet.
-5. Run the config with 8GB of RAM and 4 cores, if possible, check the liferay dashbord in case.
+1. [How to export data and import it to a new instance](Deploy Export and Import)
+1. [How to migrate an existing sw360portal to a new instance](Deploy Migrating to a new Server)
+1. [Using costco to modify the couchdb database](Dev Database Migration using Costco)
 
-More tips can be found on the [Dev Troubleshooting](Dev Troubleshooting) page.
+### Developing for sw360portal
 
-### Developer Topics
+The sw360portal is Java-based application consisting of two main parts:
 
-1. [Configuration of the Test Server](Deployment Server Config)
-2. [Development tips and hints](Development-Tips)
-3. [FOSSology Integration](Dev Fossology Integration)
+1. A Liferay/based front end application that allows users to work with sw360
+1. A Java-based servlet offering Thrift interfaces that allows the Liferay part and other applications to manage and store data
+1. In the backend, couchdb is used for storing project, component, release and license information as well as attachments.
+
+#### Basic topics
+
+How to get into the sw360 development:
+
+1. [How to write a new portlet](Dev Adding a new portlet: Frontend)
+1. [Adding a new backend service](Dev Adding a new portlet: Backend)
+1. [Changing the data model](Dev Adding Fields to New Classes)
+1. [Infrastructure overview](Dev Infrastructure Overview)
+
+#### Developer Operations
+
+1. [Creating a sw360 release](Dev Releasing SW360)
+1. [Brief notes on the jgiven testing](Dev Testing Frameworks)
+1. [For help with problem, you might want to check that](Dev Troubleshooting)
+
+#### Particular topics and technical nots
+
+1. [Filtering in portlets](Dev Filtering in Portlets)
+1. [The FOSSology integration](Dev Fossology Integration)
+1. [How moderation requests work](Dev Moderation Requests)
+1. [Roles and access rights](Dev Role Authorisation Model)
