@@ -5,7 +5,7 @@ Let us assume, that we want to tag the version **1.2.0** and that the current ve
 Especially should all poms be without uncommitted changes. The safe way is to start with:
 ``` 
 $ cd /tmp/
-$ git clone https://github.com/siemens/sw360portal
+$ git clone https://github.com/sw360/sw360portal
 $ cd sw360portal
 ``` 
 
