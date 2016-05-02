@@ -20,4 +20,4 @@ A project it self does not need much information, it is just about the name and 
 * Project contacts
 * Important Dates for the project
 
-![worklfow-adding-project](https://github.com/sw360/sw360portal/wiki/images-workflow/worklfow-adding-project.png)
+![workflow-add-project](https://github.com/sw360/sw360portal/wiki/images-workflow/workflow-add-project.png)
