@@ -12,7 +12,15 @@ The intended roles for this can be a developer that would like to start caring f
 
 ### Create a Project
 
-A project is a structure to keep track on releases inside project, as well as other projects. As for the integration case with the OSS software FOSSology, the project view allows for an overview, which of the used components have been analyzed with FOSSology already.
+A project is a structure to keep track on releases inside project, as well as other projects. Please note that a project can be also a product, depending on the type of business. the use of the term 'project' is used also for subsuming the term 'product'.
+
+As for the integration case with the OSS software FOSSology, the project view allows for an overview, which of the used components have been analyzed with FOSSology already.
+
+In the diagram, the "clearing process" is mentioned, because the clearing process affects the software components of a project. The main approach is the following:
+
+* A project responsible sets up a project with used releases.
+* For the releases that were not analyzed before, the project responsible requests a clearing - source files can be transferred to FOSSology.
+* Once analyses for all releases are complete, the "clearing process" is finished for this project.
 
 A project it self does not need much information, it is just about the name and the version. Note that some of the information is like to be set at that time:
 
