@@ -12,4 +12,12 @@ The intended roles for this can be a developer that would like to start caring f
 
 ### Create a Project
 
-A project is a structure to keep track on releases inside project, as well as other projects. As for the integration case with the OSS software FOSSology, 
+A project is a structure to keep track on releases inside project, as well as other projects. As for the integration case with the OSS software FOSSology, the project view allows for an overview, which of the used components have been analyzed with FOSSology already.
+
+A project it self does not need much information, it is just about the name and the version. Note that some of the information is like to be set at that time:
+
+* Visibility level
+* Project contacts
+* Important Dates for the project
+
+![worklfow-adding-project](https://github.com/sw360/sw360portal/wiki/images-workflow/worklfow-adding-project.png)
