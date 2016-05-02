@@ -52,6 +52,13 @@ The sw360portal is Java-based application consisting of two main parts:
 
 #### Basic topics
 
+As basic introduction, the dev ops works as following:
+
+1. We are issue-based, please do not hesitate to create issues - also for _questions_ (and set the issue tag)
+1. The issues are organised by milestones which represent releases. Milestone are meant to be useful sprints
+1. We use the waffle board in order to organize our work
+1. Contributions are made through pull requests 
+
 How to get into the sw360 development:
 
 1. [How to write a new portlet](Dev Adding a new portlet: Frontend)
@@ -61,6 +68,7 @@ How to get into the sw360 development:
 
 #### Developer Operations
 
+1. [Definiton of done and code style](Dev DoD and Style)
 1. [Creating a sw360 release](Dev Releasing SW360)
 1. [Brief notes on the jgiven testing](Dev Testing Frameworks)
 1. [For help with problem, you might want to check that](Dev Troubleshooting)
