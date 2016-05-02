@@ -3,36 +3,36 @@ Welcome to the sw360portal wiki!
 ### Documentation
 
 1. For development, please see the [README.md](https://github.com/siemens/sw360/blob/master/README.md) file of the project first.
-1. Then check the pages on the right widget of pages. Not every page there has a link on this page!
+1. Check the pages on the right widget of pages. Not every page there has a link on this page!
+1. See the sections below
 
-### Setup and installation: vagrant-based
+### Using sw360
 
-In order to install sw360 you would need the following prerequisites:
+For using the sw360 as a user, please see the following basic workflows:
 
-* VirtualBox
-* Vagrant
-* Presumeably a git client
+1. Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
+1. Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
+1. Find information about the [role and access model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model)
+1. If you are interested in the concept about [moderation requests](https://github.com/sw360/sw360portal/wiki/Dev-Moderation-Requests), read the documentation here.
 
-Getting the Software: the software itself will be fetched using the vagrant-based deployment. In order to prepare this, you would need to: 
+### Deployment: how to install and setup sw360
 
-1. Please get first the virtual box VM,  [sw360-trusty.box](...)
-2. Add this box to your list of boxes in vagrant (see: [Vagrant documentation](http://docs.vagrantup.com/v2/boxes.html))
-3. Check the vagrant scripts in the deployment folder
-4. Go into the ```Vagrantfile``` and apply the desired changes, for example, which branch to check out (= master in the usual case) and other adaptations (RAM, number of CPUs etc):
-5. Add a database file [sw360db.couch](...) to ```\shared\sw360\```
-5. Do ```vagrant up```
+In order to install sw360, you can choose between two ways:
 
-More details on the vagrant file elements are [here](Vagrant-File).
-
-There is more behind the Vagrant deployment, see more information [here](Vagrant-Details).
+* Use the Vagrant-based installation. Please refer to the [sw360 vagrant project](https://github.com/sw360/sw360vagrant) and the included Readme file. Basic prerequisites are
+ * VirtualBox
+ * Vagrant
+ * Presumeably a git client
+* You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
 
 ### Portal Deployment: Further Steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
-1. [Setup liferay / sw360](Setup Liferay)
-2. [Setup of connection with Fossology](Setup Fossology)
-3. [Setup Secure Deployment](Setup Secure Deployment)
+1. [Setup liferay / sw360](Deploy Liferay)
+1. [Setup of connection with Fossology](Deploy FOSSology)
+1. [Setup Secure Deployment](Deploy-Secure-Deployment)
+1. [More information on how to user sw360vagrant on Windows](Deploy sw360 on Windows (with Vagrant))
 
 ### Setup and installation: Source-based
 
