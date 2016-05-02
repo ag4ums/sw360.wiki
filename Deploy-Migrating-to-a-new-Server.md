@@ -86,3 +86,5 @@ As mentioned about the referring files need to be copied into the service locati
 ```
 
 #### Reimport the Users CSV
+
+Using the setup-admin login you can import the users.csv export from server A. It should contain also all rights settings as well as the password hashes of the individual user passwords
