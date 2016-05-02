@@ -77,6 +77,16 @@ This part describes how to setup a new liferay instance after you went through t
 
 ### Some notes and troubleshooting
 
+#### Check Liferay Configuration Options
+
+There are plenty of useful settings to setup for your instance - you should check them depending on your desired use. Just a few examples, you could disable or enable:
+
+* Auto login or self registration functionality
+* Site statistics
+* Password policies
+* Configurability options
+* many more, it makes sense to browse the Liferay Admin area (in the optimal case, using the setup-admin login) and check all the options.
+
 #### Liferay crashes at startup with exception: Dockbar
 
 If the dockbar error occurs, the file named in the error log must be replaced with an original one, because it is corrupted. Note that this represents a bug of the Liferay 6.2 (search in your favorite search engine for dockbar liferay problem ...).
