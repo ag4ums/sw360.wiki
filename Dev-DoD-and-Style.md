@@ -14,7 +14,7 @@ The definition of done helps to set a common understanding for solving a ticket.
  * Or, if the file is too small, configuration file: license note (see code style)
  * Copyright and author
 
-* Avoid (seriously) compiler warnings
+* Avoid (serious) compiler warnings
  * Fast forward merge to master
  * That means that merge to master is prepared
 
