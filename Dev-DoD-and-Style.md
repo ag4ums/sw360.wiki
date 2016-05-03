@@ -30,7 +30,7 @@ The definition of done helps to set a common understanding for solving a ticket.
  * At least a technical note for newly added functionality
 
 * **Review**
- * Code style, not really formatting, but issues like style attributes in HTML tags (just s an example)
+ * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
  * DoD items reached
  * Design / architecture issues
  * Community contribution suitability
@@ -87,3 +87,5 @@ For small files such as property files, configuration files or standard XML file
 ### Code style
 
 Just use the standard Java formatting rules of your IDE and **do not reformat** code from others because you like to correct formatting of other's code.
+
+#### Exception handling
