@@ -55,7 +55,7 @@ The sw360portal is Java-based application consisting of two main parts:
 As basic introduction, the dev ops works as following:
 
 1. We are issue-based, please do not hesitate to create issues - also for _questions_ (and set the issue tag)
-1. The issues are organised by milestones which represent releases. Milestone are meant to be useful sprints
+1. The issues are organised by milestones which represent releases. Milestone are meant to be useful packages of work done
 1. We use the waffle board in order to organize our work
 1. Contributions are made through pull requests
 1. We do conversations directly on issues and pull requests
