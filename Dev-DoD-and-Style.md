@@ -30,18 +30,18 @@ The definition of done helps to set a common understanding for solving a ticket.
  * At least a technical note for newly added functionality
 
 * **Review**
- * Code style
+ * Code style, not really formatting, but issues like style attributes in HTML tags (just s an example)
  * DoD items reached
  * Design / architecture issues
- * Upstream / fossology community contribution suitability
+ * Community contribution suitability
  * Issue coverage (does it actually solve the problem?)
  * Explicitly:
 ```
-review-by:anothersw360portaldeveloper@domain.com
+review-by:email@domain.com
 ```
 and
 ```
-tested-by:anothersw360portaldeveloper@domain.com
+tested-by:email@domain.com
 ```
 
 ### Licensing and file header
