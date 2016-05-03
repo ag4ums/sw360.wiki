@@ -12,7 +12,8 @@ $ cd sw360portal
 ### 1. Write the version of the release into the poms
 <pre>
 $ mvn versions:set -DnewVersion=<b>1.2.0</b>
-$ git commit **/pom.xml -m "set version to <b>1.2.0</b>"
+$ git add pom.xml \*\*/pom.xml
+$ git commit -m "set version to <b>1.2.0</b>"
 </pre>
 This will actually edit all pom.xml files and change the versions to **1.2.0**, i.e. remove the SNAPSHOT.
 
@@ -31,7 +32,8 @@ This creates the tag and **pushes it to github**.
 ### 4. Write the new incremented SNAPSHOT-version into the poms
 <pre>
 $ mvn versions:set -DnewVersion=<b>1.3.0-SNAPSHOT</b>
-$ git commit **/pom.xml -m "set version to <b>1.3.0-SNAPSHOT</b>"
+$ git add pom.xml \*\*/pom.xml
+$ git commit -m "set version to <b>1.3.0-SNAPSHOT</b>"
 </pre>
 
 
