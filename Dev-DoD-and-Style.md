@@ -27,7 +27,7 @@ The definition of done helps to set a common understanding for solving a ticket.
 
 * Documentation
  * in the Githuib Wiki-Section, if you have done something new
-* At least a technical note for newly added functionality
+ * At least a technical note for newly added functionality
 
 * **Review**
  * Code style
