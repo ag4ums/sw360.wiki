@@ -15,7 +15,8 @@ The definition of done helps to set a common understanding for solving a ticket.
  * Copyright and author
 
 * Avoid (serious) compiler warnings
- * Fast forward merge to master
+ * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
+ * Rebase onto current master so that a fast forward merge is possible
  * That means that merge to master is prepared
 
 * No breaking test
