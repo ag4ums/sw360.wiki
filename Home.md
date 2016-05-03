@@ -72,7 +72,7 @@ How to get into the sw360 development:
 1. [Definiton of done and code style](Dev DoD and Style)
 1. [Creating a sw360 release](Dev Releasing SW360)
 1. [Brief notes on the jgiven testing](Dev Testing Frameworks)
-1. [For help with problem, you might want to check that](Dev Troubleshooting)
+1. [For help with problems, you might want to check that](Dev Troubleshooting)
 
 #### Particular topics and technical nots
 
