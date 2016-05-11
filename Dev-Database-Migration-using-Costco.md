@@ -25,6 +25,18 @@ If you try to install costco, you try to install couchapp mst likely. However, i
 sudo apt-get install python-dev libxml2-dev libxslt-dev
 ```
 
+### Cheat Sheet: Installing costco inside an sw360vagrant deployment
+
+OK, if you read until here, to make it easy for you just the few lines to have executed to install costco when youi have a machine that is deployed with our vagrant:
+
+```
+$ sudo apt-get install python-dev libxml2-dev libxslt-dev
+$ sudo pip install couchapp
+$ git clone http://github.com/harthur/costco.git
+$ cd costco
+$ couchapp push . http://localhost:5984/sw360db
+```
+
 ### Examples in sw360
 
 The following examples show some costco code from the use with sw360.
