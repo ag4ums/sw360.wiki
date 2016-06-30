@@ -74,7 +74,7 @@ How to get into the sw360 development:
 1. [Brief notes on the jgiven testing](Dev Testing Frameworks)
 1. [For help with problems, you might want to check that](Dev Troubleshooting)
 
-#### Particular topics and technical nots
+#### Particular topics and technical notes
 
 1. [Filtering in portlets](Dev Filtering in Portlets)
 1. [The FOSSology integration](Dev Fossology Integration)
