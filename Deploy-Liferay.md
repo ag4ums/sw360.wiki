@@ -6,7 +6,7 @@ This part describes how to setup a new liferay instance after you went through t
 
 2. Go to
      
-     Control Panel -> (Users) Password Policies -> Default Password Policy -> Actions -> Edit
+     Menu Admin -> Item Control Panel -> Section Users, Password Policies -> Default Password Policy -> Actions -> Edit
  
 3. Then 
 
