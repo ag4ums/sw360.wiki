@@ -21,6 +21,15 @@ This part describes how to setup a new liferay instance after you went through t
      write in Sites: ```SW360 ```
      save (on the right)
 
+4. Do not allow stranger to create accounts ...
+
+     Control Panel -> Configuration -> Users(on the right) ->  Authentication
+
+     uncheck ```Allow strangers to create ...``` 
+     uncheck ```Allow strangers to verify ...```
+     save (on the right)
+
+
 5. Then, to deactivate self registration
 
    Control Panel -> Authentication -> remove checkmarks for creating accounts by strangers
