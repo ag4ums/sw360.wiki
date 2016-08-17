@@ -1,6 +1,14 @@
 ### Configuration of sw360 and FOSSology
 
-To enable interaction between fossology and sw360 we need to prepare both sides.
+To enable interaction between fossology and sw360 we need to prepare both sides. Overview:
+
+1. Create a key pair for a sw360 user to log into the fossology server in order to transfer uploads from sw360 to fossology via ssh
+1. Create the user on the server that runs fossology
+1. Create the user in the fossology application
+1. Configure the sw360 application with the networking and login information (and the key file locations)
+1. Configure and test the transfer in the sw360 application
+
+### Create a Key Pair
 
 We need to create a key with 
 
@@ -62,7 +70,7 @@ We can change it here or, after copying to the server, change the password there
 
 ### Troubleshooting
 
-In the sw360, there is an error?
+In the sw360, there is an error? first have a look in the tomcat log file. The java library for the ssh connection will provide information there what failed.
 
 #### Error shown after transfer to FOSSology
 
