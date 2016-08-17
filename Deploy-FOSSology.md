@@ -12,7 +12,7 @@ ssh-keygen
 and the public key should be put in the authorized_keys file, for simplicity we use the transparently mounted folder on the host machine of our vagrant deployment. The keys will be in the vagrant deployment ```/opt/apache-tomcat-7.0.X/webapps/fossology/WEB-INF/classes```
 note that you will need usually to create them there. If you deploy from source and would like to have packaged as part of the service (for whatever reason), the keys could be placed in ```backend/backend/src/src-fossology/src/main/resources```.
 
-### On the FOSSology server 
+### On the Server on which FOSSology runs
 
 The following snippet creates a user sw360, and copies the prepared authorized_keys file to the right location.
 
@@ -30,7 +30,8 @@ chmod 600 ~/.ssh/authorized_keys
 
 Note that ```sudo -i``` may not work in your environment, try ```sudo su sw360``` instead.
 
-### On the sw360 server 
+
+### On the server on which sw360 runs
 
 Here we need to edit the file [src]/backend/src/src-fossology/src/main/resources/fossology.properties
 
@@ -54,10 +55,6 @@ Here the password for the sw360 user is stored in the file
   utilsSW360
 we can change it here or, after copying to the server, change the password there.
 
-### Fossology Admin
-
-Add user sw360 (Read + Write ), passwd sw360 (or what is configured in the shell script utilsSW360)
-Add the user to the clearing team groups.
 
 ### Troubleshooting
 
