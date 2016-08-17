@@ -30,6 +30,12 @@ chmod 600 ~/.ssh/authorized_keys
 
 Note that ```sudo -i``` may not work in your environment, try ```sudo su sw360``` instead.
 
+### In the FOSSology Application
+
+* Create incoming folder(s) with the same name as the clearing team name(s) configured in sw360
+* Create groups with the same name as the clearing team name(s) configured in sw360
+* Add user sw360 (Read + Write ), passwd sw360 (or what is configured in the shell script utilsSW360)
+* Add the user to the clearing team groups as advisor
 
 ### On the server on which sw360 runs
 
@@ -48,13 +54,11 @@ Note the the paths are relative to the resources folder. In addition, the fossol
 
 ### The sw360 FossologyAdmin UI
 
-here we can trust the finger print of the fossology server, after trusting it we copy the deployment scripts.
-They are placed in the folder 
+Here we can trust the finger print of the fossology server, after trusting it we copy the deployment scripts. The deployment scripts are placed in the folder 
   [src[/backend/src/src-fossology/src/main/resources/scripts
 Here the password for the sw360 user is stored in the file 
   utilsSW360
-we can change it here or, after copying to the server, change the password there.
-
+We can change it here or, after copying to the server, change the password there.
 
 ### Troubleshooting
 
