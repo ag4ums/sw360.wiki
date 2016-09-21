@@ -1,4 +1,4 @@
-**TC01: Add a simple project with no relations and no components**
+**TC01: Add a simple project with no relations and no releases**
 
 1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
 2. Click on _Projects_ tab -> _Projects_ page is displayed
@@ -8,7 +8,7 @@
 6. Click _Cancel_ button -> New project _Summary_ page is displayed
 7. Click on _Projects_ tab -> The new project should be added to the projects list
 
-**TC02: Add a full project with relations, components and send to clearing process**
+**TC02: Add a full project with relations, releases and send to clearing process**
 
 1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
 2. Click on _Projects_ tab -> _Projects_ page is displayed
@@ -17,7 +17,7 @@
 5. Click _Click to add linked Projects_ -> _Search Project_ dialog is displayed
 6. Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) -> Dialog is closed and selected project is displayed under _Linked Projects_ section
 7. Click _Click to add Releases_ -> _Search Release_ dialog is displayed
-8. Click _Search by name_ and _Select_ a component to be added -> Dialog is closed and selected component is displayed under _Linked Releases_ section
+8. Click _Search by name_ and _Select_ a release to be added -> Dialog is closed and selected release is displayed under _Linked Releases_ section
 9. Click _Add Project_ -> The page remain the same and the message _You are editing the original document._ is displayed
 10. Click _Cancel_ button -> New project _Summary_ page is displayed
 11. Click on _Projects_ tab -> The new project should be added to the projects list
@@ -28,7 +28,15 @@
 16. Click on _Clearing Status_ _> The "Release Clearing State_ should be _Sent to Fossology_
 
 **TC03: Add a project with components, no relations, remove a component, and send to clearing process**
-TBD
+
+Same as TC02, with the following extra or modified steps:
+
+After step 6
+6a: Click on _Delete_ icon to delete the linked project -> _Do you really want to remove the link to this project?_ message is displayed
+6b: Click _OK_ -> The project is removed from the list of _Linked Projects_
+Step 8: Select more than one release, with the intention to remove some of them
+8a: Click on _Delete_ icon to delete the linked project -> _Do you really want to remove the link to this release?_ message is displayed
+8b: Click _OK_ -> The release is removed from the list of _Linked Releases_
 
 **TC04: Delete a project that is first linked to another project and then not linked**
 TBD
