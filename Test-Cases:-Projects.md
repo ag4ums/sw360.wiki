@@ -24,8 +24,8 @@
 12. Check _Clearing Status_ by hovering mouse over the numbers. -> The message should be _new release, under clearing..._
 13. Send open release to clearing by clicking the button _Send to fossology_, under _Actions_ column -> _Fossology Clearing_ dialog is displayed
 14. Select the release to be sent for clearing and click _Send_ -> _Sent_ message is displayed near the _Send to fossology_ button
-15. Wait for clearing process - TBD
-16. Check _Clearing Status_ - TBD
+15. Click on project name and check _Summary_ page -> _Clearing details_ should have 1 for _Under clearing_
+16. Click on _Clearing Status_ _> The "Release Clearing State_ should be _Sent to Fossology_
 
 **TC03: Add a project with components, no relations, remove a component, and send to clearing process**
 TBD
