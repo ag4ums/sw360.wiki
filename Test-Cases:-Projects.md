@@ -1,5 +1,11 @@
 **TC01: Add a simple project with no relations and no releases**
 
+Step | action | result
+----|------|----
+1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
+2 | Click on _Projects_ tab  | _Projects_ page is displayed
+3 | Click _Add Project_  | _New Project_ page is displayed with mandatory fields marked with red star
+
 1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
 2. Click on _Projects_ tab -> _Projects_ page is displayed
 3. Click _Add Project_ -> _New Project_ page is displayed with mandatory fields marked with red star
