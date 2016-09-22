@@ -33,17 +33,16 @@ Step | Action | Result
 
 **TC03: Add a project with releases, no relations, remove a release, and send to clearing process**
 
-Same as TC02, with the following extra or modified steps:
-
 Step | Action | Result
 ---:|:-----|:----
-After step 6.   
-6a. Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this project?_ message is displayed  
-6b. Click _OK_ | The project is removed from the list of _Linked Projects_  
-
-Within step 8. Select more than one release, with the intention to remove some of them  
-8a. Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this release?_ message is displayed  
-8b. Click _OK_ | The release is removed from the list of _Linked Releases_
+1-6 | Same as in TC02   
+6a | Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this project?_ message is displayed  
+6b | Click _OK_ | The project is removed from the list of _Linked Projects_  
+7 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
+8 | Click _Search by name_ and _Select_ more than one release to be added | Dialog is closed and selected releases are displayed under _Linked Releases_ section
+8a | Click on _Delete_ icon to delete one of the linked release| _Do you really want to remove the link to this release?_ message is displayed  
+8b | Click _OK_ | The release is removed from the list of _Linked Releases_
+9-16 | Same as in TC02   
 
 **TC04: Delete a project that is first linked to another project and then not linked**
 
@@ -53,17 +52,17 @@ Step | Action | Result
 2 | Create another project and add first created one as linked project | Projects are linked successfully  
 3 | Go to first created project in the projects table and try to delete it | Message _Do you want to delete project name?_ is displayed  
 4 | Click _OK_ | Message _The project is used by another project!_ is displayed  
-5 | Click _OK_ and check that project is not deleted (e.g. refresh the page by clicking Projects tab)  
+5 | Click _OK_ | Project is not deleted (e.g. refresh the page by clicking Projects tab)  
 6 | Go to second created project in the projects table and delete it | Message _Do you want to delete project name?_ is displayed  
-7 | Click OK and check that project is deleted successfully  
-8 | Go to first created project in the table (not linked anymore to second project) and delete it. Check that project is deleted successfully  
+7 | Click _OK_ | Project is deleted successfully  
+8 | Go to first created project in the table (not linked anymore to second project) and delete it | Project is deleted successfully  
 
 **TC05: Modify an existing project with relations, releases and send to clearing process**
 
 Step | Action | Result
 ---:|:-----|:----
 1 | Search for a simple project (e.g. created in TC01) and click _Edit_ | _You are editing the original document_ message is displayed  
-2 | Execute TC02 from step 5 onward
+2 | Execute steps 5-16 from TC02
 
 **TC06: Add and modify a project with all project fields filled in**
 
@@ -72,19 +71,18 @@ Step | Action | Result
 1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
 2 | Click on _Projects_ tab | _Projects_ page is displayed
 3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
-4 | Fill in all editable fields under _Basic Information_, _User Information_ and 
-_Admin Information_
+4 | Fill in all editable fields under _Basic Information_, _User Information_ and _Admin Information_ | Values are entered in the fields
 5 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
 6 | Click _Cancel_ button | New project _Summary_ page is displayed
-7 | Check all fields on _Summary_ page are filled in correctly
-8 | Click _Edit_ button, modify some fields and _Update Project_
+7 | Check all fields on _Summary_ page | Values are filled in correctly
+8 | Click _Edit_ button, modify some fields and _Update Project_ | Values are updated successfully
 
 **TC07: Duplicate an existing project**
 
 Step | Action | Result
 ---:|:-----|:----
 1 | Search for an existing project with all fields filled in (e.g. created in TC06) and click _Duplicate_ button under _Actions_ column | Project _Information_ page is displayed
-2 | Check all fields from copied project are unchanged, including _Linked Projects_ and _Linked Releases_
+2 | Check all fields from copied project | All fields are unchanged, including _Linked Projects_ and _Linked Releases_
 3 | Fill mandatory _Name_ with a project name and click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
 4 | Click _Cancel_ button | New project _Summary_ page is displayed
-5 | Check all fields were copied successfully, except the new name of the project
+5 | Check all fields | All fields were copied successfully, except the new name of the project
