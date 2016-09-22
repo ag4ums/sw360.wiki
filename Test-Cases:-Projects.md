@@ -5,79 +5,86 @@ Step | Action | Result
 1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
 2 | Click on _Projects_ tab | _Projects_ page is displayed
 3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
-4 | Fill mandatory _Name_ with a project name, change other fields if needed | values are entered in fields
-
-1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
-2. Click on _Projects_ tab -> _Projects_ page is displayed
-3. Click _Add Project_ -> _New Project_ page is displayed with mandatory fields marked with red star
-4. Fill mandatory _Name_ with a project name, change other fields if needed
-5. Click _Add Project_ -> The page remain the same and the message _You are editing the original document._ is displayed
-6. Click _Cancel_ button -> New project _Summary_ page is displayed
-7. Click on _Projects_ tab -> The new project should be added to the projects list
+4 | Fill mandatory _Name_ with a project name, change other fields if needed | Values are entered in the fields
+5 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+6 | Click _Cancel_ button | New project _Summary_ page is displayed
+7 | Click on _Projects_ tab | The new project should be added to the projects list
 
 **TC02: Add a full project with relations, releases and send to clearing process**
 
-1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
-2. Click on _Projects_ tab -> _Projects_ page is displayed
-3. Click _Add Project_ -> _New Project_ page is displayed with mandatory fields marked with red star
-4. Fill mandatory _Name_ with a project name, change other fields if needed
-5. Click _Click to add linked Projects_ -> _Search Project_ dialog is displayed
-6. Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) -> Dialog is closed and selected project is displayed under _Linked Projects_ section
-7. Click _Click to add Releases_ -> _Search Release_ dialog is displayed
-8. Click _Search by name_ and _Select_ a release to be added -> Dialog is closed and selected release is displayed under _Linked Releases_ section
-9. Click _Add Project_ -> The page remain the same and the message _You are editing the original document._ is displayed
-10. Click _Cancel_ button -> New project _Summary_ page is displayed
-11. Click on _Projects_ tab -> The new project should be added to the projects list
-12. Check _Clearing Status_ by hovering mouse over the numbers. -> The message should be _new release, under clearing..._
-13. Send open release to clearing by clicking the button _Send to fossology_, under _Actions_ column -> _Fossology Clearing_ dialog is displayed
-14. Select the release to be sent for clearing and click _Send_ -> _Sent_ message is displayed near the _Send to fossology_ button
-15. Click on project name and check _Summary_ page -> _Clearing details_ should have 1 for _Under clearing_
-16. Click on _Clearing Status_ _> The "Release Clearing State_ should be _Sent to Fossology_
+Step | Action | Result
+---:|:-----|:----
+1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
+2 | Click on _Projects_ tab | _Projects_ page is displayed
+3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
+4 | Fill mandatory _Name_ with a project name, change other fields if needed
+5 | Click _Click to add linked Projects_ | _Search Project_ dialog is displayed
+6 | Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) | Dialog is closed and selected project is displayed under _Linked Projects_ section
+7 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
+8 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
+9 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+10 | Click _Cancel_ button | New project _Summary_ page is displayed
+11 | Click on _Projects_ tab | The new project should be added to the projects list
+12 | Check _Clearing Status_ by hovering mouse over the numbers. | The message should be _new release, under clearing..._
+13 | Send open release to clearing by clicking the button _Send to fossology_, under _Actions_ column | _Fossology Clearing_ dialog is displayed
+14 | Select the release to be sent for clearing and click _Send_ | _Sent_ message is displayed near the _Send to fossology_ button
+15 | Click on project name and check _Summary_ page | _Clearing details_ should have 1 for _Under clearing_
+16 | Click on _Clearing Status_ | The "Release Clearing State_ should be _Sent to Fossology_
 
 **TC03: Add a project with releases, no relations, remove a release, and send to clearing process**
 
 Same as TC02, with the following extra or modified steps:
 
+Step | Action | Result
+---:|:-----|:----
 After step 6.   
-6a. Click on _Delete_ icon to delete the linked project -> _Do you really want to remove the link to this project?_ message is displayed  
-6b. Click _OK_ -> The project is removed from the list of _Linked Projects_  
+6a. Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this project?_ message is displayed  
+6b. Click _OK_ | The project is removed from the list of _Linked Projects_  
 
 Within step 8. Select more than one release, with the intention to remove some of them  
-8a. Click on _Delete_ icon to delete the linked project -> _Do you really want to remove the link to this release?_ message is displayed  
-8b. Click _OK_ -> The release is removed from the list of _Linked Releases_
+8a. Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this release?_ message is displayed  
+8b. Click _OK_ | The release is removed from the list of _Linked Releases_
 
 **TC04: Delete a project that is first linked to another project and then not linked**
 
-1. Create a new project -> Project is created successfully  
-2. Create another project and add first created one as linked project -> Projects are linked successfully  
-3. Go to first created project in the projects table and try to delete it -> Message _Do you want to delete project name?_ is displayed  
-4. Click _OK_ -> Message _The project is used by another project!_ is displayed  
-5. Click _OK_ and check that project is not deleted (e.g. refresh the page by clicking Projects tab)  
-6. Go to second created project in the projects table and delete it -> Message _Do you want to delete project name?_ is displayed  
-7. Click OK and check that project is deleted successfully  
-8. Go to first created project in the table (not linked anymore to second project) and delete it. Check that project is deleted successfully  
+Step | Action | Result
+---:|:-----|:----
+1 | Create a new project | Project is created successfully  
+2 | Create another project and add first created one as linked project | Projects are linked successfully  
+3 | Go to first created project in the projects table and try to delete it | Message _Do you want to delete project name?_ is displayed  
+4 | Click _OK_ | Message _The project is used by another project!_ is displayed  
+5 | Click _OK_ and check that project is not deleted (e.g. refresh the page by clicking Projects tab)  
+6 | Go to second created project in the projects table and delete it | Message _Do you want to delete project name?_ is displayed  
+7 | Click OK and check that project is deleted successfully  
+8 | Go to first created project in the table (not linked anymore to second project) and delete it. Check that project is deleted successfully  
 
 **TC05: Modify an existing project with relations, releases and send to clearing process**
 
-1. Search for a simple project (e.g. created in TC01) and click _Edit_ -> _You are editing the original document_ message is displayed  
-2. Execute TC02 from step 5 onward
+Step | Action | Result
+---:|:-----|:----
+1 | Search for a simple project (e.g. created in TC01) and click _Edit_ | _You are editing the original document_ message is displayed  
+2 | Execute TC02 from step 5 onward
 
 **TC06: Add and modify a project with all project fields filled in**
 
-1. Sign In with a known user -> User successfully signed in and _Home_ page is displayed
-2. Click on _Projects_ tab -> _Projects_ page is displayed
-3. Click _Add Project_ -> _New Project_ page is displayed with mandatory fields marked with red star
-4. Fill in all editable fields under _Basic Information_, _User Information_ and 
+Step | Action | Result
+---:|:-----|:----
+1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
+2 | Click on _Projects_ tab | _Projects_ page is displayed
+3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
+4 | Fill in all editable fields under _Basic Information_, _User Information_ and 
 _Admin Information_
-5. Click _Add Project_ -> The page remain the same and the message _You are editing the original document._ is displayed
-6. Click _Cancel_ button -> New project _Summary_ page is displayed
-7. Check all fields on _Summary_ page are filled in correctly
-8. Click _Edit_ button, modify some fields and _Update Project_
+5 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+6 | Click _Cancel_ button | New project _Summary_ page is displayed
+7 | Check all fields on _Summary_ page are filled in correctly
+8 | Click _Edit_ button, modify some fields and _Update Project_
 
 **TC07: Duplicate an existing project**
 
-1. Search for an existing project with all fields filled in (e.g. created in TC06) and click _Duplicate_ button under _Actions_ column -> Project _Information_ page is displayed
-2. Check all fields from copied project are unchanged, including _Linked Projects_ and _Linked Releases_
-3. Fill mandatory _Name_ with a project name and click _Add Project_ -> The page remain the same and the message _You are editing the original document._ is displayed
-4. Click _Cancel_ button -> New project _Summary_ page is displayed
-5. Check all fields were copied successfully, except the new name of the project
+Step | Action | Result
+---:|:-----|:----
+1 | Search for an existing project with all fields filled in (e.g. created in TC06) and click _Duplicate_ button under _Actions_ column | Project _Information_ page is displayed
+2 | Check all fields from copied project are unchanged, including _Linked Projects_ and _Linked Releases_
+3 | Fill mandatory _Name_ with a project name and click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+4 | Click _Cancel_ button | New project _Summary_ page is displayed
+5 | Check all fields were copied successfully, except the new name of the project
