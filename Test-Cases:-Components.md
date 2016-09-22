@@ -26,7 +26,27 @@ Step | Action | Result
 1 | Search for an existing component (e.g. created in TC01) and click _Edit_ | _You are editing the original document_ message is displayed  
 2 | Execute steps 5-16 from TC01
 
-**TC03: Add and modify a component with release attached and all fields filled in**
+**TC03: Add and modify a component and release with all fields filled in**
+
+Step | Action | Result
+---:|:-----|:----
+1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
+2 | Click on _Components_ tab | _Components_ page is displayed
+3 | Click _Add Component_ | _New Component_ page is displayed with mandatory fields marked with red star
+4 | Fill in all editable fields under _Basic Information_ | Values are entered in the fields 
+5 | Click _Add Component_ | The page remain the same and the message _You are editing the original document._ is displayed
+6 | Click _Add Release_	| The page changes to _New Release Edit_ page
+7 | Fill in all editable fields under _Release Summary_ and _Release Repository_ | Values are entered in the fields
+8 | Click _Add Release_	| The page remain the same and the message _You are editing the original document._ is displayed
+9 | Click on _Linked Releases_ link | _Linked Releases_ page displayed successfully
+10 | _Click to add Releases_ | _Search Release_ dialog is displayed
+11 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
+12 | Click on _Clearing Details_ link | _Clearing Details_ dialog is displayed
+13 | Fill in all editable fields | Values are entered in the fields
+14 | Click on _Attachments_ link and upload a file | File attached successfully
+15 | Click _Update Release_ | _Release updated successfully!_ message is displayed
+16 | Check all fields of the release under _Summary_, _Linked Releases_, _Clearing Details_ and _Attachments_ | Values are filled in correctly
+17 | Click _Edit_ button, modify some fields and _Update Release_ | Values are updated successfully
 
 **TC04: Add a new release to an existing component**
 
