@@ -17,7 +17,7 @@ Step | Action | Result
 1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
 2 | Click on _Projects_ tab | _Projects_ page is displayed
 3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
-4 | Fill mandatory _Name_ with a project name, change other fields if needed
+4 | Fill mandatory _Name_ with a project name, change other fields if needed | Values are entered in the fields
 5 | Click _Click to add linked Projects_ | _Search Project_ dialog is displayed
 6 | Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) | Dialog is closed and selected project is displayed under _Linked Projects_ section
 7 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
