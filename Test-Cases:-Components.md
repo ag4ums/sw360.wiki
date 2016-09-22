@@ -16,10 +16,15 @@ Step | Action | Result
 12 | Click _Browse_ and select the attachment | File name is displayed in the dialog
 13 | Click _Upload_ button | The file is uploaded and dialog is closed. Also the attached file is listed in the _Attachment_ page
 14 | Change the _Attachment type_ to real type, e.g. _Source file_ if it is a source file | Type changed successfully
-10 | Click _Update Release_ | _Release updated successfully!_ message is displayed
-11 | Click on _Components_ tab | The new component should be added to the components list (e.g. filter by _Keyword Search_)
+15 | Click _Update Release_ | _Release updated successfully!_ message is displayed
+16 | Click on _Components_ tab | The new component should be added to the components list (e.g. filter by _Keyword Search_)
 
 **TC02: Modify a component and release with vendor present**
+
+Step | Action | Result
+---:|:-----|:----
+1 | Search for an existing component (e.g. created in TC01) and click _Edit_ | _You are editing the original document_ message is displayed  
+2 | Execute steps 5-16 from TC01
 
 **TC03: Add and modify a component with release attached and all fields filled in**
 
