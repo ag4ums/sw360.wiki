@@ -48,14 +48,46 @@ Step | Action | Result
 16 | Check all fields of the release under _Summary_, _Linked Releases_, _Clearing Details_ and _Attachments_ | Values are filled in correctly
 17 | Click _Edit_ button, modify some fields and _Update Release_ | Values are updated successfully
 
-**TC04: Add a new release to an existing component**
+**TC04: Delete a component that is first linked to a project and then not, and a project**
 
-**TC05: Delete a component that is first linked to a project and then not, and a project**
+Step | Action | Result
+---:|:-----|:----
+1 | Create a new component | Component is created successfully
+2 | Add a new release to this component | Release is added successfully
+3 | Create a new project | Project is created successfully
+4 | Add the linked release created above to this project | Release linked successfully
+5 | Go to components, try to delete the newly created component (that is linked to a project) | Message _I could not delete the component!_ is displayed. 
+6 | Click _OK_ | Component is not deleted
+7 | Go to Projects, delete the newly created project | Project is deleted successfully
+8 | Go to components, delete the newly created components (not linked anymore to a project) | Message _Do you want to delete component?_ is displayed
+9 | Click _OK_ | Component is deleted successfully
 
-**TC06: Add a new attachement to an existing release**
+**TC05: Add new attachments to an existing release and delete attachments**
 
-**TC07: Delete an attachement from an existing release**
+Step | Action | Result
+---:|:-----|:----
+1 | Search for an existing component (e.g. created in TC01) and click _Release Overview_ | The list of releases are displayed
+2 | Click on release version that needs a new attachment | _Release Summary: name_ page is displayed for the selected release
+3 | Click on _Edit_ | _You are editing the original document._ message is displayed
+4 | Click on _Attachments_ link | _Attachments_ page is displayed
+5 | Click on _Add Attachment_ | _Upload Attachment_ dialog is displayed
+6 | Click _Browse_ and select several attachments | File names are displayed in the dialog
+7 | Click _Cancel_ near some files not to be added | File names are removed from the list
+8 | Click _Upload_ button for the remaining files | The files are uploaded and dialog is closed. Also the attached file are listed in the _Attachment_ page
+9 | Change some _Attachment type_ to real type, e.g. _Source file_ if it is a source file | Type changed successfully
+10 | Click _Update Release_ | _Release updated successfully!_ message is displayed
+11 | Click on _Edit_ | _You are editing the original document._ message is displayed
+12 | Click on _Attachments_ link | _Attachments_ page is displayed
+13 | Click on _Delete_ icon to delete an attachment | Message _Do you really want to delete this attachment?_ is displayed
+14 | Click _OK_ | Attachment is deleted successfully
+15 | Click _Update Release_ | _Release updated successfully!_ message is displayed
 
-**TC08: Duplicate an existing release**
+**TC06: Duplicate an existing release**
 
-**TC09: Search for and create a new vendor for a new release**
+Step | Action | Result
+---:|:-----|:----
+
+**TC07: Search for and create a new vendor for a new release**
+
+Step | Action | Result
+---:|:-----|:----
