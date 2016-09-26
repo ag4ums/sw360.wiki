@@ -86,6 +86,14 @@ Step | Action | Result
 
 Step | Action | Result
 ---:|:-----|:----
+1 | Search for an existing component with release with all fields filled in (e.g. created in TC03) and click _Release Overview_ | The list of releases are displayed
+2 | Click _Duplicate_ button under Action column | The page changes to _Release name Edit_
+3 | Check all fields from copied release | All fields from _Release Summary_ and _Repository_ are unchanged
+4 | Change the _Version_ field to a new one, fill in a _CPE ID_ and click _Add Release_ | _You are editing the original document._ message is displayed.
+5 | Modify some other fields, e.g. _Release Date_ and click _Clearing Details_ | _Clearing Details_ page is displayed and does not contain any field from copied release
+6 | Click _Update Release_ | _Release Component updated successfully!_ message is displayed
+7 | Click on component name link on top of the page | Summary page for the component is displayed
+8 | Click on _Release Overview | The new copied release is listed among previous releases
 
 **TC07: Search for and create a new vendor for a new release**
 
