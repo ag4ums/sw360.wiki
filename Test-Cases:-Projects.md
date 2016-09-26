@@ -14,35 +14,34 @@ Step | Action | Result
 
 Step | Action | Result
 ---:|:-----|:----
-1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
-2 | Click on _Projects_ tab | _Projects_ page is displayed
-3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
-4 | Fill mandatory _Name_ with a project name, change other fields if needed | Values are entered in the fields
-5 | Click _Click to add linked Projects_ | _Search Project_ dialog is displayed
-6 | Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) | Dialog is closed and selected project is displayed under _Linked Projects_ section
-7 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
-8 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
-9 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
-10 | Click _Cancel_ button | New project _Summary_ page is displayed
-11 | Click on _Projects_ tab | The new project should be added to the projects list
-12 | Check _Clearing Status_ by hovering mouse over the numbers. | The message should be _new release, under clearing..._
-13 | Send open release to clearing by clicking the button _Send to fossology_, under _Actions_ column | _Fossology Clearing_ dialog is displayed
-14 | Select the release to be sent for clearing and click _Send_ | _Sent_ message is displayed near the _Send to fossology_ button
-15 | Click on project name and check _Summary_ page | _Clearing details_ should have 1 for _Under clearing_
-16 | Click on _Clearing Status_ | The "Release Clearing State_ should be _Sent to Fossology_
+1 | Click on _Projects_ tab | _Projects_ page is displayed
+2 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
+3 | Fill mandatory _Name_ with a project name, change other fields if needed | Values are entered in the fields
+4 | Click _Click to add linked Projects_ | _Search Project_ dialog is displayed
+5 | Click _Search_ and _Select_ the project to be linked (e.g. created in TC01) | Dialog is closed and selected project is displayed under _Linked Projects_ section
+6 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
+7 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
+8 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+9 | Click _Cancel_ button | New project _Summary_ page is displayed
+10 | Click on _Projects_ tab | The new project should be added to the projects list
+11 | Check _Clearing Status_ by hovering mouse over the numbers. | The message should be _new release, under clearing..._
+12 | Send open release to clearing by clicking the button _Send to fossology_, under _Actions_ column | _Fossology Clearing_ dialog is displayed
+13 | Select the release to be sent for clearing and click _Send_ | _Sent_ message is displayed near the _Send to fossology_ button
+14 | Click on project name and check _Summary_ page | _Clearing details_ should have 1 for _Under clearing_
+15 | Click on _Clearing Status_ | The "Release Clearing State_ should be _Sent to Fossology_
 
 **TC03: Add a project with releases, no relations, remove a release, and send to clearing process**
 
 Step | Action | Result
 ---:|:-----|:----
-1-6 | Same as in TC02   
-6a | Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this project?_ message is displayed  
-6b | Click _OK_ | The project is removed from the list of _Linked Projects_  
-7 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
-8 | Click _Search by name_ and _Select_ more than one release to be added | Dialog is closed and selected releases are displayed under _Linked Releases_ section
-8a | Click on _Delete_ icon to delete one of the linked release| _Do you really want to remove the link to this release?_ message is displayed  
-8b | Click _OK_ | The release is removed from the list of _Linked Releases_
-9-16 | Same as in TC02   
+1-5 | Same as in TC02   
+5a | Click on _Delete_ icon to delete the linked project | _Do you really want to remove the link to this project?_ message is displayed  
+5b | Click _OK_ | The project is removed from the list of _Linked Projects_  
+6 | Click _Click to add Releases_ | _Search Release_ dialog is displayed
+7 | Click _Search by name_ and _Select_ more than one release to be added | Dialog is closed and selected releases are displayed under _Linked Releases_ section
+7a | Click on _Delete_ icon to delete one of the linked release| _Do you really want to remove the link to this release?_ message is displayed  
+7b | Click _OK_ | The release is removed from the list of _Linked Releases_
+8-15 | Same as in TC02   
 
 **TC04: Delete a project that is first linked to another project and then not linked**
 
@@ -68,14 +67,13 @@ Step | Action | Result
 
 Step | Action | Result
 ---:|:-----|:----
-1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
-2 | Click on _Projects_ tab | _Projects_ page is displayed
-3 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
-4 | Fill in all editable fields under _Basic Information_, _User Information_ and _Admin Information_ | Values are entered in the fields
-5 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
-6 | Click _Cancel_ button | New project _Summary_ page is displayed
-7 | Check all fields on _Summary_ page | Values are filled in correctly
-8 | Click _Edit_ button, modify some fields and _Update Project_ | Values are updated successfully
+1 | Click on _Projects_ tab | _Projects_ page is displayed
+2 | Click _Add Project_ | _New Project_ page is displayed with mandatory fields marked with red star
+3 | Fill in all editable fields under _Basic Information_, _User Information_ and _Admin Information_ | Values are entered in the fields
+4 | Click _Add Project_ | The page remain the same and the message _You are editing the original document._ is displayed
+5 | Click _Cancel_ button | New project _Summary_ page is displayed
+6 | Check all fields on _Summary_ page | Values are filled in correctly
+7 | Click _Edit_ button, modify some fields and _Update Project_ | Values are updated successfully
 
 **TC07: Duplicate an existing project**
 
