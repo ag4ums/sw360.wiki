@@ -30,23 +30,22 @@ Step | Action | Result
 
 Step | Action | Result
 ---:|:-----|:----
-1 | Sign In with a known user | User successfully signed in and _Home_ page is displayed
-2 | Click on _Components_ tab | _Components_ page is displayed
-3 | Click _Add Component_ | _New Component_ page is displayed with mandatory fields marked with red star
-4 | Fill in all editable fields under _Basic Information_ | Values are entered in the fields 
-5 | Click _Add Component_ | The page remain the same and the message _You are editing the original document._ is displayed
-6 | Click _Add Release_	| The page changes to _New Release Edit_ page
-7 | Fill in all editable fields under _Release Summary_ and _Release Repository_ | Values are entered in the fields
-8 | Click _Add Release_	| The page remain the same and the message _You are editing the original document._ is displayed
-9 | Click on _Linked Releases_ link | _Linked Releases_ page displayed successfully
-10 | _Click to add Releases_ | _Search Release_ dialog is displayed
-11 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
-12 | Click on _Clearing Details_ link | _Clearing Details_ dialog is displayed
-13 | Fill in all editable fields | Values are entered in the fields
-14 | Click on _Attachments_ link and upload a file | File attached successfully
-15 | Click _Update Release_ | _Release updated successfully!_ message is displayed
-16 | Check all fields of the release under _Summary_, _Linked Releases_, _Clearing Details_ and _Attachments_ | Values are filled in correctly
-17 | Click _Edit_ button, modify some fields and _Update Release_ | Values are updated successfully
+1 | Click on _Components_ tab | _Components_ page is displayed
+2 | Click _Add Component_ | _New Component_ page is displayed with mandatory fields marked with red star
+3 | Fill in all editable fields under _Basic Information_ | Values are entered in the fields 
+4 | Click _Add Component_ | The page remain the same and the message _You are editing the original document._ is displayed
+5 | Click _Add Release_	| The page changes to _New Release Edit_ page
+6 | Fill in all editable fields under _Release Summary_ and _Release Repository_ | Values are entered in the fields
+7 | Click _Add Release_	| The page remain the same and the message _You are editing the original document._ is displayed
+8 | Click on _Linked Releases_ link | _Linked Releases_ page displayed successfully
+9 | _Click to add Releases_ | _Search Release_ dialog is displayed
+10 | Click _Search by name_ and _Select_ a release to be added | Dialog is closed and selected release is displayed under _Linked Releases_ section
+11 | Click on _Clearing Details_ link | _Clearing Details_ dialog is displayed
+12 | Fill in all editable fields | Values are entered in the fields
+13 | Click on _Attachments_ link and upload a file | File attached successfully
+14 | Click _Update Release_ | _Release updated successfully!_ message is displayed
+15 | Check all fields of the release under _Summary_, _Linked Releases_, _Clearing Details_ and _Attachments_ | Values are filled in correctly
+16 | Click _Edit_ button, modify some fields and _Update Release_ | Values are updated successfully
 
 **TC04: Delete a component that is first linked to a project and then not, and a project**
 
@@ -99,3 +98,12 @@ Step | Action | Result
 
 Step | Action | Result
 ---:|:-----|:----
+1 | Search for an existing component and click _Edit_ | _You are editing the original document_ message is displayed
+2 | Click _Add Release_	| The page changes to _New Release Edit_ page
+3 | Fill in a release _Version_ and _CPE ID_ | Values are entered in the fields
+4 | Click _Vendor_ field | _Search Vendor_ dialog is displayed
+5 | Click _Add New Vendor_ | _Create New Vendor_ dialog is displayed
+6 | Fill in _Full name_, _Short name_ and _URL_ | Values are entered in the fields
+7 | Click _Add Vendor_ | Dialog closes and the new vendor is displayed in release _Vendor_ field
+8 | Click _Add Release_	| The page remain the same and the message _You are editing the original document._ is displayed
+9 | Click on component name link on top of the page | Summary page for the component is displayed. The new vendor for the new release, as well as existing vendors from previous releases are listed under _Vendors_ field for the component
