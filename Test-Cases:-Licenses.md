@@ -8,4 +8,7 @@ Step | Action | Result
 Step | Action | Result
 ---:|:-----|:----
 
-Check Export Licenses
+**TC03: Check Export Licenses**
+
+Step | Action | Result
+---:|:-----|:----
