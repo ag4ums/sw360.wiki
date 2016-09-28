@@ -19,3 +19,8 @@ Step | Action | Result
 15 | Check _My Task Submissions on _Home_ page | Status is _APPROVED_
 16 | Open the _Projects_ tab and click on previously modified project on step 7 | Project _Summary_ page displayed successfully
 17 | Check the moderation requested changes | Changes are visible in the corresponding fields
+
+**TC02: Decline moderation request, for visible projects by other users**
+
+Step | Action | Result
+---:|:-----|:----
