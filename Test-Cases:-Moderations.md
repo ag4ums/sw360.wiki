@@ -1,4 +1,4 @@
-**TC01: Accept moderation request, for editable projects by other users**
+**TC01: Accept moderation request, for visible projects by other users**
 
 Step | Action | Result
 ---:|:-----|:----
