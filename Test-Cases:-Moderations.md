@@ -31,3 +31,19 @@ Step | Action | Result
 15 | Check _My Task Submissions on _Home_ page | Status is _REJECTED_
 16 | Open the _Projects_ tab and click on previously modified project on step 7 | Project _Summary_ page displayed successfully
 17 | Check the moderation requested changes | Changes are not visible in the corresponding fields
+
+**TC03: Remove Me from Moderators for moderation request, for visible projects by other users**
+
+Step | Action | Result
+---:|:-----|:----
+1-11 | Same as in TC01
+12 | Click on _Remove Me from Moderators_ | _You are the last moderator for this request - you are not allowed to unsubscribe._ message is displayed (assuming only _First_ user was listed under _Moderators_ column in step 10) 
+13 | Click on _Decline Request_ | _You have declined the previous moderation request_ message is displayed, and State changes to _Rejected_
+14 | Edit the project and add a new moderator (e.g. _Third_ user) under _Moderators_ field | Project updated successfully.
+15 | Activate _Second_ browser instance | Instance is active
+16 | Edit the project and create a new moderation request | Moderation request was sent
+17 | Activate _First_ browser instance | Instance is active
+18 | Click on _Moderation_ page | The moderation request of _Second_ user is displayed with state _Pending_
+19 | Click on moderation request | _Moderation Change Project_ page is displayed, with proposed changes from step 7 listed
+20 | Click on _Remove Me from Moderators_ | _You are removed from the list of moderators for the previous moderation request. You have no open Requests._ message is displayed. Also the document is deleted from moderation list.
+21 | Login with the _Third_ user and check the _Moderation_ tab | The moderation request of _Second_ user is displayed with state _Pending_
