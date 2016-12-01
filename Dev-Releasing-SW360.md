@@ -34,6 +34,7 @@ This creates the tag and **pushes it to github**.
 $ mvn versions:set -DnewVersion=<b>1.3.0-SNAPSHOT</b>
 $ git add pom.xml \*\*/pom.xml
 $ git commit -m "set version to <b>1.3.0-SNAPSHOT</b>"
+$ git push origin master
 </pre>
 
 
