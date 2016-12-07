@@ -80,3 +80,4 @@ How to get into the sw360 development:
 1. [The FOSSology integration](Dev Fossology Integration)
 1. [How moderation requests work](Dev Moderation Requests)
 1. [Roles and access rights](Dev Role Authorisation Model)
+1. [Attachment Types Description](Attachment File Types)
