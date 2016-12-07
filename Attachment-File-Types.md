@@ -16,8 +16,8 @@ In summary, the following the types currently are as follows:
 | SCAN_RESULT_REPORT | n.a. | Just description what scanners found without conclusions |
 | SCAN_RESULT_REPORT_XML | n.a. | Just description what scanners found without conclusions in XML |
 | SOURCE_SELF | (should be) for sending to tools    | Source packages build self, because not available in the Internet |
-| BINARY | future: for sending to tool doing binary analysis | Binary fro the publisher |
-| BINARY_SELF | future: for sending to tool doing binary analysis | Binary fro the publisher |
+| BINARY | future: for sending to tool doing binary analysis | Binary from the publisher |
+| BINARY_SELF | future: for sending to tool doing binary analysis | Self build binary |
 | DECISION_REPORT | n.a. | Decision information ref. the component |
 | LEGAL_EVALUATION | n.a. | Internally created legal evaluation |
 | LICENSE_AGREEMENT | n.a. | Document describing the license agreement |
