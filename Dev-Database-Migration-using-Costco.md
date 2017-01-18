@@ -82,7 +82,7 @@ function(doc) {
   if ((doc.type == 'release') 
        && (doc.attachments)) {
     for (var attachment in doc.attachments) {
-      if (!doc.attachments[attachment].checkedBy) {
+      if (!doc.attachments[attachment].createdBy) {
         if (doc.attachments[attachment].attachmentType== 'SOURCE') {
           emit(doc._id, doc.attachments[attachment].filename);
         }
