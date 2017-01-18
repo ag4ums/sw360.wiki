@@ -70,3 +70,24 @@ function(doc) {
   return doc;
 }
 ```
+
+### More JavaScript Examples with CouchDB
+
+In addition to costco, also the couchdb map-reduce functions can help to track down issues in the data sets.
+
+The following example searched for attachments of type `SOURCE` at releases, which do not have the `createdBy` set:
+
+```
+function(doc) { 
+  if ((doc.type == 'release') 
+       && (doc.attachments)) {
+    for (var attachment in doc.attachments) {
+      if (!doc.attachments[attachment].checkedBy) {
+        if (doc.attachments[attachment].attachmentType== 'SOURCE') {
+          emit(doc._id, doc.attachments[attachment].filename);
+        }
+      }
+    }
+  }
+}
+```
