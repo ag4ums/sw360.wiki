@@ -91,3 +91,17 @@ function(doc) {
   }
 }
 ```
+
+The following example looks into date fields, in this case `createdOn`, and checks if it uses dots (for changing them into dashes).
+
+```
+function(doc) {
+  if(
+      (doc.type == 'release')
+      && (doc.createdOn.indexOf('.') !== -1)
+    )
+  {
+      emit(doc.name, doc)
+  }
+}
+```
