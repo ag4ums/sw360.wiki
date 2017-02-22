@@ -2,7 +2,7 @@ Welcome to the sw360portal wiki!
 
 ### Documentation
 
-1. For development, please see the [README.md](https://github.com/siemens/sw360/blob/master/README.md) file of the project first.
+1. For development, please see the [README.md](https://github.com/sw360/sw360portal/blob/master/README.md) file of the project first.
 1. Check the pages on the right widget of pages. Not every page there has a link on this page!
 1. See the sections below
 
