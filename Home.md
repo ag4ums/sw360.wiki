@@ -14,7 +14,7 @@ For using the sw360 as a user, please see the following basic workflows:
 1. Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
 1. Find information about the [role and access model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model)
 1. If you are interested in the concept about [moderation requests](https://github.com/sw360/sw360portal/wiki/Dev-Moderation-Requests), read the documentation here.
-1. Explaining fields and terms [fields and terms]().
+1. Explaining fields and terms [fields and terms](Fields and Terms).
 
 ### Deployment: how to install and setup sw360
 
