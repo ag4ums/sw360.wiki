@@ -1,10 +1,10 @@
-#How to Check for Vulnerabilities Affecting Your Project  
+# How to Check for Vulnerabilities Affecting Your Project  
 
 The CVE-Search service of SW360 checks for vulnerabilities that affect releases present in SW360. 
 The CVE-search service runs automatically at the time that has been scheduled by one of the `SW360-admins`.
 Typically, this will happen at night. So, in the beginning, SW360 does not know any vulnerabilities for your project.
 
-##Vulnerabilites in the Project Portlet
+## Vulnerabilites in the Project Portlet
 
 After a CVE-search run has been finished, you can see the number of vulnerabilities associated with your project in the `Projects Portlet`.
 To that end, open the `Projects Portlet` and click on your project:
@@ -17,7 +17,7 @@ Whenever this number is positive, the bullet surrounding the numbers will be red
  
 ![](./images/UCVulnerabilitiesProject/02_NumberOfVulnerabilities.png)
 
-##The Vulnerabilities Tab
+## The Vulnerabilities Tab
 To view (and to rate the vulnerabilities for the project), click on the `Vulnerabilities Tab`. A list of vulnerabilities occurs. Each vulnerability has been found
  for one of the releases that are directly linked to your project. In the first column, you see the name of that release.
 
@@ -31,7 +31,7 @@ Below the table, you see a report about how many vulnerabilities in your project
 For more details on `distances`, `matches` and `needles`, click [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#heuristics). 
 In the column `Title`, the `External id` is repeated, and in the mouse-over, you can read the `description` of the vulnerability.
 
-##Evaluating Vulnerabilities for your Project
+## Evaluating Vulnerabilities for your Project
 If you are allowed to edit the project, you can also `rate` the relevance of the vulnerability for your project. In this case, the column `Relevance for project` contains
 drop-down menus, where you can select a `rating` for each vulnerability (compare [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#vulnerability-rating-for-projects)). 
 To change the rating for a project, simply select a different value from the drop-down menu, enter a comment and click `OK`. 
