@@ -13,11 +13,11 @@ For using the sw360 as a user, please see the following basic workflows:
 * Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
 * Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
 
-#### Special use cases
+#### Particular Use Cases
 
 * Use case description importing projects, releases with licenses [BDP Import](User-Use-Case:-BDP-Import)
-* Use case description how to [manage vulnerabilities in your project](User-Use-Case:-Check-Vulnerabilities-for-Your-Project)
-* User documentation how to [use the cve-search] server (User-Use-Case:-Scheduling-CVE-Search-by-Admins)
+* Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
+* User documentation how to [use the cve-search server](User-Use-Case%3A-Scheduling-CVE-Search-by-Admins)
 * Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
 
 #### Explaining how it works
