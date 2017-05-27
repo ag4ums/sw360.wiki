@@ -59,9 +59,9 @@ After installing sw360portal more topics may include:
 
 sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
 
-1. [Introduction and Scope](Dev Arch General)
-2. [High Level View](Dev Arch View)
-3. [Architecture Topics](Dev Arch Topics)
+1. [Introduction and Scope](Dev-Arch-General)
+2. [High Level View](Dev-Arch-View)
+3. [Architecture Topics](Dev-Arch-Topics)
 
 ### Developing for sw360portal
 
