@@ -55,6 +55,14 @@ After installing sw360portal more topics may include:
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
 
+### Architecture documentation
+
+sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
+
+1. [Introduction and Scope](Dev Arch General)
+2. [High Level View](Dev Arch View)
+3. [Architecture Topics](Dev Arch Topics)
+
 ### Developing for sw360portal
 
 The sw360portal is Java-based application consisting of two main parts:
