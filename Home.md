@@ -1,32 +1,32 @@
 Welcome to the sw360portal wiki!
 
-### Documentation
+# Documentation
 
 1. For development, please see the [README.md](https://github.com/sw360/sw360portal/blob/master/README.md) file of the project first.
 1. Check the pages on the right widget of pages. Not every page there has a link on this page!
 1. See the sections below
 
-### Using sw360
+## Using sw360
 
 For using the sw360 as a user, please see the following basic workflows:
 
 * Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
 * Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
 
-#### Particular Use Cases
+### Particular Use Cases
 
 * Use case description importing projects, releases with licenses [BDP Import](User-Use-Case:-BDP-Import)
 * Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
 * User documentation how to [use the cve-search server](User-Use-Case%3A-Scheduling-CVE-Search-by-Admins)
 * Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
 
-#### Explaining how it works
+### Explaining how it works
 
 1. Find information about the [role and access model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model)
 1. If you are interested in the concept about [moderation requests](https://github.com/sw360/sw360portal/wiki/Dev-Moderation-Requests), read the documentation here.
 1. Explaining [[fields and terms|User Fields and Terms]]
 
-### Deployment: how to install and setup sw360
+## Deployment: how to install and setup sw360
 
 In order to install sw360, you can choose between the following ways:
 
@@ -38,7 +38,7 @@ In order to install sw360, you can choose between the following ways:
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
-#### Portal deployment: next steps
+### Portal deployment: next steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
@@ -47,7 +47,7 @@ Once the vagrant deployment is ready, a couple of additional steps need to be ap
 1. [Setup Secure Deployment](Deploy-Secure-Deployment)
 1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
 
-#### Portal deployment: adminstration issues
+### Portal deployment: adminstration issues
 
 After installing sw360portal more topics may include:
 
@@ -55,7 +55,7 @@ After installing sw360portal more topics may include:
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
 
-### Architecture documentation
+## Architecture documentation
 
 sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
 
@@ -63,7 +63,7 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 2. [High Level View](Dev-Arch-View)
 3. [Architecture Topics](Dev-Arch-Topics)
 
-### Developing for sw360portal
+## Developing for sw360portal
 
 The sw360portal is Java-based application consisting of two main parts:
 
@@ -81,7 +81,7 @@ As basic introduction, the dev ops works as following:
 1. Contributions are made through pull requests
 1. We do conversations directly on issues and pull requests
 
-#### How to get into the sw360 development
+### How to get into the sw360 development
 
 1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
 1. [Adding a new backend service](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
