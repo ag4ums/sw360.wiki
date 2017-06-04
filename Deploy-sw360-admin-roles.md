@@ -14,4 +14,5 @@ When defining permissions the idea is to reduce the permissions to the lowest le
 The following screenshot show a possible role configuration:
 
 
+
 With this role configuration
