@@ -11,7 +11,7 @@ First steps:
 
 When defining permissions the idea is to reduce the permissions to the lowest level possible. Just allow for changing users.
 
-The following screenshot show a possible role configuration:
+The following screenshot shows the minimal role configration:
 
 
 
