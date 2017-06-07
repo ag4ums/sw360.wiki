@@ -1,48 +1,70 @@
 Welcome to the sw360portal wiki!
 
-### Documentation
+# Documentation
 
-1. For development, please see the [README.md](https://github.com/siemens/sw360/blob/master/README.md) file of the project first.
+1. For development, please see the [README.md](https://github.com/sw360/sw360portal/blob/master/README.md) file of the project first.
 1. Check the pages on the right widget of pages. Not every page there has a link on this page!
 1. See the sections below
 
-### Using sw360
+## Using sw360
 
 For using the sw360 as a user, please see the following basic workflows:
 
-1. Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
-1. Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
+* Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
+* Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
+
+### Particular Use Cases
+
+* Use case description importing projects, releases with licenses [BDP Import](User-Use-Case:-BDP-Import)
+* Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
+* User documentation how to [use the cve-search server](User-Use-Case%3A-Scheduling-CVE-Search-by-Admins)
+* Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
+
+### Explaining how it works
+
 1. Find information about the [role and access model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model)
 1. If you are interested in the concept about [moderation requests](https://github.com/sw360/sw360portal/wiki/Dev-Moderation-Requests), read the documentation here.
+1. Explaining [[fields and terms|User Fields and Terms]]
 
-### Deployment: how to install and setup sw360
+## Deployment: how to install and setup sw360
 
-In order to install sw360, you can choose between two ways:
+In order to install sw360, you can choose between the following ways:
 
 * Use the Vagrant-based installation. Please refer to the [sw360 vagrant project](https://github.com/sw360/sw360vagrant) and the included Readme file. Basic prerequisites are
- * VirtualBox
- * Vagrant
- * Presumeably a git client
+  * VirtualBox
+  * Vagrant
+  * Presumeably a git client
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
+* Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
+* Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
-#### Portal deployment: next steps
+### Portal deployment: next steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
-1. [Setup liferay / sw360](Deploy Liferay)
-1. [Setup of connection with Fossology](Deploy FOSSology)
+1. [Setup liferay / sw360](Deploy-Liferay)
+1. [Setup of connection with Fossology](Deploy-FOSSology)
 1. [Setup Secure Deployment](Deploy-Secure-Deployment)
-1. [More information on how to user sw360vagrant on Windows](Deploy sw360 on Windows (with Vagrant))
+1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
 
-#### Portal deployment: adminstration issues
+### Portal deployment: adminstration issues
 
 After installing sw360portal more topics may include:
 
-1. [How to export data and import it to a new instance](Deploy Export and Import)
-1. [How to migrate an existing sw360portal to a new instance](Deploy Migrating to a new Server)
-1. [Using costco to modify the couchdb database](Dev Database Migration using Costco)
+1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
+1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
+1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
+1. Adding more [rights to sw360 admin role](Deploy-sw360-admin-roles), so it can change other user's roles 
 
-### Developing for sw360portal
+## Architecture documentation
+
+sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
+
+1. [Introduction and Scope](Dev-Arch-General)
+2. [High Level View](Dev-Arch-View)
+3. [Architecture Topics](Dev-Arch-Topics)
+
+## Developing for sw360portal
 
 The sw360portal is Java-based application consisting of two main parts:
 
@@ -55,29 +77,29 @@ The sw360portal is Java-based application consisting of two main parts:
 As basic introduction, the dev ops works as following:
 
 1. We are issue-based, please do not hesitate to create issues - also for _questions_ (and set the issue tag)
-1. The issues are organised by milestones which represent releases. Milestone are meant to be useful packages of work done
+1. The issues are organised by milestones which [do not represent releases anymore](Dev-Releasing-SW360). Milestone are meant to be useful packages of work done
 1. We use the waffle board in order to organize our work
 1. Contributions are made through pull requests
 1. We do conversations directly on issues and pull requests
 
-How to get into the sw360 development:
+### How to get into the sw360 development
 
-1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Frontend)
+1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
 1. [Adding a new backend service](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
-1. [Changing the data model](Dev Adding Fields to New Classes)
-1. [Infrastructure overview](Dev Infrastructure Overview)
+1. [Changing the data model](Dev-Adding-Fields-to-New-Classes)
+1. [Infrastructure overview](Dev-Infrastructure-Overview)
 
 #### Developer Operations
 
-1. [Definiton of done and code style](Dev DoD and Style)
-1. [Creating a sw360 release](Dev Releasing SW360)
-1. [Brief notes on the jgiven testing](Dev Testing Frameworks)
-1. [For help with problems, you might want to check that](Dev Troubleshooting)
+1. [Definiton of done and code style](Dev-DoD-and-Style)
+1. [Creating a sw360 release](Dev-Releasing-SW360)
+1. [Brief notes on the jgiven testing](Dev-Testing-Frameworks)
+1. [For help with problems, you might want to check that](Dev-Troubleshooting)
 
 #### Particular topics and technical notes
 
-1. [Filtering in portlets](Dev Filtering in Portlets)
-1. [The FOSSology integration](Dev Fossology Integration)
-1. [How moderation requests work](Dev Moderation Requests)
-1. [Roles and access rights](Dev Role Authorisation Model)
-1. [Attachment Types Description](Dev Attachment File Types)
+1. [Filtering in portlets](Dev-Filtering-in-Portlets)
+1. [The FOSSology integration](Dev-Fossology-Integration)
+1. [How moderation requests work](Dev-Moderation-Requests)
+1. [Roles and access rights](Dev-Role-Authorisation-Model)
+1. [Attachment Types Description](Dev-Attachment-File-Types)

@@ -1,8 +1,8 @@
-#How to Import Projects from BDP into SW360
+# How to Import Projects from BDP into SW360
 
 This page explains how to import a project from BDP into SW360 via the SW360 UI. 
 
-##The Project Import Portlet
+## The Project Import Portlet
 
 In SW360, open the `Import Portlet` as follows:
 
@@ -32,7 +32,7 @@ Click `Import` if you are content with the choice. Now, SW360 tries to import yo
 The import might fail for some projects. The reason usually is that these projects have been imported earlier and already exist in SW360.
 In this case, SW360 does not re-import or overwrite the project. But all new projects are still imported.
 
-##Inspecting the Results
+## Inspecting the Results
 
 The imported `project`, `components` and `licenses` can be viewed in the `Projects Portlet`, `Components Portlet` or `License Portlet` respectively.
 Note that a `component` in BDP becomes a `release` in SW360. To view such a release for example, first open the `Components Portlet` and click on the name of the component:
