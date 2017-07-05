@@ -10,14 +10,15 @@ The definition of done helps to set a common understanding for solving a ticket.
 #### Definition of done items
 
 * File headers in file OK
- * GPLv2 w/ classpath exception license
- * Or, if the file is too small, configuration file: license note (see code style)
- * Copyright and author
+  * EPL-1.0 license header
+  * Or, if the file is too small, configuration file: license note (see code style)
+  * Copyright and author
 
 * Avoid (serious) compiler warnings
- * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
- * Rebase onto current master so that a fast forward merge is possible
- * That means that merge to master is prepared
+  * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
+  * Rebase onto current master so that a fast forward merge is possible
+  * That means that merge to master is prepared
+  * use conventional changelog for commit messages: https://conventionalcommits.org/
 
 * No breaking test
  * Unit testing as it is already present
