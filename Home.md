@@ -72,7 +72,24 @@ The sw360portal is Java-based application consisting of two main parts:
 1. A Java-based servlet offering Thrift interfaces that allows the Liferay part and other applications to manage and store data
 1. In the backend, couchdb is used for storing project, component, release and license information as well as attachments.
 
-#### Basic topics
+#### Contributing: Submitting Issues
+
+Please report issues to the issue tracker, but please keep also in mind that someone else has to read them! Issues should include:
+
+* What you intended to do
+* What did you observe
+* Why do you think it is wrong
+* Screenshots of what you have observed presumably gone wrong or link to pages were another person can follow
+* Version where you have observed this.
+* Common written English and use of line breaks!!! Use the preview function!
+
+Please refer to the following pages:
+
+* https://issues.apache.org/bugwritinghelp.html
+* https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines
+* https://www.joelonsoftware.com/2000/11/08/painless-bug-tracking/
+
+#### Development Workflow
 
 As basic introduction, the dev ops works as following:
 
