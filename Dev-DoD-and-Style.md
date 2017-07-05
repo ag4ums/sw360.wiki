@@ -21,23 +21,23 @@ The definition of done helps to set a common understanding for solving a ticket.
   * use conventional changelog for commit messages: https://conventionalcommits.org/
 
 * No breaking test
- * Unit testing as it is already present
- * You have more - use them!
+  * Unit testing as it is already present
+  * You have more - use them!
 
 * New test
- * For new / added functionality
+  * For new / added functionality
 
 * Documentation
- * in the Githuib Wiki-Section, if you have done something new
- * At least a technical note for newly added functionality
+  * in the Githuib Wiki-Section, if you have done something new
+  * At least a technical note for newly added functionality
 
 * **Review**
- * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
- * DoD items reached
- * Design / architecture issues
- * Community contribution suitability
- * Issue coverage (does it actually solve the problem?)
- * Explicitly:
+  * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
+  * DoD items reached
+  * Design / architecture issues
+  * Community contribution suitability
+  * Issue coverage (does it actually solve the problem?)
+  * Explicitly:
 ```
 review-by:email@domain.com
 ```
