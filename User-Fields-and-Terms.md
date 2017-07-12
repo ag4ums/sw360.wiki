@@ -34,9 +34,9 @@
 
 | Value  | Description  |
 |---|---|
-| NOT_CHECKED | ? |
-| CHECKED  | ? |
-| INCORRECT  | t.b.d. | 
+| NOT_CHECKED | No one has yet looked at this and verified it. |
+| CHECKED  | It is verified. |
+| INCORRECT  | It was decided that the verification should be rejected. | 
 
 #### Software Mainline States
 
