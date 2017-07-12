@@ -54,20 +54,20 @@
 
 | Value  | Description.  |
 |---|---|
-| DOCUMENT |   |
-| SOURCE |   |
-| DESIGN  |   |
-| REQUIREMENT  |   |
-| CLEARING_REPORT  |   |
-| COMPONENT_LICENSE_INFO_XML  |   |
-| COMPONENT_LICENSE_INFO_COMBINED  |   |
-| SCAN_RESULT_REPORT  |   |
-| SCAN_RESULT_REPORT_XML  |   |
-| SOURCE_SELF  |   |
-| BINARY  |   |
-| BINARY_SELF  |   |
-| DECISION_REPORT  |   |
-| LEGAL_EVALUATION  |   |
-| LICENSE_AGREEMENT  |   |
-| SCREENSHOT  |   |
-| OTHER  |   |
+| DOCUMENT | justa document |
+| SOURCE | original course code |
+| DESIGN  | design document  |
+| REQUIREMENT  | requirements document  |
+| CLEARING_REPORT  | OSS licensing reporting  |
+| COMPONENT_LICENSE_INFO_XML  | XML document with licenseing information - e.g. SPDX  |
+| COMPONENT_LICENSE_INFO_COMBINED  | XML document with licensing information covering multiple componnts at once - e.g. SPDX |
+| SCAN_RESULT_REPORT  | Output what a scanner for licenses has found |
+| SCAN_RESULT_REPORT_XML  | Output what a scanner for licenses has found this time in XML |
+| SOURCE_SELF  | Self assembled source code distribution  |
+| BINARY  | Binary of component from vendor  |
+| BINARY_SELF  | Self built binary |
+| DECISION_REPORT  |  documenting importing decisions for using this item |
+| LEGAL_EVALUATION  | Some legal evaluation created for this item |
+| LICENSE_AGREEMENT  | A ruling license agreement for this item, note that this could be for commercial software for example  |
+| SCREENSHOT  | Screenshot, usually screenshot of the Website with licensing information |
+| OTHER  |  anything that dos not match to the given above |
