@@ -25,12 +25,30 @@ When RequireJS is enabled with the above include, all libraries can be accessed 
 To migrate a JSP to use RequireJS the following steps have to be done:
 
 1. Enable RequireJS support by including `requirejs.jspf`
-1. Enclose the existing code in a `require`-function
+1. Enclose the existing code in a `require`-function (**Attention:** Also read "Co-existence with AUI().use()" below)
 1. Remove existing `script`-tags that loads the javascript files "manually"
 1. Rewrite code that access functions inside the new `require`-function from outside (e.g. click handlers, see below)
 
+## Co-existence with AUI().use()
+If you need to use AUI().use() in your code, e.g. to grab the PortletURL object, you have to call this function first and call `require` inside. Otherwise the code may not be executed correclty if the 'Drag&Drop' error occurs to early during page loading:
+
+    AUI().use('liferay-portlet-url', function () {
+        require(['jquery', 'component/searchfield') {
+            // AUI and require modules loaded and available
+        });
+    });
+
 ## Migrate click-handlers
-t.b.d.
+Since none of the defined functions remains in the global scope click handlers defined in the attributes of a tag would no longer work. Use jQuery to attach a click handler instead:
+
+    $('#exportSpreadsheetButton').on('click.components', exportSpreadsheet)
+
+This click handler is added inside the RequireJS-scope where the function `exportSpreadsheet` is defined.
+You may also attach handler for distinct elements in each row of a table:
+
+    $('#componentsTable').on('click.components', 'img.delete', function(event) {
+         // do stuff
+    });
 
 ## Make a component out of a javascript file or function
 There are several javascript files and functions below `/html/js'. They can be make compatible to RequireJS as follows:
