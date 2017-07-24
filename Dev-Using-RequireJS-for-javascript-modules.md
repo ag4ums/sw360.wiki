@@ -1,8 +1,8 @@
 # Status quo
 Today most of the javascript code runs in the global namespace. This increases the risk of overwriting symbols in the global namespace due to different libraries and snippets.
 
-# Proposal
-We should use RequireJS (http://requirejs.org/) to modularize our code and to have clear namespaces for each component. In addition some of the code may be reused more easily. Other advantages:
+# Goal
+We want to use RequireJS (http://requirejs.org/) to modularize our code and to have clear namespaces for each component. In addition some of the code may be reused more easily. Other advantages:
 - libraries like jquery or datatables can be imported by name but without a specified version
 - if necessary, specific versions can be imported for parts of the page
 - it is very easy to only load needed dependencies
@@ -15,8 +15,8 @@ There is a new jspf-file to be included in jsps to enable RequireJS support:
 
 When RequireJS is enabled with the above include, all libraries can be accessed and code can be scoped:
 
-    require(['jquery', 'component/searchfield', 'component/confirm', /* jquery-plugins: */ 'datatables', 'jquery-ui'], function($, searchfield, confirm) {
-        // code goes here, libraries can be used through the variables $, searchfield and confirm
+    require(['jquery', 'module/quickfilter', 'module/confirm', /* jquery-plugins: */ 'datatables', 'jquery-ui'], function($, quickfilter, confirm) {
+        // code goes here, libraries can be used through the variables $, quickfilter and confirm
         // Note: jquery-plugins does not have to be bound to variables since they directly register themselves in the jquery object
     });
 
@@ -33,7 +33,7 @@ To migrate a JSP to use RequireJS the following steps have to be done:
 If you need to use AUI().use() in your code, e.g. to grab the PortletURL object, you have to call this function first and call `require` inside. Otherwise the code may not be executed correclty if the 'Drag&Drop' error occurs to early during page loading:
 
     AUI().use('liferay-portlet-url', function () {
-        require(['jquery', 'component/searchfield') {
+        require(['jquery', 'module/quickfilter') {
             // AUI and require modules loaded and available
         });
     });
@@ -50,25 +50,45 @@ You may also attach handler for distinct elements in each row of a table:
          // do stuff
     });
 
-## Make a component out of a javascript file or function
+## Make a module out of a jspf-include
+There are many jspf-includes which contain html as well as javascript code. They should be converted as followed:
+
+1. Move the javascript code to an own file. Place it below the 'html/js'-folder, following the same structure as the jspf-file. If the jspf-file is `html/components/includes/vendors/addVendor.jspf` place the javascript code in the file `js/components/includes/vendors/addVendor.js`.
+
+1. Enclose the code in a define statement to define a new module:
+
+    define('components/includes/vendors/addVendor', [ /* dependencies */ ], function() {
+        // define module code
+    });
+
+In order to use the new module include the jspf-file and load the js-code via RequireJS:
+
+    <%@ include "html/components/includes/vendors/addVendor.jspf" %>
+    
+    require(['components/includes/vendors/addVendor'], function(addVendor) {
+        // use addVendor
+    });
+
+## Make a module out of a javascript file or function
 There are several javascript files and functions below `/html/js'. They can be make compatible to RequireJS as follows:
 
 1. Create a new file inside `/html/js/component` with a proper name that describes the functionality for the new component
-1. Define the component and point to the legacy function, e.g.
+1. Define the module and point to the legacy function, e.g.
 
-        define('component/confirm', ['jquery', /* jquery-plugins: */ 'jquery-confirm'], function($) {
+        define('module/confirm', ['jquery', /* jquery-plugins: */ 'jquery-confirm', /* legacy code */ 'main' ], function($) {
             return {
                 confirmDeletion: deleteConfirmed /* pointer to legacy method in main.js */
             };
         });
 
-1. Afterwards the component can be loaded using the name `component/confirm`, e.g.
+1. Afterwards the module can be loaded using the name `component/confirm`, e.g.
 
-        require(['component/confirm'], function(confirm) {
+        require(['module/confirm'], function(confirm) {
             confirm.confirmDeletion(/*...*/);
         });
 
-**Note** The legacy function should be moved inside the component as soon as the function is no longer accessed directly but via RequireJS only.
+**Note** The legacy function should be moved inside the module as soon as the function is no longer accessed directly but via RequireJS only.
+**Note** You can also require legacy javascript files if you need them as dependency as pointed out in the examples above.
 
 
 
