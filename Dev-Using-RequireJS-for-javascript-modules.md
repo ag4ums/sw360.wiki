@@ -57,17 +57,17 @@ There are many jspf-includes which contain html as well as javascript code. They
 
 1. Enclose the code in a define statement to define a new module:
 
-    define('components/includes/vendors/addVendor', [ /* dependencies */ ], function() {
-        // define module code
-    });
+        define('components/includes/vendors/addVendor', [ /* dependencies */ ], function() {
+            // define module code
+        });
 
 In order to use the new module include the jspf-file and load the js-code via RequireJS:
 
-    <%@ include "html/components/includes/vendors/addVendor.jspf" %>
-    
-    require(['components/includes/vendors/addVendor'], function(addVendor) {
-        // use addVendor
-    });
+        <%@ include "html/components/includes/vendors/addVendor.jspf" %>
+        
+        require(['components/includes/vendors/addVendor'], function(addVendor) {
+            // use addVendor
+        });
 
 ## Make a module out of a javascript file or function
 There are several javascript files and functions below `/html/js'. They can be make compatible to RequireJS as follows:
