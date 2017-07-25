@@ -17,7 +17,7 @@ This part describes how to setup a new liferay instance after you went through t
 
      Control Panel -> Configuration -> Users(on the right) ->  Default User Associations
 
-     check ```Apply``` to Existing Users 
+     check ```Apply to Existing Users``` 
      write in Sites: ```SW360 ```
      save (on the right)
 
