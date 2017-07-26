@@ -20,6 +20,17 @@ When RequireJS is enabled with the above include, all libraries can be accessed 
         // Note: jquery-plugins does not have to be bound to variables since they directly register themselves in the jquery object
     });
 
+**Note**: since not all code is using RequireJS at the moment it is highly recommended to include RequireJS just before the script tag using it. DO NOT include it at the beginning of the file! Therefore use the following pattern:
+
+    <%@ include file="/html/utils/includes/requirejs.jspf" %>
+    <script>
+        require(['jquery'], function($) {
+            // js stuff
+        });
+    </script>
+
+**Explanation**: some the the jQuery-plugins are already module safe. This means the look if something like RequireJS is available and - if this is the case - register themselves as anonymous modules. If someone in some include in the page loads such a plugin via script plugin it may happen that the plugins registers itself twice as an anonymous module which causes errors in RequireJS. Loading RequireJS after all script tags will prevent this and ensure that every plugin is only registered once.
+
 # Migration
 ## Migrate a JSP
 To migrate a JSP to use RequireJS the following steps have to be done:
