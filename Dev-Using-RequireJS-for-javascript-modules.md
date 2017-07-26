@@ -35,7 +35,7 @@ When RequireJS is enabled with the above include, all libraries can be accessed 
 ## Migrate a JSP
 To migrate a JSP to use RequireJS the following steps have to be done:
 
-1. Enable RequireJS support by including `requirejs.jspf`
+1. Enable RequireJS support by including `requirejs.jspf`. Do it JUST before the script tag with the main code (see NOTE above).
 1. Enclose the existing code in a `require`-function (**Attention:** Also read "Co-existence with AUI().use()" below)
 1. Remove existing `script`-tags that loads the javascript files "manually"
 1. Rewrite code that access functions inside the new `require`-function from outside (e.g. click handlers, see below)
