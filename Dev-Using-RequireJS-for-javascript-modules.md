@@ -20,7 +20,7 @@ When RequireJS is enabled with the above include, all libraries can be accessed 
         // Note: jquery-plugins does not have to be bound to variables since they directly register themselves in the jquery object
     });
 
-**Note**: since not all code is using RequireJS at the moment it is highly recommended to include RequireJS just before the script tag using it. DO NOT include it at the beginning of the file! Therefore use the following pattern:
+**NOTE/WARNING**: since not all code is using RequireJS at the moment it is highly recommended to include RequireJS just before the script tag using it. DO NOT include it at the beginning of the file! Therefore use the following pattern:
 
     <%@ include file="/html/utils/includes/requirejs.jspf" %>
     <script>
