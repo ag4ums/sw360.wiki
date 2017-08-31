@@ -66,7 +66,7 @@ _MODIFY liferay-portlet.xml_
 In the next step we need one java implemetation class to generated the liferay friendly urls. <br>
 Liferay provides the "DefaultFriendlyURLMapper" class to create the urls based on our rules.
 <br>
-The liferay friendly url mapper configuration is placed after <icon\> and before <instanceable> tag.
+The liferay friendly url mapper configuration is placed after `icon` and before `instanceable` tag.
 
 ### Friendly URL Mapper result
 
@@ -77,11 +77,11 @@ http://localhost:8080/web/guest/examples/-/example/action/new
 <br>
 
 1. The liferay framework will add "-" (dash)
-1. Friendly URL mapper name which is configured in <friendly-url-mapping> (liferay-portlet.xml) element
-1. Pattern name with generated paramaters wich is same as in <pattern> (example-friendly-url-mapper.xml) defined.
+1. Friendly URL mapper name which is configured in `friendly-url-mapping` (liferay-portlet.xml) element
+1. Pattern name with generated paramaters wich is same as in `pattern` (example-friendly-url-mapper.xml) defined.
 
 ### Additional
 
 Friendly URL mapper functionality is not working if the portletURL API is used to generate the liferay URL in local javascript. <br>
-It is helpfull to generate <portlet:renderURL> placeholder and replace them by using dummy values.
+It is helpfull to generate `portlet:renderURL` placeholder and replace them by using dummy values.
 
