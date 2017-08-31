@@ -76,3 +76,11 @@
 | LICENSE_AGREEMENT  | A ruling license agreement for this item, note that this could be for commercial software for example  |
 | SCREENSHOT  | Screenshot, usually screenshot of the Website with licensing information |
 | OTHER  |  anything that dos not match to the given above |
+
+### CheckStatus 
+
+| Value  | Description.  |
+|---|---|
+| NOTCHECKED | Default value after upload. |
+| ACCEPTED | Reviewed and confirmed attachment. |
+| REJECTED | Document or attachment cannot be used. |
