@@ -5,7 +5,7 @@ These long URLs of links or forms are mostly not readable and its not easy to sh
 
 General liferay portlet URL: <br>
 ```
-http://localhost:8080/web/guest/home?p_p_id=example_WAR_ExamplePortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_example_WAR_ExamplePortlet_javax.portlet.action=new
+http://localhost:8080/web/guest/examples?p_p_id=example_WAR_ExamplePortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_example_WAR_ExamplePortlet_javax.portlet.action=new
 ```
 
 Explanation of the liferay request parameters: <br>
@@ -72,13 +72,13 @@ The liferay friendly url mapper configuration is placed after <icon\> and before
 
 **Liferay will generate the following friendly URL** <br>
 ```
-http://localhost:8080/web/guest/exmaple/-/example/action/new
+http://localhost:8080/web/guest/examples/-/example/action/new
 ```
 <br>
-- Liferay then will add – (dash)
-- Next is submit-name which is same as <friendly-url-mapping> element’s value. It means whatever value we give to this element, will be appended after – (dash) in final friendly URL
-Next to it is /add which is nothing but the pattern value in router (friendly-url-router.xml) file.
-
+* Liferay then will add – (dash)
+* Next is submit-name which is same as <friendly-url-mapping> element’s value. It means whatever value we give to this element, will be appended after – (dash) in final friendly URL
+* Next to it is /add which is nothing but the pattern value in router (friendly-url-router.xml) file.
+<br>
 
 ### Additional
 
