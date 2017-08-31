@@ -19,7 +19,7 @@ Explanation of the Liferay request parameters: <br>
 
 ### Friendly URL Mapper
 
-Liferay provides a mechanism to shorten the generated urls by using the Friendly URL Mapper feature. <br>
+Liferay provides a mechanism to shorten the generated urls by using the Friendly URL Mapper feature. <br> <br>
 How to configure the friendly URL Mapper in Liferay? <br> <br>
 **Configuration of URL routes in XML files** <br>
 
@@ -51,7 +51,7 @@ Explanation of the Liferay Friendly Mapper route parameters: <br>
 **overridden-parameter:** Parameter that should be set to a certain value when a URL is recognized <br>
 <br>
 It is necessary to order the parameters as described above. <br>
-These files should located in the resources folder otherwise Apache Tomcat cannot initialize the XML routes. <br>
+These files should located in the resources folder otherwise they will not be available on Apache Tomcat and cannot be initialized by Liferay. <br>
 <br>
 **Configuration of friendly URL Java class** <br>
 <br>
