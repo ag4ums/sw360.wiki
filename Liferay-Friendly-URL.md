@@ -11,7 +11,7 @@ http://localhost:8080/web/guest/examples?p_p_id=example_WAR_ExamplePortlet&p_p_l
 Explanation of the Liferay request parameters: <br>
 **p_p_id:** The portlet ID (example_WAR_ExamplePortlet)<br>
 **p_p_state:** Liferay windows pages state - 1 (normal) 2 (maximize) 3 (minimize) <br>
-**p_p_mode**: Mode of the portlet loke like - view edit help <br>
+**p_p_mode**: Mode of the portlet look like - view edit help <br>
 **p_p_lifecycle:** this is life cycle of portlet  0 (render) 1 (action) 2 (server) <br>
 **p_p_col_id:** The reference ID of the column in Liferay template <br>
 **p_p_col_pos:** Specifiy the column position if the the layout having more than one columns. <br>
@@ -46,12 +46,12 @@ Explanation of the Liferay Friendly Mapper route parameters: <br>
 **route:** Single route element entry  <br>
 **pattern:** Pattern of the mapped friendly URL (visible in address bar) <br>
 **generated-parameter:** These parameters will be generated from parameters in the request URL <br>
-**ignored-parameter:** These parameters will be ingored and not included in gnerated URLs <br>
+**ignored-parameter:** These parameters will be igored and not included in generated URLs <br>
 **implicit-parameter:** Used for static attributes which can be ignored by recognition <br>
 **overridden-parameter:** Parameter that should be set to a certain value when a URL is recognized <br>
 <br>
 It is necessary to order the parameters as described above. <br>
-These files should located in the resources folder otherwise tomact can not initialize the XML routes. <br>
+These files should located in the resources folder otherwise Apache Tomcat cannot initialize the XML routes. <br>
 <br>
 **Configuration of friendly URL Java class** <br>
 <br>
@@ -82,5 +82,4 @@ http://localhost:8080/web/guest/examples/-/example/action/new
 
 ### Additional
 
-Friendly URL mapper functionality is not working if the portletURL API is used to generate the Liferay URL in local Javascript. <br>
-It is helpful to generate `portlet:renderURL` placeholder and replace them by using dummy values.
+Friendly URL Mapper functionality is not working if the portletURL API is used to generate the Liferay URL in local Javascript. It is helpful to generate `portlet:renderURL` placeholder and replace them by using dummy values.
