@@ -11,11 +11,11 @@ http://localhost:8080/web/guest/examples?p_p_id=example_WAR_ExamplePortlet&p_p_l
 Explanation of the Liferay request parameters: <br>
 **p_p_id:** The portlet ID (example_WAR_ExamplePortlet)<br>
 **p_p_state:** Liferay windows pages state - 1 (normal) 2 (maximize) 3 (minimize) <br>
-**p_p_mode**: Mode of the portlet look like - view edit help <br>
-**p_p_lifecycle:** This is life cycle of portlet  0 (render) 1 (action) 2 (server) <br>
+**p_p_mode**: Mode of the portlet look like - (view) (edit) (help) <br>
+**p_p_lifecycle:** This is life cycle of portlet - 0 (render) 1 (action) 2 (server) <br>
 **p_p_col_id:** The reference ID of the column in Liferay template <br>
-**p_p_col_pos:** Specifiy the column position if the the layout having more than one columns. <br>
-**p_p_col_count:** Shows the no of columns in the current layout.
+**p_p_col_pos:** Specifiy the column position if the the layout having more than one columns <br>
+**p_p_col_count:** Shows the no of columns in the current layout
 
 ### Friendly URL Mapper configuration
 
