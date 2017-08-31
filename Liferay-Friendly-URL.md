@@ -12,14 +12,14 @@ Explanation of the Liferay request parameters: <br>
 **p_p_id:** The portlet ID (example_WAR_ExamplePortlet)<br>
 **p_p_state:** Liferay windows pages state - 1 (normal) 2 (maximize) 3 (minimize) <br>
 **p_p_mode**: Mode of the portlet look like - view edit help <br>
-**p_p_lifecycle:** this is life cycle of portlet  0 (render) 1 (action) 2 (server) <br>
+**p_p_lifecycle:** This is life cycle of portlet  0 (render) 1 (action) 2 (server) <br>
 **p_p_col_id:** The reference ID of the column in Liferay template <br>
 **p_p_col_pos:** Specifiy the column position if the the layout having more than one columns. <br>
 **p_p_col_count:** Shows the no of columns in the current layout.
 
-### Friendly URL Mapper
+### Friendly URL Mapper configuration
 
-Liferay provides a mechanism to shorten the generated urls by using the Friendly URL Mapper feature. <br> <br>
+Liferay provides a mechanism to shorten the generated URLs by using the Friendly URL Mapper feature. <br> <br>
 How to configure the friendly URL Mapper in Liferay? <br> <br>
 **Configuration of URL routes in XML files** <br>
 
@@ -64,12 +64,13 @@ _MODIFY liferay-portlet.xml_
 ```
 <br>
 In the next step we need one java implementation class to generate the Liferay friendly URLs. <br>
+
 Liferay provides the _DefaultFriendlyURLMapper_ class to create the URLs based on our rules. <br>
 
 The Liferay Friendly URL Mapper configuration is placed after `<icon/>` and before `<instanceable>` 
 tag.
 
-### Friendly URL Mapper result
+### Friendly URL Mapper outcome
 
 **Liferay will generate the following friendly URL** <br>
 ```
@@ -83,4 +84,5 @@ http://localhost:8080/web/guest/examples/-/example/action/new
 
 ### Additional
 
-Friendly URL Mapper functionality is not working if the portletURL API is used to generate the Liferay URL in local Javascript. It is helpful to generate `<portlet:renderURL>` placeholder and replace them by using dummy values.
+Friendly URL Mapper functionality is not working if the portletURL API is used to generate the Liferay URL in local Javascript. <br>
+It is helpful to generate `<portlet:renderURL>` placeholder and replace them by using dummy values.
