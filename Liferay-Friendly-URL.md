@@ -17,14 +17,10 @@ Explanation of the liferay request parameters: <br>
 
 ### Friendly URL Mapper
 
-Liferay provides a mechanism to shorten the generated urls by using the Friendly URL mapper feature.
-<br>
-How to configure the friendly URL Mapper in Liferay?
-<br>
-**Configuration of URL routes in XML files**
-<br>
-<br>
-** CREATE example-friendly-url-router.xml** <br>
+Liferay provides a mechanism to shorten the generated urls by using the Friendly URL mapper feature. <br>
+How to configure the friendly URL Mapper in Liferay? <br> <br>
+**Configuration of URL routes in XML files** <br>
+_CREATE example-friendly-url-router.xml_ <br>
 `<?xml version="1.0"?>`<br>
 `<!DOCTYPE routes PUBLIC "-//Liferay//DTD Friendly URL Routes 6.2.2//EN" "http://www.liferay.com/dtd/liferay-friendly-url-routes_6_0_0.dtd">`<br>
 `<routes>`<br>
@@ -40,13 +36,13 @@ How to configure the friendly URL Mapper in Liferay?
 `</routes>` <br>
 
 Explanation of the liferay friendly mapper route parameters: <br>
-**routes:** routes element which contains all routes entry
-**route:** single route element entry
-**pattern:**  
-**generated-parameter:**
-**ignored-parameter:**
-**implicit-parameter:**
-**overridden-parameter:**
+**routes:** routes element which contains all routes entry <br>
+**route:** single route element entry  <br>
+**pattern:**     <br>
+**generated-parameter:**    <br>
+**ignored-parameter:**     <br>
+**implicit-parameter:**     <br>
+**overridden-parameter:**    <br>
 <br>
 It is necessary to order the the parameters as described above.
 ... tomcat resource files...
@@ -55,7 +51,7 @@ It is necessary to order the the parameters as described above.
 In the next step we need one java implemetation class to generated the liferay friendly urls.
 Liferay provides the "DefaultFriendlyURLMapper" class to create the urls based on our rules.
 <br>
-** MODIFY liferay-portlet.xml **
+_MODIFY liferay-portlet.xml_
 <br>
 <br>
 `<friendly-url-mapper-class>com.liferay.portal.kernel.portlet.DefaultFriendlyURLMapper</friendly-url-mapper-class>` <br>
