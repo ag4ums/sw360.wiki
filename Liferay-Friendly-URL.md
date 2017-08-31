@@ -44,12 +44,12 @@ _CREATE example-friendly-url-router.xml_ <br>
 Explanation of the liferay friendly mapper route parameters: <br>
 **routes:** routes element which contains all routes entry <br>
 **route:** single route element entry  <br>
-**pattern:**     <br>
-**generated-parameter:**    <br>
-**ignored-parameter:**     <br>
-**implicit-parameter:**     <br>
-**overridden-parameter:**    <br>
-
+**pattern:** pattern of the mapped friendly URL (visible in address bar) <br>
+**generated-parameter:** These parameters will be generated from parameters in the request URL <br>
+**ignored-parameter:** These parameters will be ingored and not included in gnerated URLs <br>
+**implicit-parameter:** Used for static attributes which can be ignored by recognition <br>
+**overridden-parameter:** Specifies a parameter that should be set to a certain value when a URL is recognized <br>
+<br>
 It is necessary to order the parameters as described above. <br>
 These files should located in the resources folder otherwise tomact can not initialize the XML routes. <br>
 <br>
@@ -75,13 +75,13 @@ The liferay friendly url mapper configuration is placed after <icon\> and before
 http://localhost:8080/web/guest/examples/-/example/action/new
 ```
 <br>
-* Liferay then will add – (dash)
-* Next is submit-name which is same as <friendly-url-mapping> element’s value. It means whatever value we give to this element, will be appended after – (dash) in final friendly URL
-* Next to it is /add which is nothing but the pattern value in router (friendly-url-router.xml) file.
-<br>
+
+1. The liferay framework will add "-" (dash)
+1. Friendly URL mapper name which is configured in <friendly-url-mapping> (liferay-portlet.xml) element
+1. Pattern name with generated paramaters wich is same as in <pattern> (example-friendly-url-mapper.xml) defined.
 
 ### Additional
 
-Friendly URL mapper functionality is not working if the portletURL API is used in local javascript.
+Friendly URL mapper functionality is not working if the portletURL API is used to generate the liferay URL in local javascript. <br>
 It is helpfull to generate <portlet:renderURL> placeholder and replace them by using dummy values.
 
