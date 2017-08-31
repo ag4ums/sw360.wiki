@@ -53,7 +53,7 @@ Explanation of the liferay friendly mapper route parameters: <br>
 It is necessary to order the parameters as described above. <br>
 These files should located in the resources folder otherwise tomact can not initialize the XML routes. <br>
 <br>
-**Configuration of friendly URL Java class**
+**Configuration of friendly URL Java class** <br>
 <br>
 _MODIFY liferay-portlet.xml_
 <br>
@@ -67,6 +67,17 @@ In the next step we need one java implemetation class to generated the liferay f
 Liferay provides the "DefaultFriendlyURLMapper" class to create the urls based on our rules.
 <br>
 The liferay friendly url mapper configuration is placed after <icon\> and before <instanceable> tag.
+
+### Friendly URL Mapper result
+
+**Liferay will generate the following friendly URL** <br>
+```
+http://localhost:8080/web/guest/exmaple/-/example/action/new
+```
+<br>
+- Liferay then will add – (dash)
+- Next is submit-name which is same as <friendly-url-mapping> element’s value. It means whatever value we give to this element, will be appended after – (dash) in final friendly URL
+Next to it is /add which is nothing but the pattern value in router (friendly-url-router.xml) file.
 
 
 ### Additional
