@@ -64,9 +64,10 @@ _MODIFY liferay-portlet.xml_
 ```
 <br>
 In the next step we need one java implementation class to generate the Liferay friendly URLs. <br>
-Liferay provides the "DefaultFriendlyURLMapper" class to create the URLs based on our rules.
-<br>
-The Liferay Friendly URL Mapper configuration is placed after `<icon/>` and before `<instanceable>` tag.
+Liferay provides the _DefaultFriendlyURLMapper_ class to create the URLs based on our rules. <br>
+
+The Liferay Friendly URL Mapper configuration is placed after `<icon/>` and before `<instanceable>` 
+tag.
 
 ### Friendly URL Mapper result
 
