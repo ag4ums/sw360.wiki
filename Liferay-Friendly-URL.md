@@ -80,7 +80,7 @@ http://localhost:8080/web/guest/examples/-/example/action/new
 
 1. The liferay framework will add "-" (dash)
 1. Friendly URL mapper name which is configured in `<friendly-url-mapping>` (liferay-portlet.xml) element
-1. Pattern name with generated parameters which is same as in `<pattern>` (example-friendly-url-mapper.xml) defined.
+1. Pattern name with generated parameters which is same as in `<pattern>` (example-friendly-url-router.xml) defined.
 
 ### Additional
 
