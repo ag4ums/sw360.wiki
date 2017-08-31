@@ -23,7 +23,7 @@ Liferay provides a mechanism to shorten the generated URLs by using the Friendly
 How to configure the friendly URL Mapper in Liferay? <br> <br>
 **Configuration of URL routes in XML files** <br>
 
-_CREATE example-friendly-url-router.xml_ <br>
+_CREATE example-friendly-url-routes.xml_ <br>
 ```
 <?xml version="1.0"?>
 <!DOCTYPE routes PUBLIC "-//Liferay//DTD Friendly URL Routes 6.2.2//EN"
@@ -80,7 +80,7 @@ http://localhost:8080/web/guest/examples/-/example/action/new
 
 1. The liferay framework will add "-" (dash)
 1. Friendly URL mapper name which is configured in `<friendly-url-mapping>` (liferay-portlet.xml) element
-1. Pattern name with generated parameters which is same as in `<pattern>` (example-friendly-url-router.xml) defined.
+1. Pattern name with generated parameters which is same as in `<pattern>` (example-friendly-url-routes.xml) defined.
 
 ### Additional
 
