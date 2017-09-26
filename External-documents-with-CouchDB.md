@@ -18,7 +18,7 @@ In any case it is highly dependent on the use case whether external documents ar
 # Possible implementations
 ## CouchDB-Support
 At the time of writing, support of external (or linked) documents is limited. Consider the following documents:
-```
+```javascript
 project = {
    _id: "p1",
    type: "project",
@@ -42,7 +42,7 @@ attachment2 = {
 }
 ```
 Unfortunately there is no way to get the project document with the attachments directly included. With the correct view you are able to retrieve all these documents in a single request:
-```
+```javascript
 function(doc) {
     if(doc.type === "attachment") {
         emit(doc._id, null);
@@ -53,7 +53,7 @@ function(doc) {
 }
 ```
 You might see the trick: the project document as well as the attachment documents are indexed with the id of the project. This way you get all three documents when querying the view with the id of the project:
-```
+```javascript
 {
    "total_rows":5,
    "offset":0,
@@ -120,10 +120,139 @@ The following classes are needed:
 ### Example for externalizing attachments
 #### Mixin-Class
 This will configure Ektorp to use a special class for this field. We use a special serializer for the field instead of for the type (in this case Attachment), so we can do serialization/deserialization for all attachments at once. If we would use a special serializer, every 
-```
+```java
 public abstract class SplitAttachmentsMixin extends DatabaseMixIn {
     @JsonSerialize(using = AttachmentSetSerializer.class)
     @JsonDeserialize(using = AttachmentSetDeserializer.class)
     public abstract void setAttachments(Set<Attachment> attachments);
+}
+```
+
+#### Mapper factory
+```java
+public class SplitAttachmentsMapperFactory extends MapperFactory {
+
+    private final AttachmentHandlerInstantiator handlerInitiator;
+
+    public SplitAttachmentsMapperFactory(Supplier<HttpClient> httpClient, String dbName) throws MalformedURLException {
+        handlerInitiator = new AttachmentHandlerInstantiator(httpClient, dbName);
+    }
+
+    @Override
+    public ObjectMapper createObjectMapper() {
+        ObjectMapper objectMapper = super.createObjectMapper();
+
+        objectMapper.addMixInAnnotations(Project.class, SplitAttachmentsMixin.class);
+        objectMapper.setHandlerInstantiator(handlerInitiator);
+
+        return objectMapper;
+    }
+
+    private static class AttachmentHandlerInstantiator extends HandlerInstantiator {
+        private final AttachmentSetSerializer attachmentSetSerializer;
+        private final AttachmentSetDeserializer attachmentSetDeserializer;
+
+        public AttachmentHandlerInstantiator(Supplier<HttpClient> httpClient, String dbName) throws MalformedURLException {
+            attachmentSetSerializer = new AttachmentSetSerializer(httpClient, dbName);
+            attachmentSetDeserializer = new AttachmentSetDeserializer(httpClient, dbName);
+        }
+
+        @Override
+        public JsonDeserializer<?> deserializerInstance(DeserializationConfig config, Annotated annotated, Class<?> deserClass) {
+            if (deserClass.isInstance(attachmentSetDeserializer)) {
+                return attachmentSetDeserializer;
+            }
+            return null;
+        }
+        ...
+    }
+
+}
+```
+
+#### Serializer
+```java
+public class AttachmentSetSerializer extends JsonSerializer<Set<Attachment>> {
+
+    private final AttachmentDatabaseHandler handler;
+
+    public AttachmentSetSerializer(Supplier<HttpClient> httpClient, String dbName) throws MalformedURLException {
+        this.handler = new AttachmentDatabaseHandler(httpClient, dbName);
+    }
+
+    @Override
+    public void serialize(Set<Attachment> attachments, JsonGenerator jsonGenerator, SerializerProvider provider)
+            throws IOException, JsonProcessingException {
+
+        try {
+            List<DocumentOperationResult> results = handler.bulkCreateOrUpdateAttachments(attachments);
+            if (!results.isEmpty()) {
+                throw new IOException("Cannot create or update attachments. Some failed: " + results);
+            }
+        } catch (SW360Exception exception) {
+            throw new IOException("Cannot create or update attachments.", exception);
+        }
+
+        jsonGenerator.writeStartArray();
+        for (Attachment attachment : attachments) {
+            jsonGenerator.writeStartObject();
+            jsonGenerator.writeStringField("_id", attachment.getId());
+            jsonGenerator.writeEndObject();
+        }
+        jsonGenerator.writeEndArray();
+    }
+}
+```
+
+#### Deserializer
+```java
+public class AttachmentSetDeserializer extends JsonDeserializer<Set<Attachment>> {
+
+    private final AttachmentDatabaseHandler handler;
+
+    public AttachmentSetDeserializer(Supplier<HttpClient> httpClient, String dbName) throws MalformedURLException {
+        this.handler = new AttachmentDatabaseHandler(httpClient, dbName);
+    }
+
+    @Override
+    public Set<Attachment> deserialize(JsonParser jsonParser, DeserializationContext context) throws IOException, JsonProcessingException {
+        Set<Attachment> attachments = Sets.newHashSet();
+
+        if (!jsonParser.isExpectedStartArrayToken()) {
+            throw new IllegalStateException("Expected array token but found: " + jsonParser.getCurrentToken().asString());
+        }
+
+        Set<String> attachmentIds = Sets.newHashSet();
+        JsonToken token = jsonParser.nextToken();
+        while (!JsonToken.END_ARRAY.equals(token)) {
+            switch (token) {
+            case START_OBJECT:
+                Attachment attachment = jsonParser.readValueAs(Attachment.class);
+                if (attachment.isSetId() && !attachment.isSetRevision()) {
+                    attachmentIds.add(attachment.getId());
+                } else {
+                    attachments.add(attachment);
+                }
+                break;
+
+            default:
+                throw new IllegalStateException(
+                        "Unexpected token. Expected object or string but found: " + jsonParser.getCurrentToken().asString());
+            }
+
+            token = jsonParser.nextToken();
+        }
+
+        if (!attachmentIds.isEmpty()) {
+            try {
+                attachments.addAll(handler.retrieveAttachments(attachmentIds));
+            } catch (SW360Exception exception) {
+                throw new IOException("Cannot load attachments (" + attachmentIds + ")", exception);
+            }
+        }
+
+        return attachments;
+    }
+
 }
 ```
