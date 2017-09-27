@@ -15,9 +15,15 @@ In such cases an external document might be the better model. For example the at
 
 In any case it is highly dependent on the use case whether external documents are to be favored over internal documents.
 
-# Possible implementations
-## CouchDB-Support
-At the time of writing, support of external (or linked) documents is limited. Consider the following documents:
+# Possible implementations for linked documents
+## Special ResponseHandler with special views from CouchDB
+
+| Easy to use? | Performance? | Effort to use in existing code |
+| ------------ | ------------ | ----------------------------- |
+| :star::star: Middle, special views have to be created, fields of data objects has to be annotated. | :star::star::star: Very good, fetching of multiple documents with a single request. | :star: High, since existing code has to be changed |
+
+### Couch-DB theory
+At the time of writing, support of external (or linked) documents in Couch-DB is limited. Consider the following documents:
 ```javascript
 project = {
    _id: "p1",
@@ -98,17 +104,41 @@ You might see the trick: the project document as well as the attachment document
 To be clear: transitive inclusions will not work!
 **Note** See also https://wiki.apache.org/couchdb/Introduction_to_CouchDB_views#Linked_documents.
 
-Of course this is not a real linking. As you can see you need full control over parsing the response to embed the documents at the appropriate place. You might use the `_list`-feature from CouchDB for this purpose but the performance impact is unclear.
+### Implementation with Ektorp
+https://github.com/sw360/sw360portal/pull/596 show an implementation to transparently read such results from Couch-DB. It consists of:
+* new methods in the database connector which are aware of loading linked documents
+* a response handler used for parsing the results when requesting linked documents
+* two annotation classes to mark fields which contain ids for linked documents
+After the branch was merged, the new feature can be used in only three steps. You need:
+1. A view that loads the "main" documents along with there linked documents
+1. A special method in your database handler / database repository which calls the new method from the connector
+1. A mixin for your data object which annotates the fields which contain ids to linked documents
 
-Another possibility is to query for linked documents in a second request. But be aware that this will double the amount of requests.
+#### Notes for 1.
+Have a look at mapping function above in the theory section. Of course you may add more than one type of linked documents, e.g. not only attachments but releases as well.
+You may also emit whole objects instead of ids only. This way Couch-DB does not have to lookup each entry. However including ids over objects is an own topic.
+#### Notes for 2.
+You should write methods in your repository as well as in your database handler that uses the new methods from the database connector.
+#### Notes for 3.
+Be sure that the used object mapper in your database handler is aware of the mixin. Of course you can annotate more than one field. All annotated fields will be respected on loading. However, if the view does not contain an object that should be resolved, it will be replaced by null. The LinkedDocuments-annotation even allows you to name a different destination field for the resolved objects for easier integration into the existing code.
 
 ## Usage with Ektorp
+
+| Easy to use? | Performance? | Effort to use in existing code |
+| ------------ | ------------ | ----------------------------- |
+| :no_entry: does not work | :no_entry: | :no_entry: |
+
 Since SW360 is using Ektorp as Objectmapper, a response like above is not suitable. Ektorp is just not able to parse the above response correctly.
 However Ektorp has a linking feature as well: You may annotate fields with the `@DocumentReference`-Annotation to tell Ektorp to store the content within external documents. This only works with fields of type `Set` at the moment of writing. Since SW360 data objects are generated using Thrift, directly annotating the field is not possible. Due to the mixin feature of Ektorp this is not a big issue. Unfortunately making the `@DocumentReference`-annotation to work was not possible with a reasonable effort.
 
 Internally Ektorp is also using special views for getting linked documents to work. A quick look into the source codes suggests that this feature is implemented using special serializers which would lead to additional requests on loading and storing as well. Therefore the same performance issues might be come across if the annotation would work.
 
 ## Own serializer/deserzialer
+
+| Easy to use? | Performance? | Effort to use in existing code |
+| ------------ | ------------ | ----------------------------- |
+| :star::star::star: Quite easy, just some Jackson configuration necessary | :star::star: Good, but every type of linked objects needs an additional request | :star::star::star: Low, existing code does not have to be changed |
+
 This method works just like the Ektorp way. In addition a slow transition from internal to external documents is possible, since the custom serialization methods will handle both cases directly. Any embedded documents will be externalized on first update of the owner object.
 The following classes are needed:
 1. Repository for the new external documents
