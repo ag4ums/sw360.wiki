@@ -71,14 +71,14 @@ If a file has relevant functionality
 For small files such as property files, configuration files or standard XML files:
 
 ```
+# Copyright <COPYRIGHT_HOLDER>, <YEAR>. Part of the SW360 Portal Project.
 #
-# Copyright COPYRIGHT HOLDER, 20XX. Part of the SW360 Portal Project.
+# SPDX-License-Identifier: EDL-1.0
 #
-# Copying and distribution of this file, with or without modification,
-# are permitted in any medium without royalty provided the copyright
-# notice and this notice are preserved.  This file is offered as-is,
-# without any warranty.
-#
+# All rights reserved. This configuration file is provided to you under the
+# terms and conditions of the Eclipse Distribution License v1.0 which
+# accompanies this distribution, and is available at
+# http://www.eclipse.org/org/documents/edl-v10.php
 ```
 
 ### Code style
