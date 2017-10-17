@@ -73,8 +73,6 @@ For small files such as property files, configuration files or standard XML file
 ```
 # Copyright <COPYRIGHT_HOLDER>, <YEAR>. Part of the SW360 Portal Project.
 #
-# SPDX-License-Identifier: EDL-1.0
-#
 # All rights reserved. This configuration file is provided to you under the
 # terms and conditions of the Eclipse Distribution License v1.0 which
 # accompanies this distribution, and is available at
