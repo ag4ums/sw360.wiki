@@ -13,7 +13,7 @@ This project provides a REST API infrastructure for sw360, including
 
 
 ## API Principles
-The REST API provides Hypermedia using [[HAL](http://stateless.co/hal_specification.html)] (Hypertext Application Language). <br>
+The REST API provides Hypermedia using [HAL](http://stateless.co/hal_specification.html) (Hypertext Application Language). <br>
 The following examples show some ideas of the REST API.
 As mentioned above, this is NOT the final API,
 it is just a base for discussion.
