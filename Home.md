@@ -55,6 +55,7 @@ After installing sw360portal more topics may include:
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
 1. Adding more [rights to sw360 admin role](Deploy-sw360-admin-roles), so it can change other user's roles 
+1. sw360.properties explained
 
 ## Architecture documentation
 
