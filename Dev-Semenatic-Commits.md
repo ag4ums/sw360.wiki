@@ -28,7 +28,7 @@ Example <scope> values:
 
 `<type>(<scope>): commit message`
 
-Referencing issues
+## Referencing issues
 Please reference in the pull request to the open issue
 `Closes sw360/sw360portal#<issue-number`
 
