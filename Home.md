@@ -6,6 +6,14 @@ Welcome to the sw360portal wiki!
 1. Check the pages on the right widget of pages. Not every page there has a link on this page!
 1. See the sections below
 
+### Naming Policies for this Wiki
+
+Please start every page with a prefix
+
+1. Admin: for setting up and configure and maintain
+1. Dev: All topics for developers
+1. User: topics suitable for admins and end users
+
 ## Using sw360
 
 For using the sw360 as a user, please see the following basic workflows:
