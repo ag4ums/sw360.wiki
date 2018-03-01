@@ -18,7 +18,7 @@ The definition of done helps to set a common understanding for solving a ticket.
   * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
   * Rebase onto current master so that a fast forward merge is possible
   * That means that merge to master is prepared
-  * use conventional changelog for commit messages: https://conventionalcommits.org/
+  * use conventional changelog for commit messages: https://conventionalcommits.org/ (https://github.com/sw360/sw360portal/wiki/Dev-Semantic-Commits)
 
 * No breaking test
   * Unit testing as it is already present
