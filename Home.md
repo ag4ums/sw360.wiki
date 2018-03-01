@@ -28,7 +28,7 @@ For using the sw360 as a user, please see the following basic workflows:
 
 ### Particular Functionality
 
-1. Technical notes about entering the country codes
+1. Technical notes about [entering the country codes](Deploy-Configuration-Country-Codes)
 
 
 ## Deployment: how to install and setup sw360
