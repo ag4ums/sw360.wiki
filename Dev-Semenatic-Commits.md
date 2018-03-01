@@ -26,7 +26,7 @@ Example <scope> values:
 ## Example of semantic commit message
 `fix(rest): change maven plugin order to generate the documentation correctly`
 
-`<type>(<scope>): commit message`
+`<type>(<scope>): <commit message>`
 
 ## Referencing issues
 Please reference in the pull request to the open issue
