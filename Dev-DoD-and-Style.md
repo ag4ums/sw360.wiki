@@ -33,6 +33,10 @@ The definition of done helps to set a common understanding for solving a ticket.
   * in the Githuib Wiki-Section, if you have done something new
   * At least a technical note for newly added functionality
 
+* Commit style
+  * try to squash commits. In the ideal case, a feature is contained in one commit.
+  * try to use conventional changelog for commit messages.
+
 * **Review**
   * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
   * DoD items reached
