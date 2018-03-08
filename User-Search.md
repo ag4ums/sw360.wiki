@@ -1,4 +1,5 @@
-he User has different options to search in sw360. 
+
+The User has different options to search in sw360. 
 
 ### General Search 
 
