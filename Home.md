@@ -20,6 +20,7 @@ For using the sw360 as a user, please see the following basic workflows:
 
 * Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
 * Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
+* How to [search](https://github.com/sw360/sw360portal/wiki/User-Search) in sw360
 
 ### Particular Use Cases
 
