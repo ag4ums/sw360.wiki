@@ -1,17 +1,23 @@
 
 The User has different options to search in sw360. 
 
-### General Search 
+## General Search
+ 
+![general-search](https://github.com/sw360/sw360portal/wiki/images/general-search.png)
 
-He can use the general Search he can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search. For components, projects and licences he can also use the search on their specific pages.
+He can use the general Search. He can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search.  
 
 ### Wildcards 
 
 The user can search with wildcards. For a single character he can use '?' and for multiple character wildcard he can use '*'. The Wildcard can stand in the middle of characters or at the end, but not at the beginning.
 
+## Search in Projects, Components and Licenses 
+
+<img src="https://github.com/sw360/sw360portal/wiki/images/sw360_specific_search.png"/><img src="https://github.com/sw360/sw360portal/wiki/images/specific-search.png"/>
+
 ### Quickfilter
 
-The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded beforehand. In the case of components, the user can choose under loading how much components sw360 should load. He can choose between the 200 newest up to all. If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. Note that you cannot use wildcards for the quick search. 
+The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded. At the specific search for components, the user can choose under 'loading' how much components sw360 should load. He can choose between the '200 newest' up to 'all'.  If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. At specific search for projects, the user can choose the group and sw360 just load the projects from the group he chose. Note that you cannot use wildcards for the quick search. 
 
 
 ### Advanced Search 
@@ -20,5 +26,8 @@ The user has for components and projects the option to use the advanced search. 
 
 ### Export Spreadsheet
 
-With the Export Spreadsheet button at the bottom of the site, users can export the search result as a xlsx file. He can choose between only components or components with the release.
+With the Export Spreadsheet button at the bottom of the site, users can export the search result as a xlsx file. He can choose between only components or components with releases. If he chooses 'only components' he gets a file with just the Components and its attributes. If the user chooses the option 'with release', he will get all the release of the components with their attributes, for example the clearing state of releases, in the xlsx file.
+
+![Export-Spreadsheet](https://github.com/sw360/sw360portal/wiki/images/Export-Spreadsheet.png)
  
+
