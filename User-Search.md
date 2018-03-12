@@ -18,7 +18,7 @@ The user can search with wildcards. For a single character he can use '?' and fo
 ### Quickfilter
 
 The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded. At the specific search for components, the user can choose under 'loading' how much components sw360 should load. He can choose between the '200 newest' up to 'all'.  If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. <br> 
-At the specific search for projects, the user has the option to choose the group for the projects which should get load for the quick filter. If the user is just interested in the projects of his group he should set the group to his group. So he does not load unnecessary projects every time he goes on the project site. Note that you cannot use wildcards for the quick search. 
+At the specific search for projects, the user has the option to choose the group for the projects which should get load for the quick filter. If the user is just interested in the projects of his group, he should set the group to his group. So he does not load unnecessary projects every time he goes on the project site. Note that you cannot use wildcards for the quick search. 
 
 
 ### Advanced Search 
