@@ -5,7 +5,7 @@ The User has different options to search in sw360.
  
 ![general-search](https://github.com/sw360/sw360portal/wiki/images/general-search.png)
 
-He can use the general Search. He can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search.  
+The user can use the general Search. He can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search.  
 
 ### Wildcards 
 
