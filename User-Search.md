@@ -14,8 +14,9 @@ The user can search with wildcards. For a single character he can use '?' and fo
 ## Search in Projects, Components and Licenses 
 ![specific-search](https://github.com/sw360/sw360portal/wiki/images/navigationbar-search.png)
 
-The user can use besides of the general search the specific search at the page of projects, components and licenses. There he has a Quickfilter and the Advanced Search where he has the option to search more refined.    
+The user can use besides of the general search the specific search at the specific view of projects, components and licenses. There he has a Quickfilter and the Advanced Search where he has the option to search more refined.    
 
+##
 <img src="https://github.com/sw360/sw360portal/wiki/images/sw360_specific_search.png"/><img src="https://github.com/sw360/sw360portal/wiki/images/specific-search.png"/>
 
 ### Quickfilter
