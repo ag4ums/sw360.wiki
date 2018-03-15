@@ -5,7 +5,7 @@ The User has different options to search in sw360.
  
 ![general-search](https://github.com/sw360/sw360portal/wiki/images/general-search.png)
 
-He can use the general Search. He can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search.  
+The user can use the general Search. He can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search.  
 
 ### Wildcards 
 
@@ -17,7 +17,8 @@ The user can search with wildcards. For a single character he can use '?' and fo
 
 ### Quickfilter
 
-The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded. At the specific search for components, the user can choose under 'loading' how much components sw360 should load. He can choose between the '200 newest' up to 'all'.  If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. At specific search for projects, the user can choose the group and sw360 just load the projects from the group he chose. Note that you cannot use wildcards for the quick search. 
+The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded. At the specific search for components, the user can choose under 'loading' how much components sw360 should load. He can choose between the '200 newest' up to 'all'.  If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. <br> 
+At the specific search for projects, the user has the option to choose the group for the projects which should get load for the quick filter. If the user is just interested in the projects of his group, he should set the group to his group. So he does not load unnecessary projects every time he goes on the project site. Note that you cannot use wildcards for the quick search. 
 
 
 ### Advanced Search 
