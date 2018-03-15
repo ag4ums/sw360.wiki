@@ -12,6 +12,9 @@ The user can use the general Search. He can find that under Search at the naviga
 The user can search with wildcards. For a single character he can use '?' and for multiple character wildcard he can use '*'. The Wildcard can stand in the middle of characters or at the end, but not at the beginning.
 
 ## Search in Projects, Components and Licenses 
+![specific-search](https://github.com/sw360/sw360portal/wiki/images/navigationbar-search.png)
+
+The user can use besides of the general search the specific search at the page of projects, components and licenses. There he has a Quickfilter and the Advanced Search where he has the option to search more refined.    
 
 <img src="https://github.com/sw360/sw360portal/wiki/images/sw360_specific_search.png"/><img src="https://github.com/sw360/sw360portal/wiki/images/specific-search.png"/>
 
@@ -23,7 +26,7 @@ At the specific search for projects, the user has the option to choose the group
 
 ### Advanced Search 
 
-The user has for components and projects the option to use the advanced search. At the advanced search, the user can search for the different attributes projects or components have. For the advanced search, the search result does not depend on the setting the user has chosen at the loading selection.
+The user has for components and projects the option to use the advanced search if he want a more refined search. At the advanced search, the user can search for the different attributes projects or components have. For example the user wants search for all components which are for linux, therefore he write linux in the field 'Operating System' and search. For the advanced search, the search result does not depend on the setting the user has chosen at the loading selection.
 
 ### Export Spreadsheet
 
