@@ -18,4 +18,4 @@ After the update is performed (if this was a moderation request, after the moder
 
 
 
-![workflow-clearing](https://github.com/sw360/sw360portal/wiki/images-workflow/workflow-clearing.png)
+![workflow-clearing](https://github.com/eclipse/sw360/wiki/images-workflow/workflow-clearing.png)

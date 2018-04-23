@@ -2,7 +2,7 @@ Welcome to the sw360portal wiki!
 
 # Documentation
 
-1. For development, please see the [README.md](https://github.com/sw360/sw360portal/blob/master/README.md) file of the project first.
+1. For development, please see the [README.md](https://github.com/eclipse/sw360/blob/master/README.md) file of the project first.
 1. Check the pages on the right widget of pages. Not every page there has a link on this page!
 1. See the sections below
 
@@ -18,9 +18,9 @@ Please start every page with a prefix
 
 For using the sw360 as a user, please see the following basic workflows:
 
-* Basic workflows for [creating a component, release and projects](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360).
-* Workflow how [FOSSology and sw360](https://github.com/sw360/sw360portal/wiki/User-Workflows:-sw360-and-FOSSology) play together.
-* How to [search](https://github.com/sw360/sw360portal/wiki/User-Search) in sw360
+* Basic workflows for [creating a component, release and projects](https://github.com/eclipse/sw360/wiki/User-Workflows:-sw360).
+* Workflow how [FOSSology and sw360](https://github.com/eclipse/sw360/wiki/User-Workflows:-sw360-and-FOSSology) play together.
+* How to [search](https://github.com/eclipse/sw360/wiki/User-Search) in sw360
 
 ### Particular Use Cases
 
@@ -31,8 +31,8 @@ For using the sw360 as a user, please see the following basic workflows:
 
 ### Explaining how it works
 
-1. Find information about the [role and access model](https://github.com/sw360/sw360portal/wiki/Dev-Role-Authorisation-Model)
-1. If you are interested in the concept about [moderation requests](https://github.com/sw360/sw360portal/wiki/Dev-Moderation-Requests), read the documentation here.
+1. Find information about the [role and access model](https://github.com/eclipse/sw360/wiki/Dev-Role-Authorisation-Model)
+1. If you are interested in the concept about [moderation requests](https://github.com/eclipse/sw360/wiki/Dev-Moderation-Requests), read the documentation here.
 1. Explaining [[fields and terms|User Fields and Terms]]
 
 ### Particular Functionality
@@ -116,8 +116,8 @@ As basic introduction, the dev ops works as following:
 
 ### How to get into the sw360 development
 
-1. [How to write a new portlet](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
-1. [Adding a new backend service](https://github.com/sw360/sw360portal/wiki/Dev-Adding-a-new-portlet:-Backend)
+1. [How to write a new portlet](https://github.com/eclipse/sw360/wiki/Dev-Adding-a-new-portlet:-Backend)
+1. [Adding a new backend service](https://github.com/eclipse/sw360/wiki/Dev-Adding-a-new-portlet:-Backend)
 1. [Changing the data model](Dev-Adding-Fields-to-New-Classes)
 1. [Infrastructure overview](Dev-Infrastructure-Overview)
 1. [Migrating to Javascript modules](Dev-Using-RequireJS-for-javascript-modules)

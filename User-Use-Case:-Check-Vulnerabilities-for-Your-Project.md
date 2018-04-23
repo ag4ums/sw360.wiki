@@ -24,23 +24,23 @@ To view (and to rate the vulnerabilities for the project), click on the `Vulnera
 ![](./images/UCVulnerabilitiesProject/03_VulnerabilityListProject.png)
 
 By clicking on the `external id` of a vulnerability, you can view the details of the vulnerability in the `Vulnerability Portlet`. 
-More details about the `Vulnerability Portlet` can be found [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#the-vulnerability-portlet).
+More details about the `Vulnerability Portlet` can be found [here](https://github.com/eclipse/sw360/wiki/Doc-Vulnerability-Management#the-vulnerability-portlet).
 The column `Priority` contains no special information when using `CVE-Search`, it is used when importing vulnerability information from different sources.
 In the column `Matched By`, you see the `distance` with which the vulnerability was found, and in the mouse-over the corresponding `needle` is displayed. 
 Below the table, you see a report about how many vulnerabilities in your project were found with which `distance` by `heuristics` and how many of them have been found by a `matching CPE` respectively.
-For more details on `distances`, `matches` and `needles`, click [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#heuristics). 
+For more details on `distances`, `matches` and `needles`, click [here](https://github.com/eclipse/sw360/wiki/Doc-Vulnerability-Management#heuristics). 
 In the column `Title`, the `External id` is repeated, and in the mouse-over, you can read the `description` of the vulnerability.
 
 ## Evaluating Vulnerabilities for your Project
 If you are allowed to edit the project, you can also `rate` the relevance of the vulnerability for your project. In this case, the column `Relevance for project` contains
-drop-down menus, where you can select a `rating` for each vulnerability (compare [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#vulnerability-rating-for-projects)). 
+drop-down menus, where you can select a `rating` for each vulnerability (compare [here](https://github.com/eclipse/sw360/wiki/Doc-Vulnerability-Management#vulnerability-rating-for-projects)). 
 To change the rating for a project, simply select a different value from the drop-down menu, enter a comment and click `OK`. 
 
 ![](./images/UCVulnerabilitiesProject/04_ChangeRating.png)
 
 In order to update the number of checked and unchecked vulnerabilities in the bullet of the `Vulnerability tab`, you have to reload. 
 After that, you can also view the `history of rating changes` in the mouse-over of the corresponding vulnerability, 
-see also [here](https://github.com/sw360/sw360portal/wiki/Doc-Vulnerability-Management#change-history-for-vulnerability-ratings-and-verifications). 
+see also [here](https://github.com/eclipse/sw360/wiki/Doc-Vulnerability-Management#change-history-for-vulnerability-ratings-and-verifications). 
  
 You can also view the vulnerabilities associated with a `component` and those associated with a `release` in the `Components Portlet`. 
 CVE Search associates vulnerabilities with a release in SW360 based on the data that SW360 knows for that release. 

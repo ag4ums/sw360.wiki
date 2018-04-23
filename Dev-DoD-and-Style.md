@@ -20,7 +20,7 @@ The definition of done helps to set a common understanding for solving a ticket.
   * That means that merge to master is prepared
   * use conventional changelog for commit messages: https://conventionalcommits.org/ 
 
-    [Dev-Semantic-Commits](https://github.com/sw360/sw360portal/wiki/Dev-Semantic-Commits)
+    [Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits)
 
 * No breaking test
   * Unit testing as it is already present

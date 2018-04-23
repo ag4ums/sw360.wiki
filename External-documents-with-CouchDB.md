@@ -105,7 +105,7 @@ To be clear: transitive inclusions will not work!
 **Note** See also https://wiki.apache.org/couchdb/Introduction_to_CouchDB_views#Linked_documents.
 
 ### Implementation with Ektorp
-https://github.com/sw360/sw360portal/pull/596 show an implementation to transparently read such results from Couch-DB. It consists of:
+https://github.com/eclipse/sw360/pull/596 show an implementation to transparently read such results from Couch-DB. It consists of:
 * new methods in the database connector which are aware of loading linked documents
 * a response handler used for parsing the results when requesting linked documents
 * two annotation classes to mark fields which contain ids for linked documents

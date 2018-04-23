@@ -31,6 +31,6 @@ Example <scope> values:
 ## Referencing issues
 Please reference in the pull request to the open issue
 
-`closes sw360/sw360portal#<issue-number>`
+`closes eclipse/sw360#<issue-number>`
 
-`closes sw360/sw360portal#758`
+`closes eclipse/sw360#758`
