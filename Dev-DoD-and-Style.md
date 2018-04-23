@@ -14,11 +14,15 @@ The definition of done helps to set a common understanding for solving a ticket.
   * Or, if the file is too small, configuration file: license note (see code style)
   * Copyright and author
 
+* Create Branches for sw360
+  * Please use conventional branch names for sw360
+    [Dev-Branches](https://github.com/eclipse/sw360/wiki/Dev-Branches)
+
 * Avoid (serious) compiler warnings
   * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
   * Rebase onto current master so that a fast forward merge is possible
   * That means that merge to master is prepared
-  * use conventional changelog for commit messages: https://conventionalcommits.org/ 
+  * use conventional change log for commit messages: https://conventionalcommits.org/ 
 
     [Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits)
 
