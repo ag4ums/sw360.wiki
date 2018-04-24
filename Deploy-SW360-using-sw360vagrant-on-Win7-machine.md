@@ -1,4 +1,8 @@
-In case you need to use Win7 machines, sw360 can be also installedin a virtual box there too. The project sw360vgarnt helps you with that. In fact you would need the following prerequisites:
+In case you need to use Win7 machines, sw360 can be also installed in a virtual box there too. The project sw360vagrant helps you with that. Please find it here:
+
+https://github.com/sw360/sw360vagrant
+
+You would need the following prerequisites:
 
 * VirtualBox
 * Vagrant including proxy-conf module
@@ -13,7 +17,7 @@ sw360vagrant uses vagrant software from vagrantup.com which works with different
 
 ### PowerShell 3 or later
 
-vagrant since version 2 requires MS powershell 3 or later on win systems. While the exact reason for this is unknown at the moment, the powershell 3 or later software can be directly obtained from MS in the downloads section. Because the downloads section tends to change there, a direct link to the powershell update for Win7 does not make sense. Just use the search function for finding the download.
+Vagrant since version 2 requires MS powershell 3 or later on win systems. While the exact reason for this is unknown at the moment, the powershell 3 or later software can be directly obtained from MS in the downloads section. Because the downloads section tends to change there, a direct link to the powershell update for Win7 does not make sense. Just use the search function for finding the download.
 
 ### Vagrant
 
@@ -25,11 +29,11 @@ Because the vagrant files make use of proxy settings, in case someone needs to s
 
 ### Cygwin
 
-sw360vagrant makes use of shell scripts, so you need a shell to execute them. Cygwin is one solution to run this under Win7. So installing Cygwin is a good alternative. The shell scripts download dependencies from the Internet using wget, so you need to install also wget. During its installation, cygwin asks you for installing packages, then you should search and select wget.
+sw360vagrant makes use of shell scripts, so you need a shell to execute them. Cygwin is one solution to run this under Win7, installing Cygwin is a good alternative. The shell scripts download dependencies from the Internet using wget, so you need to also install wget. During its installation, cygwin asks you for installing packages, then you should search and select wget.
 
 ## Now do the installation
 
-After having all installed, the sw360vagrant project needs to be downloaded. In the file `shared/configuration.rb` adjustments can be done referring to your environment (allocated RAM for example). Please do all adjustments before everything else because the different stages use this information at various points.
+After having all installed, the sw360vagrant project needs to be downloaded. There is no git checkout needed, just download a snapshot of the archive is enough. In the file `shared/configuration.rb` adjustments can be done referring to your environment (allocated RAM for example). Please do all adjustments before everything else because the different stages use this information at various points.
 
 ### downloading dependencies
 
@@ -44,7 +48,7 @@ This downloads all larger dependencies. This is useful, because you do not want 
 In order to create a virtual machine, we create a master virtual machine file, which already contains all relevant dependencies. For doing this, please execute
 
 ```
-cd generate/box
+cd generate-box
 ./generate_box.sh
 ```
 
@@ -52,13 +56,13 @@ This create the master virtual machine and place it into the vagrant directory o
 
 ### install sw360 and start up
 
-After these have been created, change to the directory of the actual scripting for the sw360 installation:
+After these steps were gone through for one time, change to the directory of the actual setup for the sw360 installation:
 
 ```
 cd ../sw360-single
 ```
 
-The above stept need to be applied only in the beginning. Again, the reason for making these two steps separate is to have the large dependencies not downloaded at every installation of the sw360. Only with the next step, the vagrant will create a virtual machine for your use to run sw360. in the folder `sw360-single`, execute:
+The above step need to be applied only in the beginning. Again, the reason for making these two steps separate is to have the large dependencies not downloaded at every installation of the sw360. Only with the next step, the vagrant will create a virtual machine for your use to run sw360. in the folder `sw360-single`, execute:
 
 ```
 vagrant up
