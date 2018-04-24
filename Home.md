@@ -48,6 +48,7 @@ In order to install sw360, you can choose between the following ways:
   * VirtualBox
   * Vagrant
   * Presumeably a git client
+  * Read our [special report](Deploy-vagrant-win7): getting sw360 running using vagrant on old Win7 machines if your company forces you to use them.
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
