@@ -81,7 +81,7 @@ You can now go ahead with the confirguration of liferay, in detail with:
 
 More information is found on the description [how to setup liferay](Deploy-Liferay)
 
-## How to install sw360 on Windows?
+## Old Description (Status of 2016)
 
 If you would like to install the sw360 on Windows on solutions is to use the support project
 
