@@ -43,6 +43,9 @@ this is NOT the final API, it is just a base for discussion.
      "sw360:users" : {
        "href" : "https://localhost:8443/api/users"
      },
+     "sw360:vulnerabilities" : {
+       "href" : "https://localhost:8443/api/vulnerabilites"
+     },
      "profile" : {
        "href" : "https://localhost:8443/api/profile"
      },
