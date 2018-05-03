@@ -99,8 +99,7 @@ https://sw360.org/resource/api/browser/index.html#/resource/api
 **Resource Endpoints:**
 https://sw360.org/resource/api (or /resource/api)
 
-file:///home/thomas.maier/Pictures/REST-HAL-EXPLORER.png
-
+![rest-hal-explorer](https://user-images.githubusercontent.com/29916928/39576770-90b2b576-4edf-11e8-9d1b-742c10d88b8e.png)
 
 **Authorization settings:**
 
