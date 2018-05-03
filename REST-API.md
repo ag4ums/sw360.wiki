@@ -115,3 +115,28 @@ Please add a new header:
 **As value you need to enter: "Bearer " + ACCESS_TOKEN**
 
 ![postman3](https://user-images.githubusercontent.com/29916928/33285060-740b2074-d3b1-11e7-9a22-d8babde7dd3d.png)
+
+## Known Problems
+- Nginx and Apache Configuration
+Please consider the following configuration if you are using Nginx/Apache.
+The REST API objects provides self links to reference to other objects.
+These links are realized on Hypertext Application Language (HAL).
+ 
+e.g. 
+ 
+       "_links": {
+          "self": {
+            "href": "https://localhost:8443/resource/api/projects/065f3aa45c2683297fd1bb39296f519d"
+          }
+ 
+The REST spring boot applications are using the Tomcat environment configuration to generate the HAL links.
+If the Tomcat is only configured as HTTP, the generated links will contain the HTTP protocol and port.
+This will cause some problems if tomcat is used together with Nginx which is configured as HTTPS.
+ 
+Setting Nginx HTTP 'X-Forward-*' headers on a reverse proxy
+ 
+location / {
+  ...
+  proxy_set_header        X-Forwarded-Port   443;
+  proxy_set_header        X-Forwarded-Proto  https;
+}
