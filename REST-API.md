@@ -22,26 +22,32 @@ this is NOT the final API, it is just a base for discussion.
  {
    "_links" : {
      "sw360:attachments" : {
-       "href" : "http://localhost:8080/api/attachments{?sha1}",
+       "href" : "https://localhost:8443/api/attachments{?sha1}",
        "templated" : true
      },
      "sw360:components" : {
-       "href" : "http://localhost:8080/api/components"
+       "href" : "https://localhost:8443/api/components"
+     },
+     "sw360:licenses" : {
+       "href" : "https://localhost:8443/api/licenses"
+     },
+     "sw360:licenseinfo" : {
+       "href" : "https://localhost:8443/api/licenseinfo"
      },
      "sw360:projects" : {
-       "href" : "http://localhost:8080/api/projects"
+       "href" : "https://localhost:8443/api/projects"
      },
      "sw360:releases" : {
-       "href" : "http://localhost:8080/api/releases"
+       "href" : "https://localhost:8443/api/releases"
      },
      "sw360:users" : {
-       "href" : "http://localhost:8080/api/users"
+       "href" : "https://localhost:8443/api/users"
      },
      "profile" : {
-       "href" : "http://localhost:8080/api/profile"
+       "href" : "https://localhost:8443/api/profile"
      },
      "curies" : [ {
-       "href" : "http://localhost:8080/docs/html5/{rel}.html",
+       "href" : "https://localhost:8443/docs/html5/{rel}.html",
        "name" : "sw360",
        "templated" : true
      } ]
