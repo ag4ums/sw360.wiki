@@ -106,18 +106,21 @@ Grant Type: Client Credentials
 Please refer to the REST API spring configuration ([application.yml authorization-server](https://github.com/eclipse/sw360/blob/master/rest/authorization-server/src/main/resources/application.yml))
 
 <br>
-You can also use the access token as header parameter in your rest request.
-Please add a new header:
-- Key: Authorization
-- Value: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsic3czNjAtUkVTVC1BUEkiXSwidXNlcl9uYW1lIjoiYWRtaW5Ac3czNjAub3JnIiwic2NvcGUiOlsic3czNjAucmVhZCIsInN3MzYwLndyaXRlIl0sImV4cCI6MTUxMTgxMTU1NSwiYXV0aG9yaXRpZXMiOlsiUk9MRV9TVzM2MF9VU0VSIl0sImp0aSI6IjI4ZWI0ZTE0LTkzZGYtNDYxZC1iZjhhLTIwYjQ1OGQxOTc1OCIsImNsaWVudF9pZCI6InRydXN0ZWQtc3czNjAtY2xpZW50In0.Cbaqzyq6Yr7oM4Me0SSmeSbjypDZwHwOuJiVlZ4Ee98cdvyhCr7dI3ZV9-zKaiwrcnB9ERdJuoHcTOr1yMK8yvVlRMxwlkSE0QQvIyYUP0KIvR3ZuSTn25rl5inhBzy9usibJ9aQB4MMZOyhvoajuRWL09h0_Dx_gxjJDBMa8MNiNjXzIiF9s5YZbFPGlTaRWoXrTOZAvoUnJXlI_e6q9aMemLa7YGtSERte52LopAfRMpAmgiAJJD_NBijDFyozzhG2wlw6Xdk-B7wEfE7n2TjIhr05KXHYQcNeDhxScFGw_p9jInfm7-gy1q2rmoH_zlMcNedofGvz7uMewvLdew
+You can also use the access token as header parameter in your rest request. <br><br>
+Please add a new header: <br>
+- Key: Authorization <br>
+- Value: Bearer <br> <br>
 
+eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsic3czNjAtUkVTVC1BUEkiXSwidXNlcl9uYW1lIjoiYWRtaW5Ac3czNjAub3JnIiwic2NvcGUiOlsic3czNjAucmVhZCIsInN3MzYwLndyaXRlIl0sImV4cCI6MTUxMTgxMTU1NSwiYXV0aG9yaXRpZXMiOlsiUk9MRV9TVzM2MF9VU0VSIl0sImp0aSI6IjI4ZWI0ZTE0LTkzZGYtNDYxZC1iZjhhLTIwYjQ1OGQxOTc1OCIsImNsaWVudF9pZCI6InRydXN0ZWQtc3czNjAtY2xpZW50In0.Cbaqzyq6Yr7oM4Me0SSmeSbjypDZwHwOuJiVlZ4Ee98cdvyhCr7dI3ZV9-zKaiwrcnB9ERdJuoHcTOr1yMK8yvVlRMxwlkSE0QQvIyYUP0KIvR3ZuSTn25rl5inhBzy9usibJ9aQB4MMZOyhvoajuRWL09h0_Dx_gxjJDBMa8MNiNjXzIiF9s5YZbFPGlTaRWoXrTOZAvoUnJXlI_e6q9aMemLa7YGtSERte52LopAfRMpAmgiAJJD_NBijDFyozzhG2wlw6Xdk-B7wEfE7n2TjIhr05KXHYQcNeDhxScFGw_p9jInfm7-gy1q2rmoH_zlMcNedofGvz7uMewvLdew
+<br>
+<br>
 **As value you need to enter: "Bearer " + ACCESS_TOKEN**
 
-
 ## Known Problems
-- Nginx and Apache Configuration
-Please consider the following configuration if you are using Nginx/Apache.
-The REST API objects provides self links to reference to other objects.
+- Nginx and Apache Configuration <br>
+
+Please consider the following configuration if you are using Nginx/Apache. <br>
+The REST API objects provides self links to reference to other objects. <br>
 These links are realized on Hypertext Application Language (HAL).
 
 e.g. 
@@ -127,14 +130,16 @@ e.g.
 >             "href": "https://localhost:8443/resource/api/projects/065f3aa45c2683297fd1bb39296f519d"
 >           }
  
-The REST spring boot applications are using the Tomcat environment configuration to generate the HAL links.
-If the Tomcat is only configured as HTTP, the generated links will contain the HTTP protocol and port.
-This will cause some problems if tomcat is used together with Nginx which is configured as HTTPS.
+The REST spring boot applications are using the Tomcat environment configuration to generate the HAL links. <br>
+If the Tomcat is only configured as HTTP, the generated links will contain the HTTP protocol and port. <br>
+This will cause some problems if tomcat is used together with Nginx which is configured as HTTPS. <br>
  
 Setting Nginx HTTP 'X-Forward-*' headers on a reverse proxy
+
+e.g. 
+>        location / {
+>           ...
+>           proxy_set_header        X-Forwarded-Port   443;
+>           proxy_set_header        X-Forwarded-Proto  https;
+>         }
  
-> location / {
->   ...
->   proxy_set_header        X-Forwarded-Port   443;
->   proxy_set_header        X-Forwarded-Proto  https;
-> }
