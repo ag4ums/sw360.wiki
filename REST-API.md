@@ -113,13 +113,11 @@ Grant Type: Client Credentials
 ```
 
 Please refer to the REST API spring configuration ([application.yml authorization-server](https://github.com/eclipse/sw360/blob/master/rest/authorization-server/src/main/resources/application.yml))
-
 <br>
 You have to use the access token as header parameter in your rest request. <br><br>
 Please add a new header: <br>
 - Key: Authorization <br>
 - Value: Bearer <br> <br>
-
 **As value you need to enter: "Bearer " + ACCESS_TOKEN**
 
 ## Known Problems
