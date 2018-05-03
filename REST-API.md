@@ -120,6 +120,18 @@ Please add a new header: <br>
 - Value: Bearer <br> <br>
 **As value you need to enter: "Bearer " + ACCESS_TOKEN**
 
+<br>
+
+**Example – Get a list of projects**
+Here is an example how to query for all projects (HTTP GET Request)
+ 
+Resource Endpoints:
+https://dev.sw360.siemens.com/resource/api/projects (or /resource/api/projects)
+ 
+
+![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579276-9b127ba8-4ee6-11e8-889f-1720c4398a06.png)
+
+
 ## Known Problems
 - Nginx and Apache Configuration <br>
 
