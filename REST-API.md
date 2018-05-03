@@ -123,14 +123,15 @@ Please add a new header: <br>
 <br>
 
 **Example – Get a list of projects**
+<br>
 Here is an example how to query for all projects (HTTP GET Request)
  
-Resource Endpoints:
-https://dev.sw360.siemens.com/resource/api/projects (or /resource/api/projects)
+Resource Endpoints: <br>
+https://sw360.org/resource/api/projects (or /resource/api/projects)
  
+![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579586-6b1d1736-4ee7-11e8-8faf-da71c8776680.png)
 
-![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579276-9b127ba8-4ee6-11e8-889f-1720c4398a06.png)
-
+<br>
 
 ## Known Problems
 - Nginx and Apache Configuration <br>
