@@ -42,6 +42,9 @@ Note that ```sudo -i``` may not work in your environment, try ```sudo su sw360``
 
 * Create incoming folder(s) with the same name as the clearing team name(s) configured in sw360
 * Create groups with the same name as the clearing team name(s) configured in sw360
+
+> NOTE! The default group on the SW360 for clearing team is 'Unknown'. If a user does not change this value, this will be sent to FOSSology. In case such sending will not be successful, or FOSSology needs a group 'Unknown' to be configured as catch-all inbox
+
 * Add user sw360 (Read + Write ), passwd sw360 (or what is configured in the shell script utilsSW360)
 * Add the user to the clearing team groups as advisor
 
