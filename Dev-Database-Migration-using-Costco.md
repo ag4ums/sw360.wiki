@@ -1,6 +1,6 @@
 ### Praeamble
 
-Please not that database migrations are done now in python scripts at
+Please note that database migrations are done now in python scripts at
 
 > https://github.com/eclipse/sw360/tree/master/scripts/migrations
 
