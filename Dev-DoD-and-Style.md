@@ -21,7 +21,8 @@ The definition of done helps to set a common understanding for solving a ticket.
   * Squash your commits into one or more logical units of work. No dozens of hourly/daily commits in your pull request, please
   * Rebase onto current master so that a fast forward merge is possible
   * That means that merge to master is prepared
-  * use conventional change log for commit messages ([Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits)) <br> For more information please go to https://conventionalcommits.org/ 
+
+* use conventional change log for commit messages ([Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits)) <br> For more information please go to https://conventionalcommits.org/ 
 
     
 
@@ -38,7 +39,7 @@ The definition of done helps to set a common understanding for solving a ticket.
 
 * Commit style
   * try to squash commits. In the ideal case, a feature is contained in one commit.
-  * try to use conventional changelog for commit messages.
+  * try to use conventional changelog for commit messages. ([Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits))
 
 * **Review**
   * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
