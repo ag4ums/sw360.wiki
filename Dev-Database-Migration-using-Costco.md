@@ -1,3 +1,11 @@
+### Praeamble
+
+Please not that database migrations are done now in python scripts at
+
+> https://github.com/eclipse/sw360/tree/master/scripts/migrations
+
+keeping the following page because Costco might be useful for development / testing / quick adaptations.
+
 ### Problem
 
 The main problem with changing field names in thrift is that existing documents in the couchdb need adjustments. Unfortunately, the futon interface of the couchdb does not offer bulk edits. As a consequence, looking into every document is tedious, for more than 100 documents, maybe unfeasible.
