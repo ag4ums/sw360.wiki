@@ -2,6 +2,8 @@ For deploying the SW360, there are the following hardware requirements below. Pl
 
 Please note that you can review the current memory situation of the application in the liferay administration section as well (see `Configuration`-> `Server Administration`).
 
+## Hardware and Infrastructure
+
 ### CD-based test instances
 
 When there is a continuous deployment and continuous delivery directly deployed to machine the following machine is recommended:
@@ -35,6 +37,34 @@ Productive with for example: 10K releases, 2k users which deploys the entire sol
 
 Tomcat should be adjusted to 10-12GB RAM
 
-### Docker based setup
+### Network
+
+The following table shall give an overview about the inbound ports
+
+| Port | Service | Remarks|
+|:-----------|:------------|:------------|
+| 443 | https | Accessing the application |
+| 22  | ssh | Administering the application |
+| 80 | http | if you would like to access the slution over http |
+| 5984 | http | if access to the couchdb (admin) interface is required |
+
+Overview about the *additional* outbound ports:
+
+| Port | Service | Remarks|
+|:-----------|:------------|:------------|
+| 3269 | sldap | If you do authentication using secure LDAP |
+| 53 | dns | ... |
+
+Outbound ports for http / https may be required for downloading system updates. Ports for ssh may not be required outbound.
+
+## Software:
+
+As for the software, the sw360 can be run on many platforms, even on Windows seven. We have the following reference platform for development:
+
+* OpenJDK 8
+* Unbunu 16.04 LTS
+
+
+## Docker based setup
 
 t.b.d.
