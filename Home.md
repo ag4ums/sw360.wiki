@@ -53,6 +53,10 @@ In order to install sw360, you can choose between the following ways:
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
+More deployment topics:
+
+* [Deployment Requirements](Deploy-requirements)
+
 ### Portal deployment: next steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
