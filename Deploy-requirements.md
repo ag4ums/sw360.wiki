@@ -1,0 +1,40 @@
+For deploying the SW360, there are the following hardware requirements below. Please note that the main memory consumer is the tomcat application container. Accordingly, this requires different settings (see `$TOMCAT_HOME/bin/setenv.sh`).
+
+Please note that you can review the current memory situation of the application in the liferay administration section as well (see `Configuration`-> `Server Administration`).
+
+### CD-based test instances
+
+When there is a continuous deployment and continuous delivery directly deployed to machine the following machine is recommended:
+
+* 1 core
+* 4GB RAM
+* 40GB normal file system
+* 10Mbit Ethernet link
+
+In this case, the sw360 solution runs fairly well for clicking and creation of a few data sets.
+
+### Staging instances
+
+Testing and working with normal data sets for staging and pre-productive testing. Pre productive does not need to have the same execution speed of the machine, however, requires enough RAM and file system to run a clone on the data set.
+
+* 2 cores
+* 8GB RAM
+* 500GB normal file system
+* 100Mbit Ethernet link
+
+The tomcat should be adjusted to 4GB RAM
+
+### Productive instances
+
+Productive with for example: 10K releases, 2k users which deploys the entire solution onto a single larger machine. It does not apply to a docker based setup.
+
+* 4 cores
+* 16GB RAM
+* 500GB SSD based file system
+* 1GBit link Ethernet link
+
+Tomcat should be adjusted to 10-12GB RAM
+
+### Docker based setup
+
+t.b.d.
