@@ -39,7 +39,6 @@ For using the sw360 as a user, please see the following basic workflows:
 
 1. Technical notes about [entering the country codes](Deploy-Configuration-Country-Codes)
 
-
 ## Deployment: how to install and setup sw360
 
 In order to install sw360, you can choose between the following ways:
@@ -56,6 +55,7 @@ In order to install sw360, you can choose between the following ways:
 More deployment topics:
 
 * [Deployment Requirements](Deploy-requirements)
+* [Deployment Authorization Concept](Deploy-authorization)
 
 ### Portal deployment: next steps
 
