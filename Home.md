@@ -55,7 +55,7 @@ In order to install sw360, you can choose between the following ways:
 More deployment topics:
 
 * [Deployment Requirements](Deploy-requirements)
-* [Deployment Authorization Concept](Deploy-authorization)
+* [Deployment Authorization Concept](Deploy-authorization-concept)
 
 ### Portal deployment: next steps
 
