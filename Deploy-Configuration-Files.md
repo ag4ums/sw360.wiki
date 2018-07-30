@@ -36,7 +36,7 @@ The following table shall give an overview about the specific sw360 properties
 | rest.security.client.id  | sw360-trusted-client | desc |
 | rest.security.client.secret  | sw360-secret | desc |
 | programming.languages | [ "ActionScript", "AppleScript", "Asp","Bash", "BASIC", "C", "C++", "C#", "Cocoa", "Clojure","COBOL","ColdFusion", "D", "Delphi", "Erlang", "Fortran", "Go", "Groovy","Haskell", "JSP", "Java","JavaScript", "Objective-C", "Ocaml","Lisp", "Perl", "PHP", "Python", "Ruby", "SQL", "SVG","Scala","SmallTalk", "Scheme", "Tcl", "XML", "Node.js", "JSON" ] | desc |
-| software.platforms | [ "Adobe AIR", "Adobe Flash", "Adobe Shockwave", "Binary Runtime Environment for Wireless", "Cocoa (API)", "Cocoa Touch", "Java (software platform)|Java platform", "Java Platform, Micro Edition", "Java Platform, Standard Edition", "Java Platform, Enterprise Edition", "JavaFX", "JavaFX Mobile", "Microsoft XNA", "Mono (software)|Mono", "Mozilla Prism", ".NET Framework", "Silverlight", "Open Web Platform", "Oracle Database", "Qt (framework)|Qt", "SAP NetWeaver", "Smartface", "Vexi", "Windows Runtime" ] | desc |
+| software.platforms | [ "Adobe AIR", "Adobe Flash", "Adobe Shockwave", "Binary Runtime Environment for Wireless", "Cocoa (API)", "Cocoa Touch", "Java (software platform)| desc |
 | operating.systems | [ "Android", "BSD", "iOS", "Linux", "OS X", "QNX", "Microsoft Windows", "Windows Phone", "IBM z/OS"] | desc |
 | clearing.teams | org1,org2,org3 | desc |
 | state | [ "Active", "Phase out", "Unknown"] | desc |
