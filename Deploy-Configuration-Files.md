@@ -14,7 +14,7 @@ List of all applicable property files in sw360:
 
 ### sw360.properties (/etc/sw300/sw360.properties)
 
-The following table shall give an overview about the specific sw360 properties
+The following table shall give an overview about the general sw360 configuration settings.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
@@ -53,9 +53,10 @@ The following table shall give an overview about the specific sw360 properties
 | projectimport.hosts | | desc |
 | preferred.country.codes | DE,AT,CH,US | desc |
 
+<br>
 ### fossology.properties (/etc/sw300/fossology.properties)
 
-The following table shall give an overview about the specific fossology properties
+These configuration parameters are necessary to connect to a fossology server.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
@@ -65,10 +66,10 @@ The following table shall give an overview about the specific fossology properti
 | fossology.key.file | /fossology.id_rsa | desc |
 | fossology.key.pub.file | [fossology.key.file] + ".pub" | desc |
 
-
+<br>
 ### couchdb.properties (/etc/sw300/couchdb.properties)
 
-The following table shall give an overview about the specific couchdb properties
+CouchDB and Lucene serach configuration properties.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
@@ -83,8 +84,7 @@ The following table shall give an overview about the specific couchdb properties
 | lucenesearch.limit | 25 | desc |
 | lucenesearch.leading.wildcard | false | desc |
 
-
-
+<br>
 ### search.properties (/etc/sw300/search.properties)
 
 The following table shall give an overview about the specific search properties
@@ -93,19 +93,20 @@ The following table shall give an overview about the specific search properties
 |:-----------|:------------|:------------|
 | search.name.max.length | 64 | desc |
 
-
+<br>
 ### orgmapping.properties (/etc/sw300/orgmapping.properties)
 
-The following table shall give an overview about the specific orgmapping properties
+This configuration file is used to activate the sw360 orgmapping feature.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
 | match.prefix | false | desc |
 | enable.custom.mapping | false | desc |
 
+<br>
 ### mail.properties (/etc/sw300/mail.properties)
 
-The following table shall give an overview about the specific mail properties
+Mail configuration property file.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
@@ -126,11 +127,10 @@ The following table shall give an overview about the specific mail properties
 | unsubscribeNoticeBefore | | desc |
 | unsubscribeNoticeAfter | | desc |
 
-
-
+<br>
 ### databasetest.properties (/etc/sw300/databasetest.properties)
 
-The following table shall give an overview about the specific databasetest properties
+Just for couchdb database test purpose.
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
@@ -138,5 +138,3 @@ The following table shall give an overview about the specific databasetest prope
 | couch_db_database | datahandlertestdb | desc |
 | couchdb.username | | desc |
 | couchdb.password | | desc |
-
-
