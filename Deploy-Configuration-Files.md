@@ -21,9 +21,14 @@ The following table shall give an overview about the specific sw360 properties
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
 | backend.url | http://127.0.0.1:8080 | desc |
-|  | 1 | 11 |
-|   | 1 | 11 |
-|   | 1 | 11 |
+| cvesearch.vendor.threshold | 1 | desc |
+| cvesearch.product.threshold | 0 | desc |
+| cvesearch.cutoff | 6 | desc |
+
+| combined.cli.parser.external.id.correlation.key | | desc |
+| cvesearch.cutoff | 6 | desc |
+| cvesearch.cutoff | 6 | desc |
+
 | rest.write.access.usergroup | SW360_ADMIN | desc |
 | rest.access.token.validity.seconds  | 3600 | desc |
 | rest.security.client.id  | sw360-trusted-client | desc |
@@ -36,8 +41,8 @@ The following table shall give an overview about the specific fossology properti
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
-| 1 | 1 | 11 |
-| 1  | 1 | 111 |
+| fossology.host | localhost | desc |
+| fossology.port | 22 | desc |
 
 
 ### couchdb.properties (/etc/sw300/couchdb.properties)
@@ -65,8 +70,7 @@ The following table shall give an overview about the specific search properties
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
-| 1 | 1 | 11 |
-| 1  | 1 | 111 |
+| search.name.max.length | 64 | desc |
 
 
 ### orgmapping.properties (/etc/sw300/orgmapping.properties)
