@@ -75,7 +75,7 @@ The following table shall give an overview about the specific mail properties
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
-| MailUtil_from | __No_Reply__@sw360.org | desc |
+| MailUtil_from | _No_Reply__@sw360.org | desc |
 | MailUtil_host | | desc |
 | MailUtil_port | 25 | desc |
 | MailUtil_enableStarttls | false | desc |
