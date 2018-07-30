@@ -10,14 +10,15 @@ The following table shall give an overview about the specific sw360 properties
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
+| backend.url | http://127.0.0.1:8080 | desc |
+|  | 1 | 11 |
+|   | 1 | 11 |
+|   | 1 | 11 |
 | rest.write.access.usergroup | SW360_ADMIN | desc |
 | rest.access.token.validity.seconds  | 3600 | desc |
 | rest.security.client.id  | sw360-trusted-client | desc |
 | rest.security.client.secret  | sw360-secret | desc |
-|   | 1 | 1 1 |
-|   | 1 | 1 1 |
-|   | 1 | 1 1 |
-|   | 1 | 1 1 |
+
 
 ### fossology.properties (/etc/sw300/fossology.properties)
 
@@ -37,8 +38,8 @@ The following table shall give an overview about the specific couchdb properties
 |:-----------|:------------|:------------|
 | couchdb.url | http://localhost:5984 | desc |
 | couchdb.database | sw360db | desc |
-| couchdb.user |  | desc |
-| couchdb.password |  desc |
+| couchdb.user | | desc |
+| couchdb.password | | desc |
 | couchdb.userdb | sw360users | desc |
 | couchdb.attachments | sw360attachments desc |
 | couchdb.fossologyKeys | sw360fossologyKeys | desc |
@@ -68,5 +69,40 @@ The following table shall give an overview about the specific orgmapping propert
 | 1  | 1 | 111 |
 
 
+### mail.properties (/etc/sw300/mail.properties)
+
+The following table shall give an overview about the specific mail properties
+
+| Property Key | Default| Description |
+|:-----------|:------------|:------------|
+| MailUtil_from | __No_Reply__@sw360.org | desc |
+| MailUtil_host | | desc |
+| MailUtil_port | 25 | desc |
+| MailUtil_enableStarttls | false | desc |
+| MailUtil_enableSsl |false | desc |
+| MailUtil_isAuthenticationNecessary | true | desc |
+| MailUtil_login | | desc |
+| MailUtil_password | | desc |
+| MailUtil_enableDebug | false | desc |
+| MailUtil_supportMailAddress | http://localhost:5984 | desc |
+| subjectKeyInPropertiesFile | datahandlertestdb | desc |
+| textKeyInPropertiesFile | | desc |
+| defaultBegin |  | desc |
+| defaultEnd | | desc |
+| unsubscribeNoticeBefore | | desc |
+| unsubscribeNoticeAfter | | desc |
+
+
+
+### databasetest.properties (/etc/sw300/databasetest.properties)
+
+The following table shall give an overview about the specific databasetest properties
+
+| Property Key | Default| Description |
+|:-----------|:------------|:------------|
+| couch_db_url | http://localhost:5984 | desc |
+| couch_db_database | datahandlertestdb | desc |
+| couchdb.username | | desc |
+| couchdb.password | | desc |
 
 
