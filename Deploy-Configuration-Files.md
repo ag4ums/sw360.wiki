@@ -12,6 +12,8 @@ List of all applicable property files in sw360:
 - mail.properties
 - databasetest.properties
 
+<br>
+
 ### sw360.properties (/etc/sw300/sw360.properties)
 
 The following table shall give an overview about the general sw360 configuration settings.
@@ -54,6 +56,7 @@ The following table shall give an overview about the general sw360 configuration
 | preferred.country.codes | DE,AT,CH,US | desc |
 
 <br>
+
 ### fossology.properties (/etc/sw300/fossology.properties)
 
 These configuration parameters are necessary to connect to a fossology server.
@@ -67,6 +70,7 @@ These configuration parameters are necessary to connect to a fossology server.
 | fossology.key.pub.file | [fossology.key.file] + ".pub" | desc |
 
 <br>
+
 ### couchdb.properties (/etc/sw300/couchdb.properties)
 
 CouchDB and Lucene serach configuration properties.
@@ -85,6 +89,7 @@ CouchDB and Lucene serach configuration properties.
 | lucenesearch.leading.wildcard | false | desc |
 
 <br>
+
 ### search.properties (/etc/sw300/search.properties)
 
 The following table shall give an overview about the specific search properties
@@ -94,6 +99,7 @@ The following table shall give an overview about the specific search properties
 | search.name.max.length | 64 | desc |
 
 <br>
+
 ### orgmapping.properties (/etc/sw300/orgmapping.properties)
 
 This configuration file is used to activate the sw360 orgmapping feature.
@@ -104,6 +110,7 @@ This configuration file is used to activate the sw360 orgmapping feature.
 | enable.custom.mapping | false | desc |
 
 <br>
+
 ### mail.properties (/etc/sw300/mail.properties)
 
 Mail configuration property file.
@@ -128,6 +135,7 @@ Mail configuration property file.
 | unsubscribeNoticeAfter | | desc |
 
 <br>
+
 ### databasetest.properties (/etc/sw300/databasetest.properties)
 
 Just for couchdb database test purpose.
