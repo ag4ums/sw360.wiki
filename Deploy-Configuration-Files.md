@@ -86,10 +86,10 @@ CouchDB and Lucene serach configuration properties.
 | lucenesearch.limit | 25 | desc |
 | lucenesearch.leading.wildcard* | false | desc |
 
-> * If you enable lucene leading wildcards you have to enable this configuration also in couchdb-lucene.ini <br> Leading wildcard search is disabled as default because its a expensive operation. (couchdb-lucene.ini is part of the couchdb-lucene .war package)
-> [lucene]
+> \* If you enable lucene leading wildcards you have to enable this configuration also in couchdb-lucene.ini Leading wildcard search is disabled as default because its a expensive operation. <br>
+> _(couchdb-lucene.ini is part of the couchdb-lucene .war package)_ <br>
+> [lucene] <br>
 > allowLeadingWildcard=true
-> see more: https://wiki.apache.org/lucene-java/LuceneFAQ#What_wildcard_search_support_is_available_from_Lucene.3F
 
 
 ### search.properties (/etc/sw300/search.properties)
