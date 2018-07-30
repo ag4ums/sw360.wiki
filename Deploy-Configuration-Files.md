@@ -37,15 +37,15 @@ The following table shall give an overview about the general sw360 configuration
 | rest.access.token.validity.seconds  | 3600 | desc |
 | rest.security.client.id  | sw360-trusted-client | desc |
 | rest.security.client.secret  | sw360-secret | desc |
-| programming.languages | ActionScript,AppleScript,Asp,Bash,BASIC,C,C++,C#,Cocoa,Clojure,COBOL,ColdFusion,D,Delphi,Erlang,Fortran,Go,Groovy,Haskell,JSP,Java,JavaScript,Objective-C,Ocaml,Lisp,Perl,PHP,Python,Ruby,SQL,SVG,Scala,SmallTalk,Scheme,Tcl,XML,Node.js,JSON | desc |
-| software.platforms | Adobe AIR,Adobe Flash,Adobe Shockwave,Binary Runtime Environment for Wireless,Cocoa (API),Cocoa Touch,Java (software platform)| desc |
-| operating.systems | Android,BSD,iOS,Linux,OS X,QNX,Microsoft Windows,Windows Phone,IBM z/OS | desc |
+| programming.languages | ActionScript,AppleScript, Asp,Bash,BASIC, C,C++,C#,Cocoa,Clojure, COBOL,ColdFusion,D, Delphi,Erlang,Fortran, Go,Groovy,Haskell, JSP,Java,JavaScript,Objective-C, Ocaml,Lisp,Perl, PHP,Python,Ruby,SQL ,SVG,Scala,SmallTalk Scheme,Tcl,XML, Node.js,JSON | desc |
+| software.platforms | Adobe AIR,Adobe Flash, Adobe Shockwave,Binary Runtime Environment for Wireless,Cocoa (API),Cocoa Touch,Java (software platform)| desc |
+| operating.systems | Android,BSD,iOS, Linux,OS X,QNX, Microsoft Windows,Windows Phone,IBM z/OS | desc |
 | clearing.teams | org1,org2,org3 | desc |
 | state | Active,Phase out,Unknown | desc |
 | project.type | Customer Project,Internal Project,Product,Service,Inner Source | desc |
 | project.externalkeys | internal.id | desc |
 | license.identifiers | [] | desc |
-| component.categories | [ framework,SDK,big-data,build-management,cloud,content,database,graphics,http,javaee,library,mail,mobile,security,testing,virtual-machine,web-framework,xml | desc |
+| component.categories | framework,SDK,big-data, build-management,cloud,content, database,graphics,http, javaee,library,mail,mobile, security,testing,virtual-machine, web-framework,xml | desc |
 | component.externalkeys | com.github.id,com.gitlab.id,purl.id | desc |
 | custommap.project.roles |Stakeholder,Analyst,Contributor,Accountant,End user,Quality manager,Test manager,Technical writer,Key user | desc |
 | custommap.component.roles | Committer,Contributor,Expert | desc |
