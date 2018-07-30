@@ -43,6 +43,9 @@ The following table shall give an overview about the specific fossology properti
 |:-----------|:------------|:------------|
 | fossology.host | localhost | desc |
 | fossology.port | 22 | desc |
+| fossology.user | sw360 | desc |
+| fossology.key.file | /fossology.id_rsa | desc |
+| fossology.key.pub.file | [fossology.key.file] + ".pub" | desc |
 
 
 ### couchdb.properties (/etc/sw300/couchdb.properties)
