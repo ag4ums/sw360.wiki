@@ -12,7 +12,7 @@ List of all applicable property files in sw360:
 - databasetest.properties
 
 
-### sw360.properties (/etc/sw300/sw360.properties)
+### sw360.properties (/etc/sw360/sw360.properties)
 
 The following table shall give an overview about the general sw360 configuration settings.
 
@@ -68,7 +68,7 @@ The following table shall give an overview about the general sw360 configuration
 | unsubscribeNoticeAfter | - | desc |
 
 
-### fossology.properties (/etc/sw300/fossology.properties)
+### fossology.properties (/etc/sw360/fossology.properties)
 
 These configuration parameters are necessary to connect to a fossology server.
 
@@ -82,7 +82,7 @@ These configuration parameters are necessary to connect to a fossology server.
 
 
 
-### couchdb.properties (/etc/sw300/couchdb.properties)
+### couchdb.properties (/etc/sw360/couchdb.properties)
 
 CouchDB and Lucene serach configuration properties.
 
@@ -104,7 +104,7 @@ CouchDB and Lucene serach configuration properties.
 > allowLeadingWildcard=true
 
 
-### search.properties (/etc/sw300/search.properties)
+### search.properties (/etc/sw360/search.properties)
 
 The following table shall give an overview about the specific search properties
 
@@ -114,7 +114,7 @@ The following table shall give an overview about the specific search properties
 
 
 
-### orgmapping.properties (/etc/sw300/orgmapping.properties)
+### orgmapping.properties (/etc/sw360/orgmapping.properties)
 
 This configuration file is used to activate the sw360 orgmapping feature.
 
@@ -124,7 +124,7 @@ This configuration file is used to activate the sw360 orgmapping feature.
 | enable.custom.mapping | false | desc |
 
 
-### databasetest.properties (/etc/sw300/databasetest.properties)
+### databasetest.properties (/etc/sw360/databasetest.properties)
 
 Just for couchdb database test purpose.
 
