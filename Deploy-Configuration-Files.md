@@ -24,10 +24,10 @@ The following table shall give an overview about the specific sw360 properties
 | cvesearch.vendor.threshold | 1 | desc |
 | cvesearch.product.threshold | 0 | desc |
 | cvesearch.cutoff | 6 | desc |
-
-| combined.cli.parser.external.id.correlation.key | | desc |
-| cvesearch.cutoff | 6 | desc |
-| cvesearch.cutoff | 6 | desc |
+| combined.cli.parser.external.id.correlation.key | |desc |
+| schedule.cvesearch.firstOffset.seconds | 0 | desc |
+| schedule.cvesearch.interval.seconds | (24*60*60) | desc |
+| autostart | | desc |
 
 | rest.write.access.usergroup | SW360_ADMIN | desc |
 | rest.access.token.validity.seconds  | 3600 | desc |
