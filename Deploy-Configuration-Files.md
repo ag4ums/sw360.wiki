@@ -1,6 +1,6 @@
 ### Introduction
 
-tbd config fiels... <br>
+This wiki page shows all sw360 configurable property keys!
 
 
 List of all applicable property files in sw360:
