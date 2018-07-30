@@ -28,14 +28,14 @@ The following table shall give an overview about the general sw360 configuration
 | cvesearch.vendor.threshold | 1 | desc |
 | cvesearch.product.threshold | 0 | desc |
 | cvesearch.cutoff | 6 | desc |
-| combined.cli.parser.external.id.correlation.key | |desc |
+| combined.cli.parser.external.id.correlation.key | - |desc |
 | schedule.cvesearch.firstOffset.seconds | 0 | desc |
 | schedule.cvesearch.interval.seconds | "(24*60*60)" | desc |
-| autostart | | desc |
+| autostart | - | desc |
 | rest.write.access.usergroup | SW360_ADMIN | desc |
-| rest.access.token.validity.seconds  | 3600 | desc |
-| rest.security.client.id  | sw360-trusted-client | desc |
-| rest.security.client.secret  | sw360-secret | desc |
+| rest.access.token.validity.seconds | 3600 | desc |
+| rest.security.client.id | sw360-trusted-client | desc |
+| rest.security.client.secret | sw360-secret | desc |
 | programming.languages | ActionScript,AppleScript, Asp,Bash,BASIC, C,C++,C#,Cocoa,Clojure, COBOL,ColdFusion,D, Delphi,Erlang,Fortran, Go,Groovy,Haskell, JSP,Java,JavaScript,Objective-C, Ocaml,Lisp,Perl, PHP,Python,Ruby,SQL ,SVG,Scala,SmallTalk Scheme,Tcl,XML, Node.js,JSON | desc |
 | software.platforms | Adobe AIR,Adobe Flash, Adobe Shockwave,Binary Runtime Environment for Wireless,Cocoa (API),Cocoa Touch,Java (software platform)| desc |
 | operating.systems | Android,BSD,iOS, Linux,OS X,QNX, Microsoft Windows,Windows Phone,IBM z/OS | desc |
@@ -43,15 +43,15 @@ The following table shall give an overview about the general sw360 configuration
 | state | Active,Phase out,Unknown | desc |
 | project.type | Customer Project,Internal Project,Product,Service,Inner Source | desc |
 | project.externalkeys | internal.id | desc |
-| license.identifiers | [] | desc |
+| license.identifiers | - | desc |
 | component.categories | framework,SDK,big-data, build-management,cloud,content, database,graphics,http, javaee,library,mail,mobile, security,testing,virtual-machine, web-framework,xml | desc |
 | component.externalkeys | com.github.id,com.gitlab.id,purl.id | desc |
 | custommap.project.roles |Stakeholder,Analyst,Contributor,Accountant,End user,Quality manager,Test manager,Technical writer,Key user | desc |
 | custommap.component.roles | Committer,Contributor,Expert | desc |
 | custommap.release.roles | Committer,Contributor,Expert | desc |
-| custommap.release.externalIds | [] | desc |
+| custommap.release.externalIds | - | desc |
 | release.externalkeys | org.maven.id,com.github.id,com.gitlab.id,purl.id | desc |
-| projectimport.hosts | | desc |
+| projectimport.hosts | - | desc |
 | preferred.country.codes | DE,AT,CH,US | desc |
 
 
@@ -77,8 +77,8 @@ CouchDB and Lucene serach configuration properties.
 |:-----------|:------------|:------------|
 | couchdb.url | http://localhost:5984 | desc |
 | couchdb.database | sw360db | desc |
-| couchdb.user | | desc |
-| couchdb.password | | desc |
+| couchdb.user | - | desc |
+| couchdb.password | - | desc |
 | couchdb.userdb | sw360users | desc |
 | couchdb.attachments | sw360attachments | desc |
 | couchdb.fossologyKeys | sw360fossologyKeys | desc |
@@ -116,19 +116,19 @@ Mail configuration property file.
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
 | MailUtil_from | _No_Reply__@sw360.org | desc |
-| MailUtil_host | | desc |
+| MailUtil_host | - | desc |
 | MailUtil_port | 25 | desc |
 | MailUtil_enableStarttls | false | desc |
 | MailUtil_enableSsl |false | desc |
 | MailUtil_isAuthenticationNecessary | true | desc |
-| MailUtil_login | | desc |
-| MailUtil_password | | desc |
+| MailUtil_login | - | desc |
+| MailUtil_password | - | desc |
 | MailUtil_enableDebug | false | desc |
-| MailUtil_supportMailAddress | | desc | |
-| defaultBegin |  | desc |
-| defaultEnd | | desc |
-| unsubscribeNoticeBefore | | desc |
-| unsubscribeNoticeAfter | | desc |
+| MailUtil_supportMailAddress | - | desc | |
+| defaultBegin | - | desc |
+| defaultEnd | - | desc |
+| unsubscribeNoticeBefore | - | desc |
+| unsubscribeNoticeAfter | - | desc |
 
 
 ### databasetest.properties (/etc/sw300/databasetest.properties)
@@ -139,5 +139,5 @@ Just for couchdb database test purpose.
 |:-----------|:------------|:------------|
 | couch_db_url | http://localhost:5984 | desc |
 | couch_db_database | datahandlertestdb | desc |
-| couchdb.username | | desc |
-| couchdb.password | | desc |
+| couchdb.username | - | desc |
+| couchdb.password | - | desc |
