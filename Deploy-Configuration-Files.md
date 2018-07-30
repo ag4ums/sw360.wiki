@@ -9,7 +9,6 @@ List of all applicable property files in sw360:
 - couchdb.properties
 - search.properties
 - orgmapping.properties
-- mail.properties
 - databasetest.properties
 
 
@@ -53,6 +52,20 @@ The following table shall give an overview about the general sw360 configuration
 | release.externalkeys | org.maven.id,com.github.id,com.gitlab.id,purl.id | desc |
 | projectimport.hosts | - | desc |
 | preferred.country.codes | DE,AT,CH,US | desc |
+| MailUtil_from | _No_Reply__@sw360.org | desc |
+| MailUtil_host | - | desc |
+| MailUtil_port | 25 | desc |
+| MailUtil_enableStarttls | false | desc |
+| MailUtil_enableSsl |false | desc |
+| MailUtil_isAuthenticationNecessary | true | desc |
+| MailUtil_login | - | desc |
+| MailUtil_password | - | desc |
+| MailUtil_enableDebug | false | desc |
+| MailUtil_supportMailAddress | - | desc | |
+| defaultBegin | - | desc |
+| defaultEnd | - | desc |
+| unsubscribeNoticeBefore | - | desc |
+| unsubscribeNoticeAfter | - | desc |
 
 
 ### fossology.properties (/etc/sw300/fossology.properties)
@@ -109,29 +122,6 @@ This configuration file is used to activate the sw360 orgmapping feature.
 |:-----------|:------------|:------------|
 | match.prefix | false | desc |
 | enable.custom.mapping | false | desc |
-
-
-
-### mail.properties (/etc/sw300/mail.properties)
-
-Mail configuration property file.
-
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| MailUtil_from | _No_Reply__@sw360.org | desc |
-| MailUtil_host | - | desc |
-| MailUtil_port | 25 | desc |
-| MailUtil_enableStarttls | false | desc |
-| MailUtil_enableSsl |false | desc |
-| MailUtil_isAuthenticationNecessary | true | desc |
-| MailUtil_login | - | desc |
-| MailUtil_password | - | desc |
-| MailUtil_enableDebug | false | desc |
-| MailUtil_supportMailAddress | - | desc | |
-| defaultBegin | - | desc |
-| defaultEnd | - | desc |
-| unsubscribeNoticeBefore | - | desc |
-| unsubscribeNoticeAfter | - | desc |
 
 
 ### databasetest.properties (/etc/sw300/databasetest.properties)
