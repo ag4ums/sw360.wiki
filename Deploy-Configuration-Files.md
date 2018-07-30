@@ -3,6 +3,14 @@
 tbd config fiels. <br>
 .....
 
+List of all applicable property files in sw360:
+- sw360.properties
+- fossology.properties
+- couchdb.properties
+- search.properties
+- orgmapping.properties
+- mail.properties
+- databasetest.properties
 
 
 
