@@ -1,7 +1,7 @@
 ### Introduction
 
-tbd config fiels. <br>
-.....
+tbd config fiels... <br>
+
 
 List of all applicable property files in sw360:
 - sw360.properties
@@ -84,8 +84,12 @@ CouchDB and Lucene serach configuration properties.
 | couchdb.fossologyKeys | sw360fossologyKeys | desc |
 | couchdb.vulnerability_management | sw360vm | desc |
 | lucenesearch.limit | 25 | desc |
-| lucenesearch.leading.wildcard | false | desc |
+| lucenesearch.leading.wildcard* | false | desc |
 
+* Info: If you enable lucene leading wildcards you have to enable this configuration also in couchdb-lucene.ini <br> Leading wildcard search is disabled as default because its a expensive operation. (couchdb-lucene.ini is part of the couchdb-lucene .war package)
+> # [lucene]
+> # allowLeadingWildcard=true
+> # see more: https://wiki.apache.org/lucene-java/LuceneFAQ#What_wildcard_search_support_is_available_from_Lucene.3F
 
 
 ### search.properties (/etc/sw300/search.properties)
