@@ -12,14 +12,17 @@ List of all applicable property files in sw360:
 - mail.properties
 - databasetest.properties
 
-
-
 ### sw360.properties (/etc/sw300/sw360.properties)
 
 The following table shall give an overview about the specific sw360 properties
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
+| key.auth.email | EMAIL | desc |
+| key.auth.extid | EXTID | desc |
+| key.auth.givenname | GIVENNAME | desc |
+| key.auth.surname | SURNAME | desc |
+| key.auth.department | DEPARTMENT | desc |
 | backend.url | http://127.0.0.1:8080 | desc |
 | cvesearch.vendor.threshold | 1 | desc |
 | cvesearch.product.threshold | 0 | desc |
@@ -28,12 +31,27 @@ The following table shall give an overview about the specific sw360 properties
 | schedule.cvesearch.firstOffset.seconds | 0 | desc |
 | schedule.cvesearch.interval.seconds | (24*60*60) | desc |
 | autostart | | desc |
-
 | rest.write.access.usergroup | SW360_ADMIN | desc |
 | rest.access.token.validity.seconds  | 3600 | desc |
 | rest.security.client.id  | sw360-trusted-client | desc |
 | rest.security.client.secret  | sw360-secret | desc |
-
+| programming.languages | [ "ActionScript", "AppleScript", "Asp","Bash", "BASIC", "C", "C++", "C#", "Cocoa", "Clojure","COBOL","ColdFusion", "D", "Delphi", "Erlang", "Fortran", "Go", "Groovy","Haskell", "JSP", "Java","JavaScript", "Objective-C", "Ocaml","Lisp", "Perl", "PHP", "Python", "Ruby", "SQL", "SVG","Scala","SmallTalk", "Scheme", "Tcl", "XML", "Node.js", "JSON" ] | desc |
+| software.platforms | [ "Adobe AIR", "Adobe Flash", "Adobe Shockwave", "Binary Runtime Environment for Wireless", "Cocoa (API)", "Cocoa Touch", "Java (software platform)|Java platform", "Java Platform, Micro Edition", "Java Platform, Standard Edition", "Java Platform, Enterprise Edition", "JavaFX", "JavaFX Mobile", "Microsoft XNA", "Mono (software)|Mono", "Mozilla Prism", ".NET Framework", "Silverlight", "Open Web Platform", "Oracle Database", "Qt (framework)|Qt", "SAP NetWeaver", "Smartface", "Vexi", "Windows Runtime" ] | desc |
+| operating.systems | [ "Android", "BSD", "iOS", "Linux", "OS X", "QNX", "Microsoft Windows", "Windows Phone", "IBM z/OS"] | desc |
+| clearing.teams | org1,org2,org3 | desc |
+| state | [ "Active", "Phase out", "Unknown"] | desc |
+| project.type | [ "Customer Project", "Internal Project", "Product", "Service", "Inner Source"] | desc |
+| project.externalkeys | internal.id | desc |
+| license.identifiers | [] | desc |
+| component.categories | [ "framework", "SDK", "big-data", "build-management", "cloud", "content", "database", "graphics", "http", "javaee", "library", "mail", "mobile", "security", "testing", "virtual-machine", "web-framework", "xml"] | desc |
+| component.externalkeys | com.github.id,com.gitlab.id,purl.id" | desc |
+| custommap.project.roles |Stakeholder,Analyst,Contributor,Accountant,End user,Quality manager,Test manager,Technical writer,Key user | desc |
+| custommap.component.roles | Committer,Contributor,Expert | desc |
+| custommap.release.roles | Committer,Contributor,Expert | desc |
+| custommap.release.externalIds | [] | desc |
+| release.externalkeys | org.maven.id,com.github.id,com.gitlab.id,purl.id | desc |
+| projectimport.hosts | | desc |
+| preferred.country.codes | DE,AT,CH,US | desc |
 
 ### fossology.properties (/etc/sw300/fossology.properties)
 
@@ -82,9 +100,8 @@ The following table shall give an overview about the specific orgmapping propert
 
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
-| 1 | 1 | 11 |
-| 1  | 1 | 111 |
-
+| match.prefix | false | desc |
+| enable.custom.mapping | false | desc |
 
 ### mail.properties (/etc/sw300/mail.properties)
 
