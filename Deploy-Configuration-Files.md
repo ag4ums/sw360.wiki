@@ -37,7 +37,7 @@ The following table shall give an overview about the general sw360 configuration
 | rest.access.token.validity.seconds  | 3600 | desc |
 | rest.security.client.id  | sw360-trusted-client | desc |
 | rest.security.client.secret  | sw360-secret | desc |
-| programming.languages | [ "ActionScript", "AppleScript", "Asp","Bash", "BASIC", "C", "C++", "C#", "Cocoa", "Clojure","COBOL","ColdFusion", "D", "Delphi", "Erlang", "Fortran", "Go", "Groovy","Haskell", "JSP", "Java","JavaScript", "Objective-C", "Ocaml","Lisp", "Perl", "PHP", "Python", "Ruby", "SQL", "SVG","Scala","SmallTalk", "Scheme", "Tcl", "XML", "Node.js", "JSON" ] | desc |
+| programming.languages | [ "ActionScript", "AppleScript", "Asp","Bash", <br> "BASIC", "C", "C++", "C#", "Cocoa", <br> "Clojure","COBOL","ColdFusion", <br> "D", "Delphi", "Erlang", "Fortran", "Go", "Groovy", <br> "Haskell", "JSP", "Java","JavaScript", "Objective-C", "Ocaml","Lisp", "Perl", "PHP", "Python", "Ruby", "SQL", "SVG","Scala","SmallTalk", "Scheme", "Tcl", "XML", "Node.js", "JSON" ] | desc |
 | software.platforms | [ "Adobe AIR", "Adobe Flash", "Adobe Shockwave", "Binary Runtime Environment for Wireless", "Cocoa (API)", "Cocoa Touch", "Java (software platform)| desc |
 | operating.systems | [ "Android", "BSD", "iOS", "Linux", "OS X", "QNX", "Microsoft Windows", "Windows Phone", "IBM z/OS"] | desc |
 | clearing.teams | org1,org2,org3 | desc |
@@ -82,7 +82,7 @@ CouchDB and Lucene serach configuration properties.
 | couchdb.user | | desc |
 | couchdb.password | | desc |
 | couchdb.userdb | sw360users | desc |
-| couchdb.attachments | sw360attachments desc |
+| couchdb.attachments | sw360attachments | desc |
 | couchdb.fossologyKeys | sw360fossologyKeys | desc |
 | couchdb.vulnerability_management | sw360vm | desc |
 | lucenesearch.limit | 25 | desc |
