@@ -8,16 +8,6 @@ tbd config fiels. <br>
 
 The following table shall give an overview about the specific sw360 properties
 
-| Property Key | Property Value | Default| Description |
-|:-----------|:------------|:------------|:------------|
-| 1 | 1 | 1 1 | 11 |
-| 1  | 1 | 1 1 | 111 |
-
-
-### fossology.properties (/etc/sw300/fossology.properties)
-
-The following table shall give an overview about the specific fossology properties
-
 | Property Key | Default| Description |
 |:-----------|:------------|:------------|
 | rest.write.access.usergroup | SW360_ADMIN | desc |
@@ -28,6 +18,17 @@ The following table shall give an overview about the specific fossology properti
 |   | 1 | 1 1 |
 |  | 1 | 1 1 |
 |   | 1 | 1 1 |
+
+| Property Key | Property Value | Default| Description |
+|:-----------|:------------|:------------|:------------|
+| 1 | 1 | 1 1 | 11 |
+| 1  | 1 | 1 1 | 111 |
+
+
+### fossology.properties (/etc/sw300/fossology.properties)
+
+The following table shall give an overview about the specific fossology properties
+
 
 ### couchdb.properties (/etc/sw300/couchdb.properties)
 
