@@ -86,18 +86,18 @@ These configuration parameters are necessary to connect to a fossology server.
 
 CouchDB and Lucene serach configuration properties.
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| couchdb.url | http://localhost:5984 | desc |
-| couchdb.database | sw360db | desc |
-| couchdb.user | - | desc |
-| couchdb.password | - | desc |
-| couchdb.userdb | sw360users | desc |
-| couchdb.attachments | sw360attachments | desc |
-| couchdb.fossologyKeys | sw360fossologyKeys | desc |
-| couchdb.vulnerability_management | sw360vm | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| couchdb.url | http://localhost:5984 |
+| couchdb.database | sw360db |
+| couchdb.user | - |
+| couchdb.password | - |
+| couchdb.userdb | sw360users |
+| couchdb.attachments | sw360attachments |
+| couchdb.fossologyKeys | sw360fossologyKeys |
+| couchdb.vulnerability_management | sw360vm |
 | lucenesearch.limit | 25 | desc |
-| lucenesearch.leading.wildcard* | false | desc |
+| lucenesearch.leading.wildcard* | false |
 
 > \* If you enable lucene leading wildcards you have to enable this configuration also in couchdb-lucene.ini! Leading wildcard search is disabled as default because its a expensive operation. _(couchdb-lucene.ini is part of the couchdb-lucene .war package)_ <br>
 > [lucene] <br>
@@ -108,9 +108,9 @@ CouchDB and Lucene serach configuration properties.
 
 The following table shall give an overview about the specific search properties
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| search.name.max.length | 64 | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| search.name.max.length | 64 |
 
 
 
@@ -118,19 +118,19 @@ The following table shall give an overview about the specific search properties
 
 This configuration file is used to activate the sw360 orgmapping feature.
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| match.prefix | false | desc |
-| enable.custom.mapping | false | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| match.prefix | false |
+| enable.custom.mapping | false |
 
 
 ### databasetest.properties (/etc/sw360/databasetest.properties)
 
 Just for couchdb database test purpose.
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| couch_db_url | http://localhost:5984 | desc |
-| couch_db_database | datahandlertestdb | desc |
-| couchdb.username | - | desc |
-| couchdb.password | - | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| couch_db_url | http://localhost:5984 |
+| couch_db_database | datahandlertestdb |
+| couchdb.username | - |
+| couchdb.password | - |
