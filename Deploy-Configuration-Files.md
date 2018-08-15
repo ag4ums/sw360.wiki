@@ -16,56 +16,56 @@ List of all applicable property files in sw360:
 
 The following table shall give an overview about the general sw360 configuration settings.
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| key.auth.email | EMAIL | desc |
-| key.auth.extid | EXTID | desc |
-| key.auth.givenname | GIVENNAME | desc |
-| key.auth.surname | SURNAME | desc |
-| key.auth.department | DEPARTMENT | desc |
-| backend.url | http://127.0.0.1:8080 | desc |
-| cvesearch.vendor.threshold | 1 | desc |
-| cvesearch.product.threshold | 0 | desc |
-| cvesearch.cutoff | 6 | desc |
-| combined.cli.parser.external.id.correlation.key | - |desc |
-| schedule.cvesearch.firstOffset.seconds | 0 | desc |
-| schedule.cvesearch.interval.seconds | "(24*60*60)" | desc |
-| autostart | - | desc |
-| rest.write.access.usergroup | SW360_ADMIN | desc |
-| rest.access.token.validity.seconds | 3600 | desc |
-| rest.security.client.id | sw360-trusted-client | desc |
-| rest.security.client.secret | sw360-secret | desc |
-| programming.languages | ActionScript,AppleScript, Asp,Bash,BASIC, C,C++,C#,Cocoa,Clojure, COBOL,ColdFusion,D, Delphi,Erlang,Fortran, Go,Groovy,Haskell, JSP,Java,JavaScript,Objective-C, Ocaml,Lisp,Perl, PHP,Python,Ruby,SQL ,SVG,Scala,SmallTalk Scheme,Tcl,XML, Node.js,JSON | desc |
-| software.platforms | Adobe AIR,Adobe Flash, Adobe Shockwave,Binary Runtime Environment for Wireless,Cocoa (API),Cocoa Touch,Java (software platform)| desc |
-| operating.systems | Android,BSD,iOS, Linux,OS X,QNX, Microsoft Windows,Windows Phone,IBM z/OS | desc |
-| clearing.teams | org1,org2,org3 | desc |
-| state | Active,Phase out,Unknown | desc |
-| project.type | Customer Project,Internal Project,Product,Service,Inner Source | desc |
-| project.externalkeys | internal.id | desc |
-| license.identifiers | - | desc |
-| component.categories | framework,SDK,big-data, build-management,cloud,content, database,graphics,http, javaee,library,mail,mobile, security,testing,virtual-machine, web-framework,xml | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| key.auth.email | EMAIL |
+| key.auth.extid | EXTID |
+| key.auth.givenname | GIVENNAME |
+| key.auth.surname | SURNAME |
+| key.auth.department | DEPARTMENT |
+| backend.url | http://127.0.0.1:8080 |
+| cvesearch.vendor.threshold | 1 |
+| cvesearch.product.threshold | 0 | 
+| cvesearch.cutoff | 6 |
+| combined.cli.parser.external.id.correlation.key | - |
+| schedule.cvesearch.firstOffset.seconds | 0 |
+| schedule.cvesearch.interval.seconds | "(24*60*60)" |
+| autostart | - |
+| rest.write.access.usergroup | SW360_ADMIN |
+| rest.access.token.validity.seconds | 3600 |
+| rest.security.client.id | sw360-trusted-client |
+| rest.security.client.secret | sw360-secret |
+| programming.languages | ActionScript,AppleScript, Asp,Bash,BASIC, C,C++,C#,Cocoa,Clojure, COBOL,ColdFusion,D, Delphi,Erlang,Fortran, Go,Groovy,Haskell, JSP,Java,JavaScript,Objective-C, Ocaml,Lisp,Perl, PHP,Python,Ruby,SQL ,SVG,Scala,SmallTalk Scheme,Tcl,XML, Node.js,JSON |
+| software.platforms | Adobe AIR,Adobe Flash, Adobe Shockwave,Binary Runtime Environment for Wireless,Cocoa (API),Cocoa Touch,Java (software platform)|
+| operating.systems | Android,BSD,iOS, Linux,OS X,QNX, Microsoft Windows,Windows Phone,IBM z/OS |
+| clearing.teams | org1,org2,org3 |
+| state | Active,Phase out,Unknown |
+| project.type | Customer Project,Internal Project,Product,Service,Inner Source |
+| project.externalkeys | internal.id |
+| license.identifiers | - |
+| component.categories | framework,SDK,big-data, build-management,cloud,content, database,graphics,http, javaee,library,mail,mobile, security,testing,virtual-machine, web-framework,xml |
 | component.externalkeys | com.github.id,com.gitlab.id,purl.id | desc |
-| custommap.project.roles |Stakeholder,Analyst,Contributor,Accountant,End user,Quality manager,Test manager,Technical writer,Key user | desc |
-| custommap.component.roles | Committer,Contributor,Expert | desc |
-| custommap.release.roles | Committer,Contributor,Expert | desc |
-| custommap.release.externalIds | - | desc |
-| release.externalkeys | org.maven.id,com.github.id,com.gitlab.id,purl.id | desc |
-| projectimport.hosts | - | desc |
-| preferred.country.codes | DE,AT,CH,US | desc |
-| MailUtil_from | _No_Reply__@sw360.org | desc |
-| MailUtil_host | - | desc |
-| MailUtil_port | 25 | desc |
-| MailUtil_enableStarttls | false | desc |
-| MailUtil_enableSsl |false | desc |
-| MailUtil_isAuthenticationNecessary | true | desc |
-| MailUtil_login | - | desc |
-| MailUtil_password | - | desc |
-| MailUtil_enableDebug | false | desc |
-| MailUtil_supportMailAddress | - | desc | |
-| defaultBegin | - | desc |
-| defaultEnd | - | desc |
-| unsubscribeNoticeBefore | - | desc |
-| unsubscribeNoticeAfter | - | desc |
+| custommap.project.roles |Stakeholder,Analyst,Contributor,Accountant,End user,Quality manager,Test manager,Technical writer,Key user |
+| custommap.component.roles | Committer,Contributor,Expert |
+| custommap.release.roles | Committer,Contributor,Expert |
+| custommap.release.externalIds | - |
+| release.externalkeys | org.maven.id,com.github.id,com.gitlab.id,purl.id |
+| projectimport.hosts | - |
+| preferred.country.codes | DE,AT,CH,US |
+| MailUtil_from | _No_Reply__@sw360.org |
+| MailUtil_host | - |
+| MailUtil_port | 25 |
+| MailUtil_enableStarttls | false |
+| MailUtil_enableSsl |false |
+| MailUtil_isAuthenticationNecessary | true |
+| MailUtil_login | - |
+| MailUtil_password | - |
+| MailUtil_enableDebug | false |
+| MailUtil_supportMailAddress | - |
+| defaultBegin | - |
+| defaultEnd | - |
+| unsubscribeNoticeBefore | - |
+| unsubscribeNoticeAfter | - |
 
 
 ### fossology.properties (/etc/sw360/fossology.properties)
