@@ -72,13 +72,13 @@ The following table shall give an overview about the general sw360 configuration
 
 These configuration parameters are necessary to connect to a fossology server.
 
-| Property Key | Default| Description |
-|:-----------|:------------|:------------|
-| fossology.host | localhost | desc |
-| fossology.port | 22 | desc |
-| fossology.user | sw360 | desc |
-| fossology.key.file | /fossology.id_rsa | desc |
-| fossology.key.pub.file | [fossology.key.file] + .pub | desc |
+| Property Key | Default|
+|:-----------|:------------|
+| fossology.host | localhost |
+| fossology.port | 22 |
+| fossology.user | sw360 |
+| fossology.key.file | /fossology.id_rsa |
+| fossology.key.pub.file | [fossology.key.file] + .pub |
 
 
 
