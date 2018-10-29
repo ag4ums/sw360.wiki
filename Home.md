@@ -123,7 +123,7 @@ As basic introduction, the dev ops works as following:
 
 1. [How to write a new portlet](https://github.com/eclipse/sw360/wiki/Dev-Adding-a-new-portlet:-Backend)
 1. [Adding a new backend service](https://github.com/eclipse/sw360/wiki/Dev-Adding-a-new-portlet:-Backend)
-1. [Changing the data model](Dev-Adding-Fields-to-New-Classes)
+1. [Changing the data model](Dev-Adding-New-Fields-to-Existing-Classes)
 1. [Infrastructure overview](Dev-Infrastructure-Overview)
 1. [Migrating to Javascript modules](Dev-Using-RequireJS-for-javascript-modules)
 
