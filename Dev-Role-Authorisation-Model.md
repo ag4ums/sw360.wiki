@@ -6,9 +6,11 @@ The row specifies which action to take, the column the role of the actor. Cell e
 
 There are two main types of roles. The first type are general roles on the system that apply in the default case:
 
-1. **user** - a user is the default, in order to apply modifications, a user can pose moderation requests, except for the data items that a user has created.
-2. **clearing admin** - a clearing admin has the rights to work on the projects of the own group and to edit licenses
-3. **admin** - an admin has full rights on all data items
+1. **User** - a user is the default, in order to apply modifications, a user can pose moderation requests, except for the data items that a user has created.
+2. **Clearing Admin** - a clearing admin has the rights to work on the projects of the own group and to edit licenses
+3. **ECC Admin** - the only users who can edit (or approve as moderation request) ECC classifications
+4. **Secuirty Admin** - the only users to edit relevance for security vulnerabilities.
+5. **SW360 Admin** - an admin has full rights on all (visible!) data items. Can elevate permissions of other users
 
 In addition there are ACL-style roles, meaning that per data item access settings can be made:
 
