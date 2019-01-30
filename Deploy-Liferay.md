@@ -1,8 +1,8 @@
 ### Liferay administrator steps
 
-This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details. If you have setup SW360 with vagrant, see https://github.com/sw360/sw360vagrant for the initial admin account.
+This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details. Alternatively in the [sw360vagrant](https://github.com/sw360/sw360vagrant) or the [sw360chores](https://github.com/sw360/sw360chores) deployment, the default setup user credentials are `setup@sw360.org` with the unsafe password `sw360fossy`.
 
-1. Login as administrator using the just setup password
+1. Login as setup administrator (if you are using the default unsafe password, you should replace it on productive instances)
 
 2. Go to
      
