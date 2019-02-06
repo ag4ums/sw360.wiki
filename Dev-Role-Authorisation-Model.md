@@ -74,7 +74,7 @@ The row specifies which action to take, the column the role of the actor. Cell e
 
 P² : only if the user is member of the group of the project (or has created the project)
 
-Note that ECC Admins and Security Admins have only the ability to write ecc and security data respectively at given records. However, as for the other access rights this role does not enhance anything above users.
+Note that ECC Admins and Security Admins have only the ability to write ECC and security data respectively at given records. However, as for the other access rights this role does not enhance anything above users.
 
 #### Legend
 
@@ -86,7 +86,7 @@ Note that ECC Admins and Security Admins have only the ability to write ecc and 
 | V | vendor |
 | L | license |
 
-### Technical Info
+## Technical Info
 
 The role access rules are put into `lib-datahandler`. In the package, `com.siemens.sw360.datahandler.permissions` there are implementing classes of a template class `DocumentPermissions`. As an example, `ProjectPermissions` extends abstract class `DocumentPermissions`.
 
@@ -94,7 +94,7 @@ At run time, a permissions object consisting of a document and a user is created
 
 Note that the general application of these permission operations runs in the backend (Thrift services). An application in the front end of `PermissionUtils` for example, is for displaying buttons depending on the user main role (user, clearing admin or admin). Then the portlet makes plain use of the `lib-datahandler` library.
 
-### Further plans
+## Further plans
 
 1. Actually, creating stuff should be checked in lib-datahandler, starting with creation of licenses,which should ot be permitted to users: [Issue #106](https://github.com/siemens/sw360portal/issues/106)
 
