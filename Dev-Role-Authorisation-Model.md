@@ -65,12 +65,12 @@ The following table presents the SW360 Role-Authorisation-Model.
 
 The row specifies which action to take, the column the role of the actor. Cell entries specify which entity type can be acted upon.
 
-|     | contributor | moderator | creator | user | clearing admin | (sw360)admin |
+|     | creator | moderator | contributor | user | clearing admin | (sw360)admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | create | - | - | - | PCRV | PCRVL | PCRVL |
 | read | P | P | P | (P²)CRVL | (P²)CRVL | PCRVL |
-| edit | PCR | PCR | PCR | - | PCRVL | PCRVL |
-| delete | - | PCR | PCR | - | L | PCRVL |
+| edit | PCR | PCR | PCR | (all created ones) | PCRVL | PCRVL |
+| delete | PCR | PCR | (all created ones) | - | L | PCRVL |
 
 P² : only if the user is member of the group of the project (or has created the project)
 
