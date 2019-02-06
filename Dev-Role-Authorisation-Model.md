@@ -2,11 +2,7 @@
 
 Like any other system, SW360 allows for setting different levels of access for different users. Technically, the decision when user should be able to see or to do something happens (generally) on the backend server. This ensures consistency between the REST API and the portal application.
 
-For setting roles of a user, the Liferay control panel is being used. Setting access at individual records happens in the edit view of that record.
-
-The following screenshot the UI for setting roles at a user:
-
-
+For setting roles of a user, the Liferay control panel is being used (Admin menu -> Control Panel -> Users and Organisations -> Users -> select one user and Edit -> Roles). Setting access at individual records happens in the edit view of that record.
 
 ## Roles Overview
 
@@ -72,7 +68,7 @@ The row specifies which action to take, the column the role of the actor. Cell e
 |     | contributor | moderator | creator | user | clearing admin | (sw360)admin |
 | --- | ----------- | --------- | ----- | ---- | -------- | ----- |
 | create | - | - | - | PCRV | PCRVL | PCRVL |
-| read | P | P | P | (P²)CRVL | PCRVL | PCRVL |
+| read | P | P | P | (P²)CRVL | (P²)CRVL | PCRVL |
 | edit | PCR | PCR | PCR | - | PCRVL | PCRVL |
 | delete | - | PCR | PCR | - | L | PCRVL |
 
