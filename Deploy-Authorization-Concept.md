@@ -8,26 +8,26 @@ SW360 offers two choices for doing the roles: one is setting access rights at ev
 
 The setup admin is the Liferay administrator, which can configure the entire liferay app, such as which portlets are shown on which page.
 
-### SW360 Admin (Liferay Role)
+#### SW360 Admin (Liferay Role)
 
 The SW360 admin can change all data and promote users for more access rights, such as promoting a user to role `CLEARING_ADMIN`
 
-### Clearing Admin (Liferay Role)
+#### Clearing Admin (Liferay Role)
 
 The clearing admin can change all component and release records and project records of the same group.
 
-### Security Admin (Liferay Role)
+#### Security Admin (Liferay Role)
 
 In addition to the user rights, the security admin can set security vulnerabilities to irrelevant
 
-### ECC Admin (Liferay Role)
+#### ECC Admin (Liferay Role)
 
 In addition to the user rights, the ECC admin can manipulate ECC data.
 
-### User
+#### User
 
 A user can create, modify and delete all own (=self created) records. A user cannot change records of others
 
-### Moderation Requests
+#### Moderation Requests
 
 If a user with user or other access role rights is not entitled to write or change a record, a moderation request will be created. The moderation request contains the changes an will be routed for approval to the users who can write this record.
