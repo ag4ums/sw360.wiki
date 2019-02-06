@@ -74,6 +74,8 @@ The row specifies which action to take, the column the role of the actor. Cell e
 
 P² : only if the user is member of the group of the project (or has created the project)
 
+Note that ECC Admins and Security Admins have only the ability to write ecc and security data respectively at given records. However, as for the other access rights this role does not enhance anything above users.
+
 #### Legend
 
 | acronym | description |
