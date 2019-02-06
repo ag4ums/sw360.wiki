@@ -70,7 +70,7 @@ The row specifies which action to take, the column the role of the actor. Cell e
 | create | - | - | - | PCRV | PCRVL | PCRVL |
 | read | P | P | P | (P²)CRVL | (P²)CRVL | PCRVL |
 | edit | PCR | PCR | PCR | (all created ones) | PCRVL | PCRVL |
-| delete | PCR | PCR | (all created ones) | - | L | PCRVL |
+| delete | PCR | PCR | - | (all created ones)  | L | PCRVL |
 
 P² : only if the user is member of the group of the project (or has created the project)
 
