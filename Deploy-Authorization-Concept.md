@@ -1,8 +1,10 @@
-The authorization concept describes the different roles of the solution - mainly for documentation of the authorzation of different roles of the sw360. It is not focusing for the roles like being a moderator, it is described on a seperate page for users: [role and access model](https://github.com/eclipse/sw360/wiki/Dev-Role-Authorisation-Model)
+The authorization concept describes the different roles of the solution - mainly for documentation of the authorization of different roles of the sw360. It is not focusing for the roles like being a moderator, it is described on a separate page for users: [role and access model](https://github.com/eclipse/sw360/wiki/Dev-Role-Authorisation-Model)
 
-This page is for admins
+## Roles Overview
 
-### Setup Admin (Liferay Role)
+SW360 offers two choices for doing the roles: one is setting access rights at every record individually. Another are general roles that can be set for every user. An admin of SW360 can set user roles at the Liferay Users and Roles UI.
+
+#### Setup Admin (Liferay Role)
 
 The setup admin is the Liferay administrator, which can configure the entire liferay app, such as which portlets are shown on which page.
 
