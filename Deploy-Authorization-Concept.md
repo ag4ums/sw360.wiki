@@ -28,6 +28,8 @@ In addition to the user rights, the ECC admin can manipulate ECC data.
 
 A user can create, modify and delete all own (=self created) records. A user cannot change records of others
 
-#### Moderation Requests
+#### Summary
+
+### Moderation Requests
 
 If a user with user or other access role rights is not entitled to write or change a record, a moderation request will be created. The moderation request contains the changes an will be routed for approval to the users who can write this record.
