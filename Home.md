@@ -1,6 +1,6 @@
 Welcome to the sw360portal wiki!
 
-**_Please see our ideas of Google-Summer-of-Code 2019 here: _** https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360
+**Please see our ideas of Google-Summer-of-Code 2019 here:** https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360
 
 # Documentation
 
