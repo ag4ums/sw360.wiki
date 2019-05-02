@@ -7,7 +7,7 @@ After the basic installation, there are some following steps that should be cons
 
 For vagrant it is important to understand how to close the provisioning users and not keep default usernames and passwords open.
 
-Then for the applications, the following measures can be done:
+Then for the applications, the following very first line measure should be considered:
 
 * Change password of Liferay administrator user or check if that is appropriately secure.
 
@@ -17,8 +17,14 @@ Then for the applications, the following measures can be done:
 
 * Besides the general advice to check the deployment instructions for the involved components, it is of particular interest to limit couchdb access from localhost only.
 
-* Also for Tomcat you could limit port access from localhost only.
+* Also for Tomcat you limit port access from localhost only.
 
 * Do you need the ssh ports open or can you just go to the machine (physically).
 
-Note that the Linux vagrant scripts applies soem security measures already on the OS level.
+* Fix the admin party on couchdb
+
+* Add https access to couchdb
+
+* check that sw360 eyecuting user does not have sudo rights and config files for sw360 are `600` only for the executing user.
+
+Note that the Linux vagrant scripts applies somesecurity measures already on the OS level.
