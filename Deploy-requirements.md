@@ -35,7 +35,7 @@ Productive with for example: 10K releases, 2k users which deploys the entire sol
 * 500GB SSD based file system
 * 1GBit link Ethernet link
 
-Tomcat should be adjusted to 10-12GB RAM
+Tomcat should be adjusted to 10-12GB RAM. Note: normally, you could also run Tomcat with significantly lees RAM, if you put common dependencies in a shared lib folder.
 
 ### Network
 
