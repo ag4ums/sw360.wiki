@@ -32,10 +32,6 @@ For using the sw360 as a user, please see the following basic workflows:
 1. If you are interested in the concept about [moderation requests](https://github.com/eclipse/sw360/wiki/Dev-Moderation-Requests), read the documentation here.
 1. Explaining [[fields and terms|User Fields and Terms]]
 
-### Particular Functionality
-
-1. Technical notes about [entering the country codes](Deploy-Configuration-Country-Codes)
-
 # Deployment: how to install and setup sw360
 
 In order to install sw360, you can choose between the following ways:
@@ -73,7 +69,7 @@ After installing sw360 more topics may include:
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
 1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
 
-# Developing for sw360
+# Developing sw360
 
 The sw360 is Java-based application consisting of two main parts:
 
@@ -81,7 +77,7 @@ The sw360 is Java-based application consisting of two main parts:
 1. A Java-based servlet infrastructure Thrift interfaces that allows the Liferay part and other applications to manage and store data
 1. In the backend, couchdb is used for storing project, component, release and license information as well as attachments.
 
-#### Contributing: Submitting Issues
+### Contributing: Submitting Issues
 
 Please report issues to the issue tracker, but please keep also in mind that someone else has to read them! Issues should include:
 
@@ -98,7 +94,7 @@ Please refer to the following pages for writing issues:
 * https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines
 * https://www.joelonsoftware.com/2000/11/08/painless-bug-tracking/
 
-#### Development Workflow
+### Development Workflow
 
 As basic introduction, the dev ops works as following:
 
@@ -108,7 +104,7 @@ As basic introduction, the dev ops works as following:
 1. Contributions are made through pull requests
 1. We do conversations directly on issues and pull requests
 
-#### Architecture documentation
+### Architecture documentation
 
 sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
 
@@ -124,14 +120,14 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 1. [Infrastructure overview](Dev-Infrastructure-Overview)
 1. [Migrating to Javascript modules](Dev-Using-RequireJS-for-javascript-modules)
 
-#### Developer Operations
+### Developer Operations
 
-1. [Definiton of done and code style](Dev-DoD-and-Style)
+1. [Definition of done and code style](Dev-DoD-and-Style)
 1. [Creating a sw360 release](Dev-Releasing-SW360)
 1. [Brief notes on the jgiven testing](Dev-Testing-Frameworks)
 1. [For help with problems, you might want to check that](Dev-Troubleshooting)
 
-#### Particular topics and technical notes
+### Particular topics and technical notes
 
 1. [Filtering in portlets](Dev-Filtering-in-Portlets)
 1. [The FOSSology integration](Dev-Fossology-Integration)
@@ -139,3 +135,13 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 1. [Roles and access rights](Dev-Role-Authorisation-Model)
 1. [Attachment Types Description](Dev-Attachment-File-Types)
 1. [Our ideas of Google-Summer-of-Code 2019](https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360)
+
+### Test Cases
+
+Test cases for a basic manual check if the sw360 is working properly in general.
+
+1. [Test Cases: Components](Test Cases: Components)
+1. [Test Cases: Licenses](Test Cases: Licenses)
+1. [Test Cases: Moderations](Test Cases: Moderations)
+1. [Test Cases: Projects](Test Cases: Projects)
+
