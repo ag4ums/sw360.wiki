@@ -1,13 +1,13 @@
 The definition of done helps to set a common understanding for solving a ticket.
 
-### Definition of done policy
+### Policy
 
 * Review points should involve one person from another angle (not just the person you were sitting together with anyways)
 * Limit items in review to 5, try to coordinate 
- # Using Github assignments to issues or pull requests
+* Using Github assignments to issues or pull requests
 * Open review items require conversation
 
-#### Definition of done items
+# Definition of Done
 
 * File headers in file OK
   * EPL-1.0 license header
@@ -24,8 +24,6 @@ The definition of done helps to set a common understanding for solving a ticket.
 
 * use conventional change log for commit messages ([Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits)) <br> For more information please go to https://conventionalcommits.org/ 
 
-    
-
 * No breaking test
   * Unit testing as it is already present
   * You have more - use them!
@@ -41,13 +39,15 @@ The definition of done helps to set a common understanding for solving a ticket.
   * try to squash commits. In the ideal case, a feature is contained in one commit.
   * try to use conventional changelog for commit messages. ([Dev-Semantic-Commits](https://github.com/eclipse/sw360/wiki/Dev-Semantic-Commits))
 
-* **Review**
-  * Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
-  * DoD items reached
-  * Design / architecture issues
-  * Community contribution suitability
-  * Issue coverage (does it actually solve the problem?)
-  * Explicitly:
+# Review
+
+Review basically checks for the D-o-D items, in particular
+
+* Code style, not really formatting, but issues like style attributes in HTML tags or exception handling useful
+* Design / architecture issues
+* Community contribution suitability
+* Issue coverage (does it actually solve the problem?)
+* Add to commit message of merge commit explicitly:
 ```
 review-by:email@domain.com
 ```
@@ -56,11 +56,11 @@ and
 tested-by:email@domain.com
 ```
 
-### Licensing and file header
+# Licensing and File Header
 
 All files contributed require headers - this will ensure the license and copyright clearing at the end. Also, all contributions must have the same license as the original source.
 
-If a file has relevant functionality
+If a file has relevant functionality, note that we should move to Eclipse 2.0
 
 ```
 /*
@@ -89,8 +89,6 @@ For small files such as property files, configuration files or standard XML file
 # http://www.eclipse.org/org/documents/edl-v10.php
 ```
 
-### Code style
+# Code style
 
-Just use the standard Java formatting rules of your IDE and **do not reformat** code from others because you like to correct formatting of other's code.
-
-#### Exception handling
+Just use the standard Java formatting rules of your IDE and **do not reformat** code from others, because you like to correct formatting of other's code.
