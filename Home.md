@@ -134,6 +134,7 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 1. [Roles and access rights](Dev-Role-Authorisation-Model)
 1. [Attachment Types Description](Dev-Attachment-File-Types)
 1. [Our ideas of Google-Summer-of-Code 2019](https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360)
+1. [How Friendly URLs work with the Liferay Portlets](Dev-Liferay-Friendly-URL)
 
 ### Testing
 
