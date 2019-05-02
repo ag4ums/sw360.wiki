@@ -10,7 +10,14 @@ The setup admin is the Liferay administrator, which can configure the entire lif
 
 #### SW360 Admin (Liferay Role)
 
-The SW360 admin can change all data and promote users for more access rights, such as promoting a user to role `CLEARING_ADMIN`
+The SW360 admin can change all data and promote users for more access rights, such as promoting a user to role `CLEARING_ADMIN`. So its use case is to promote users to clearing admins after some time without always asking the site administrator to do this. To enhance the `SW360_ADMIN` role to allow users of this role to promote other users's roles, follow these steps:
+
+1. Go to control panel
+2. Select the `Users` section
+3. To subsection `Roles`
+4. Select row for `SW360 Admin` and select action `Define permissions`.
+
+When defining permissions the idea is to reduce the permissions to the lowest level possible. Just allow for changing users.
 
 #### Clearing Admin (Liferay Role)
 
