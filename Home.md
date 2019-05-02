@@ -20,10 +20,10 @@ For using the sw360 as a user, please see the following basic workflows:
 
 ### Particular Use Cases
 
-* Use case description importing projects, releases with licenses [BDP Import](User-Use-Case:-BDP-Import)
+* Use case description importing projects, releases with licenses [BDP Import](User--BDP-Import)
 * Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
-* User documentation how to [use the cve-search server](User-Use-Case:-Scheduling-CVE-Search-by-Admins)
-* User documentation how to [check vulnerabilities for your projects](User-Use-Case:-Check-Vulnerabilities-for-Your-Project)
+* User documentation how to [use the cve-search server](User--Scheduling-CVE-Search-by-Admins)
+* User documentation how to [check vulnerabilities for your projects](User-Check-Vulnerabilities-for-Your-Project)
 * Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
 
 ### Explaining how it works
