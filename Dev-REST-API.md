@@ -1,15 +1,10 @@
-## Introduction
-
-The sw360REST API provides access to project resources for external clients. <br>
-Please note the state of the REST API is experimental and its may exposed by breaking changes.
-
+The sw360REST API provides access to project resources for external clients. It is one subproject of the sw360 distribtuion.
 
 ## Project structure
 
 This project provides a REST API infrastructure for sw360, including
 * OAuth2 Authorisation Server (subproject authorization-server)
 * REST API Gateway (subproject resource-server)
-
 
 ## API Principles
 The REST API provides Hypermedia using [HAL](http://stateless.co/hal_specification.html) (Hypertext Application Language). <br>
