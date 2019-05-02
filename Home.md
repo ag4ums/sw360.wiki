@@ -23,6 +23,7 @@ For using the sw360 as a user, please see the following basic workflows:
 * Use case description importing projects, releases with licenses [BDP Import](User-Use-Case:-BDP-Import)
 * Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
 * User documentation how to [use the cve-search server](User-Use-Case%3A-Scheduling-CVE-Search-by-Admins)
+* User documentation how to [check vulnerabilities for your projects](User Use Case: Check Vulnerabilities for Your Project)
 * Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
 
 ### Explaining how it works
@@ -52,7 +53,7 @@ More deployment topics:
 * [Deployment Requirements](Deploy-requirements)
 * [Deployment Authorization Concept](Deploy-authorization-concept)
 
-### Portal deployment: next steps
+### Portal deployment: Next steps
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
@@ -62,9 +63,9 @@ Once the vagrant deployment is ready, a couple of additional steps need to be ap
 1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
 1. [Again, another description special report](Deploy-vagrant-win7): getting sw360 running using vagrant on Win7 machines
 
-### Portal deployment: adminstration issues
+### Portal deployment: More adminstration
 
-After installing sw360portal more topics may include:
+After installing sw360 more topics may include:
 
 1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
@@ -114,7 +115,6 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 1. [Introduction and Scope](Dev-Arch-General)
 2. [High Level View](Dev-Arch-View)
 3. [Architecture Topics](Dev-Arch-Topics)
-
 
 ### How to get into the sw360 development
 
