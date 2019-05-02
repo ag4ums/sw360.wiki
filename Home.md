@@ -48,12 +48,13 @@ In order to install sw360, you can choose between the following ways:
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
-More deployment topics:
+### General
 
 * [Deployment Requirements](Deploy-requirements)
 * [Deployment Authorization Concept](Deploy-authorization-concept)
+* sw360.properties explained
 
-### Portal deployment: Next steps
+### Special Topics
 
 Once the vagrant deployment is ready, a couple of additional steps need to be applied:
 
@@ -63,7 +64,7 @@ Once the vagrant deployment is ready, a couple of additional steps need to be ap
 1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
 1. [Again, another description special report](Deploy-vagrant-win7): getting sw360 running using vagrant on Win7 machines
 
-### Portal deployment: More adminstration
+### Very Special
 
 After installing sw360 more topics may include:
 
@@ -71,14 +72,13 @@ After installing sw360 more topics may include:
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
 1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
-1. sw360.properties explained
 
 # Developing for sw360
 
-The sw360portal is Java-based application consisting of two main parts:
+The sw360 is Java-based application consisting of two main parts:
 
 1. A Liferay/based front end application that allows users to work with sw360
-1. A Java-based servlet offering Thrift interfaces that allows the Liferay part and other applications to manage and store data
+1. A Java-based servlet infrastructure Thrift interfaces that allows the Liferay part and other applications to manage and store data
 1. In the backend, couchdb is used for storing project, component, release and license information as well as attachments.
 
 #### Contributing: Submitting Issues
@@ -92,7 +92,7 @@ Please report issues to the issue tracker, but please keep also in mind that som
 * Version where you have observed this.
 * Common written English and use of line breaks!!! Use the preview function!
 
-Please refer to the following pages:
+Please refer to the following pages for writing issues:
 
 * https://issues.apache.org/bugwritinghelp.html
 * https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines
