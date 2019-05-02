@@ -138,10 +138,9 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 
 ### Test Cases
 
-Test cases for a basic manual check if the sw360 is working properly in general.
+Test cases for a basic manual check, if the sw360 is working properly in general.
 
-1. [Test Cases: Components](Test Cases: Components)
-1. [Test Cases: Licenses](Test Cases: Licenses)
-1. [Test Cases: Moderations](Test Cases: Moderations)
-1. [Test Cases: Projects](Test Cases: Projects)
-
+1. [Test Cases: Components Functionality](Test Cases Components)
+1. [Test Cases: Licenses Functionality](Test Cases Licenses)
+1. [Test Cases: Moderations Functionality](Test Cases Moderations)
+1. [Test Cases: Projects Functionality](Test Cases Projects)
