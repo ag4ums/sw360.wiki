@@ -32,7 +32,7 @@ For using the sw360 as a user, please see the following basic workflows:
 1. If you are interested in the concept about [moderation requests](https://github.com/eclipse/sw360/wiki/Dev-Moderation-Requests), read the documentation here.
 1. Explaining [[fields and terms|User Fields and Terms]]
 
-# Deployment: how to install and setup sw360
+# Deploying sw360
 
 In order to install sw360, you can choose between the following ways:
 
