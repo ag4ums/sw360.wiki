@@ -1,22 +1,16 @@
-Welcome to the sw360portal wiki!
+_Welcome to the SW360 Wiki!_
 
-**Please see our ideas of Google-Summer-of-Code 2019 here:** https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360
-
-# Documentation
-
-1. For development, please see the [README.md](https://github.com/eclipse/sw360/blob/master/README.md) file of the project first.
-1. Check the pages on the right widget of pages. Not every page there has a link on this page!
-1. See the sections below
+For development, please see the [README.md](https://github.com/eclipse/sw360/blob/master/README.md) file of the project first. Please check also the pages on the right widget of pages. Not every page there has a link on this page!
 
 ### Naming Policies for this Wiki
 
 Please start every page with a prefix
 
+1. User: topics suitable for admins and end users
 1. Admin: for setting up and configure and maintain
 1. Dev: All topics for developers
-1. User: topics suitable for admins and end users
 
-## Using sw360
+# Using sw360
 
 For using the sw360 as a user, please see the following basic workflows:
 
@@ -41,7 +35,7 @@ For using the sw360 as a user, please see the following basic workflows:
 
 1. Technical notes about [entering the country codes](Deploy-Configuration-Country-Codes)
 
-## Deployment: how to install and setup sw360
+# Deployment: how to install and setup sw360
 
 In order to install sw360, you can choose between the following ways:
 
@@ -49,7 +43,6 @@ In order to install sw360, you can choose between the following ways:
   * VirtualBox
   * Vagrant
   * Presumeably a git client
-* Read our [special report](Deploy-vagrant-win7): getting sw360 running using vagrant on Win7 machines
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
@@ -65,8 +58,9 @@ Once the vagrant deployment is ready, a couple of additional steps need to be ap
 
 1. [Setup liferay / sw360](Deploy-Liferay)
 1. [Setup of connection with Fossology](Deploy-FOSSology)
-1. [Setup Secure Deployment](Deploy-Secure-Deployment)
+1. [Initial Suggestions for a Secure Deployment](Deploy-Secure-Deployment)
 1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
+1. [Again, another description special report](Deploy-vagrant-win7): getting sw360 running using vagrant on Win7 machines
 
 ### Portal deployment: adminstration issues
 
@@ -75,18 +69,10 @@ After installing sw360portal more topics may include:
 1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
-1. Adding more [rights to sw360 admin role](Deploy-sw360-admin-roles), so it can change other user's roles 
+1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
 1. sw360.properties explained
 
-## Architecture documentation
-
-sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
-
-1. [Introduction and Scope](Dev-Arch-General)
-2. [High Level View](Dev-Arch-View)
-3. [Architecture Topics](Dev-Arch-Topics)
-
-## Developing for sw360portal
+# Developing for sw360
 
 The sw360portal is Java-based application consisting of two main parts:
 
@@ -121,6 +107,15 @@ As basic introduction, the dev ops works as following:
 1. Contributions are made through pull requests
 1. We do conversations directly on issues and pull requests
 
+#### Architecture documentation
+
+sw360 is a server application using Java servlets. It did some faint steps towards micro services (ie. one maintaining licenses, another for vulnerabilities), the frontend is a portlet applications using good old JSPs.
+
+1. [Introduction and Scope](Dev-Arch-General)
+2. [High Level View](Dev-Arch-View)
+3. [Architecture Topics](Dev-Arch-Topics)
+
+
 ### How to get into the sw360 development
 
 1. [How to write a new portlet](https://github.com/eclipse/sw360/wiki/Dev-Adding-a-new-portlet:-Backend)
@@ -143,3 +138,4 @@ As basic introduction, the dev ops works as following:
 1. [How moderation requests work](Dev-Moderation-Requests)
 1. [Roles and access rights](Dev-Role-Authorisation-Model)
 1. [Attachment Types Description](Dev-Attachment-File-Types)
+1. [Our ideas of Google-Summer-of-Code 2019](https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360)
