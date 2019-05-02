@@ -45,15 +45,17 @@ The following table shall give an overview about the inbound ports
 |:-----------|:------------|:------------|
 | 443 | https | Accessing the application |
 | 22  | ssh | Administering the application |
-| 80 | http | if you would like to access the slution over http |
-| 5984 | http | if access to the couchdb (admin) interface is required |
+| 80 | http | if you would like to access the solution over http |
+| 5984/5985 | http/https | if access to the couchdb (admin) interface is required |
 
 Overview about the *additional* outbound ports:
 
 | Port | Service | Remarks|
 |:-----------|:------------|:------------|
 | 3269 | sldap | If you do authentication using secure LDAP |
+| 443 | sldap | If you do consume services over https (e.g. vulnerabilty pulling) |
 | 53 | dns | ... |
+| 22 | ssh | the old way of calling a fossology server |
 
 Outbound ports for http / https may be required for downloading system updates. Ports for ssh may not be required outbound.
 
@@ -63,8 +65,3 @@ As for the software, the sw360 can be run on many platforms, even on Windows sev
 
 * OpenJDK 8
 * Unbunu 16.04 LTS
-
-
-## Docker based setup
-
-t.b.d.
