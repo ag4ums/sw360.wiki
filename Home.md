@@ -18,7 +18,7 @@ For using the sw360 as a user, please see the following basic workflows:
 * Workflow how [FOSSology and sw360](https://github.com/eclipse/sw360/wiki/User-Workflows:-sw360-and-FOSSology) play together.
 * How to [search](https://github.com/eclipse/sw360/wiki/User-Search) in sw360
 
-### Particular Use Cases
+### General
 
 * Use case description importing projects, releases with licenses [BDP Import](User--BDP-Import)
 * Use case description how to [manage vulnerabilities in your project](User-Vulnerability-Management)
@@ -26,7 +26,7 @@ For using the sw360 as a user, please see the following basic workflows:
 * User documentation how to [check vulnerabilities for your projects](User-Check-Vulnerabilities-for-Your-Project)
 * Documentation about the [handling of vulnerabilities](User-Vulnerability-Management)
 
-### Explaining how it works
+### Special
 
 1. Find information about the [role and access model](https://github.com/eclipse/sw360/wiki/Dev-Role-Authorisation-Model)
 1. If you are interested in the concept about [moderation requests](https://github.com/eclipse/sw360/wiki/Dev-Moderation-Requests), read the documentation here.
@@ -94,7 +94,7 @@ Please refer to the following pages for writing issues:
 * https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines
 * https://www.joelonsoftware.com/2000/11/08/painless-bug-tracking/
 
-### Development Workflow
+### Workflow
 
 As basic introduction, the dev ops works as following:
 
