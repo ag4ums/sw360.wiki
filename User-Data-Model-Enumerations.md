@@ -71,27 +71,67 @@ https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/cvesearch.thrift
 
+| Value  | Description |
+|---|---|
+| NEW | ...  |
+| UPDATED | New information for a notification message, so it is updated |
+| OLD | ...  |
+| FAILED | ...  |
+
 ## Fossology 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/fossology.thrift
+
+_No enumerations provided_
 
 ## Importstatus 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/importstatus.thrift
 
+_No enumerations provided_
+
 ## License Info 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/licenseinfo.thrift
+
+_No enumerations provided_
+
+### LicenseInfoRequestStatus
+
+| Value  | Description |
+|---|---|
+| SUCCESS | ...  |
+| NO_APPLICABLE_SOURCE | ...  |
+| FAILURE  | ...  |
+
+### OutputFormatVariant
+
+| Value  | Description |
+|---|---|
+| REPORT | ...  |
+| DISCLOSURE | ...  |
 
 ## Licenses 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/licenses.thrift
 
+_No enumerations provided_
+
 ## Moderation 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/moderation.thrift
 
-## Projectimport 
+### DocumentType 
+
+| Value  | Description |
+|---|---|
+| COMPONENT | ...  |
+| RELEASE | ...  |
+| PROJECT | ...  |
+| LICENSE | ...  |
+| USER | ...  |
+
+## Project Import 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/projectimport.thrift
 
@@ -103,7 +143,7 @@ https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/
 
 ### Project State
 
-| Value  | Description.  |
+| Value  | Description |
 |---|---|
 | ACTIVE | _well_  |
 | PHASE_OUT | _well_  |
@@ -152,7 +192,7 @@ _No enumerations provided_
 
 ### Software Mainline States
 
-| Value  | Description.  |
+| Value  | Description |
 |---|---|
 | OPEN   | Not decided so far  |
 | MAINLINE   | Organisation or person thinks that use of this software is recommended, which included multiple versions.  |
