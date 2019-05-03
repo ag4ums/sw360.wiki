@@ -192,18 +192,16 @@ The properties for the `sw360.properties` are:
 
 # Tools
 
-To get data and interact with the sw360 REST API I strongly recommend the HAL-Browser. <br>
-The HAL-Browser is also deployed on the sw360 development instance.
- 
-**URL of HAL-Browser:**
-https://sw360.org/resource/api/browser/index.html#/resource/api
- 
-**Resource Endpoints:**
-https://sw360.org/resource/api (or /resource/api)
+To get data and interact with the sw360 REST API the HAL-Browser is recommended. Currently, the HAL-Browser is also deployed on the sw360 development instance, but this is likely to change once the REST API has evolved more. Currently the URL of HAL-Browser is:
+
+```
+https://[hostname]:[port]/resource/api/browser/index.html#/resource/api
+```
+An example for a screenshot is as follows:
 
 ![rest-hal-explorer](https://user-images.githubusercontent.com/29916928/39576770-90b2b576-4edf-11e8-9d1b-742c10d88b8e.png)
 
-**Authorization settings:**
+To obtain a token, here is another example:
 
 ```
 Auth URL: https://localhost:8443/authorization/oauth/auhtorize
@@ -219,21 +217,17 @@ Please refer to the REST API spring configuration ([application.yml authorizatio
 You have to use the access token as header parameter in your rest request. <br><br>
 Please add a new header: <br>
 - Key: Authorization <br>
-- Value: Bearer <br> <br>
-**As value you need to enter: "Bearer " + ACCESS_TOKEN**
+- As value you need to enter: `Bearer [ACCESS_TOKEN]` where `[ACCESS_TOKEN]` actually contains your token. If you are using access keys, there will be the value `Token [ACCESS_Key]`.
 
-<br>
+#### Example – Get a list of projects
 
-**Example – Get a list of projects**
-<br>
-Here is an example how to query for all projects (HTTP GET Request)
- 
-Resource Endpoints: <br>
+Here is an example how to query for all projects as HTTP GET Request. As for the resource endpoint, the request:
+```
 https://sw360.org/resource/api/projects (or /resource/api/projects)
- 
-![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579586-6b1d1736-4ee7-11e8-8faf-da71c8776680.png)
+```
+will return the follwing response:
 
-<br>
+![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579586-6b1d1736-4ee7-11e8-8faf-da71c8776680.png)
 
 # Known Problems
 
