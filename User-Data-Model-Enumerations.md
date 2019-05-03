@@ -101,13 +101,52 @@ _No enumerations provided_
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/projects.thrift
 
+### Project State
+
+| Value  | Description.  |
+|---|---|
+| ACTIVE | _well_  |
+| PHASE_OUT | _well_  |
+| UNKNOWN | _well_  |
+
+### Project Type
+
+| Value  | Description |
+|---|---|
+| CUSTOMER | Project that delivers artifacts to customer outside organisation  |
+| INTERNAL | Project that provides artifacts or service for internal use |
+| PRODUCT | Just that it is a product instead of a project  |
+| SERVICE | Project that provides services to customer outside organisation  |
+| INNER_SOURCE | Inner source project, meaning that everyone inside org can use it |
+
+### Project Relationship
+
+| Value  | Description |
+|---|---|
+| UNKNOWN | _unknown_ |
+| REFERRED | Sister project |
+| CONTAINED | Sub project |
+| DUPLICATE | _duplicate_ |
+
+### Project Clearing State
+
+| Value  | Description |
+|---|---|
+| OPEN | not started |
+| IN_PROGRESS | ... |
+| CLOSED | ... |
+
 ## Schedule 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/schedule.thrift
 
+_No enumerations provided_
+
 ## Search 
 
 https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/search.thrift
+
+_No enumerations provided_
 
 ## General SW360 Thrift
 
