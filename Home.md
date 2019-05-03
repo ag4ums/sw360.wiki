@@ -30,7 +30,7 @@ For using the sw360 as a user, please see the following basic workflows:
 
 1. Find information about the [role and access model](https://github.com/eclipse/sw360/wiki/Dev-Role-Authorisation-Model)
 1. If you are interested in the concept about [moderation requests](https://github.com/eclipse/sw360/wiki/Dev-Moderation-Requests), read the documentation here.
-1. Explaining [[fields and terms|User Fields and Terms]]
+1. Explaining [[enumeration used in SW360|https://github.com/eclipse/sw360/wiki/User-Data-Model-Enumerations]]
 
 # Deploying sw360
 
