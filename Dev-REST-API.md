@@ -1,6 +1,6 @@
 The sw360REST API provides access to project resources for external clients. It is one subproject of the sw360 distribtuion.
 
-## Project Structure
+# Project Structure
 
 This project provides a REST API infrastructure for sw360, including:
 * OAuth2 Authorisation Server, subproject `authorization-server`, implementing an OAuth workflow.
@@ -10,7 +10,7 @@ The Rest API implementation uses
 * The `resource-server` thrift backend services for accessing the sw360 data
 * The `authorization-server`  uses the Liferay user management to authenticate users.
 
-## API Principles
+# API Principles
 
 The REST API provides Hypermedia using [HAL](http://stateless.co/hal_specification.html) (Hypertext Application Language). 
 The following examples show some ideas of the REST API. It can be obtained by
@@ -64,7 +64,7 @@ Note that the printout from below is maybe not the actual printout of your versi
 }
 ```
 
-## Documentation
+# API Documentation
 
 SW360 deploys at every instance a REST API documentation. There are the following URLs offered at each instance
 
@@ -74,7 +74,7 @@ SW360 deploys at every instance a REST API documentation. There are the followin
 | https://[hostname]:[port]/resource/docs/api-guide.html | The API Description for the currently running server |
 | https://[hostname]:[port]/resource/api/browser/index.html#/resource/api | Integrated HAL browser to directly surf the API |
 
-## Usage
+# Usage
 
 Well, for using the REST API there are plenty of client implementations and frameworks available for a varienty of platforms. A basic issue is the authentication which is done in two modes:
 
@@ -83,15 +83,29 @@ Well, for using the REST API there are plenty of client implementations and fram
 
 Why there are two authentication methods? Because the OAuth legacy workflow is implementing the user name and password case, which is the basic authentication method for the SW360, even also when logging in when SW360 is integrated with an LDAP server for external user management. If SW360 is not setup with user names of passwords anymore, then it does not make sense to start it over to allow it for the REST API, as such, a straight forward way of offering access key was also offered.
 
-### OAuth-based Access
+## OAuth-based Access
 
 There are two steps you need to do with your client. First, Obtain an authorization token. This can be done by executing on the development instance for example be:
 
 ```
 curl -X POST --user 'trusted-sw360-client:sw360-secret'
   -d 'grant_type=password&username=user@sw360.org&password=12345'
-  https://dev.sw360.siemens.com/authorization/oauth/token -k
+  https://[hostname]:[port]/authorization/oauth/token -k
 ```
+
+Example response:
+
+```
+"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsic3czNjAtUkVT
+VC1BUEkiXSwidXNlcl9uYW1lIjoidXNlcjFAc3czNjAub3JnIiwic2NvcGUiOlsiYWxsIl0sImV4
+cCI6MTUxNTc3MTI4NCwiYXV0aG9yaXRpZXMiOlsiUkVBRCIsIldSSVRFIl0sImp0aSI6ImE
+wNGExODE2LTAzOGEtNDM0Mi04NDQ0LTBiM2NiMGExOTVhYiIsImNsaWVudF9pZCI6
+InRydXN0ZWQtc3czNjAtY2xpZW50In0.EIc_lhW3uH1uxrMIFdvc5c-zIciAR2aYJzF9ALR5Un7nJ6nbIEY0mk_JcVwE5cLtTUej3pN-v2IHkUi3SG2ZRE3VaFU6M5-WkHAYM69VcHYa6tJmzz4-q8XEWQeIGDEWFaz2T8_ycfhqvL9oORXlf-3367K3SuurJZNCMm4qZco-aUwrTLzpC6ZfenyD1GQbkaDoGtvgx0bwXmOMhhwCeSTfQXvqxLyJIlx-Vp3R_Y2N0PjCeulOlJPfzJl-J7uwu8u4_IhM_dlnSN1tPLZGR3GXK6IGck5FiDGixIbcdml6w0pTY50ae4QUWVFl5r-xJlUl5pWYEdRkBYOMF773dw",
+"token_type":"bearer",
+"expires_in":3599,
+"scope":"all",
+"jti":"a04a1816-038a-4342-8444-0b3cb0a195ab"
+``` 
 
 Of course, for your instance, the user must be your user credentials and the trusted client secret looks different. Interested in learning what this secret is? It is defined in the `application.yml` of the authorization-server.
 
@@ -102,37 +116,35 @@ More Links:
 * OAuth more information: https://oauth.net/2/
 * Decode Bearer tokens at: https://jwt.io/
 
+### Self-generated Access Key
 
+If you do not do logins base don user name and password anymore, then also the access for the REST API will be different. Basically, a user can go into the "Preferences" section of the sw360 application and generate tokens. Tokens are not spefically encoded but act as access key. The UI allows for
 
-Please note: If you want to send HTTP POST or PUT requests you have to <br>
-generate a token with a user which belongs to user group ‘ADMIN’. <br>
-Otherwise you will only have read only access to the sw360 data. <br>
- 
-**Generate Token** <br>
-To generate an authorization token you can use a the command line tool curl. <br>
+* generate an access key with `READ` and `WRITE` permissions
+* generate the access key with validation date
+* generate a name for the token in order to list issued access key 
+* list issued access keys for deletion before invalidation
 
-_Client-Side Request:_ 
-<br>
+Then the user can form a request which contains the access key instead of the bearer token which could look as follows:
 
-`curl -X POST --user 'trusted-sw360-client:sw360-secret' -d 'grant_type=password&username=admin@sw360.org&password=12345' https://sw360.org/authorization/oauth/token -k`
+```
+curl 'http://localhost:8080/resource/api/projects' -i -H 'Authorization: Token 1DWsJ3mtxDEKdIvVicom' -H 'Accept: application/hal+json'
+```
+(note that accessing the REST API using `http` is not excellent practise). ... which yields the following response:
+```
 
-_Authorization-Server Response:_
-<br>
+# Configuration
 
-`"access_token":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsic3czNjAtUkVT`
-`VC1BUEkiXSwidXNlcl9uYW1lIjoidXNlcjFAc3czNjAub3JnIiwic2NvcGUiOlsiYWxsIl0sImV4`
-`cCI6MTUxNTc3MTI4NCwiYXV0aG9yaXRpZXMiOlsiUkVBRCIsIldSSVRFIl0sImp0aSI6ImE`
-`wNGExODE2LTAzOGEtNDM0Mi04NDQ0LTBiM2NiMGExOTVhYiIsImNsaWVudF9pZCI6`
-`InRydXN0ZWQtc3czNjAtY2xpZW50In0.EIc_lhW3uH1uxrMIFdvc5c-zIciAR2aYJzF9ALR5Un7nJ6nbIEY0mk_JcVwE5cLtTUej3pN-v2IHkUi3SG2ZRE3VaFU6M5-WkHAYM69VcHYa6tJmzz4-q8XEWQeIGDEWFaz2T8_ycfhqvL9oORXlf-3367K3SuurJZNCMm4qZco-aUwrTLzpC6ZfenyD1GQbkaDoGtvgx0bwXmOMhhwCeSTfQXvqxLyJIlx-Vp3R_Y2N0PjCeulOlJPfzJl-J7uwu8u4_IhM_dlnSN1tPLZGR3GXK6IGck5FiDGixIbcdml6w0pTY50ae4QUWVFl5r-xJlUl5pWYEdRkBYOMF773dw",` <br>
-`"token_type":"bearer",`
-`"expires_in":3599,`
-`"scope":"all",`
-`"jti":"a04a1816-038a-4342-8444-0b3cb0a195ab"`
+The configuration of the REST API has three main areas:
 
-<br>
+* The `application.yml` in the authorization-server
+* The `application.yml` in the resource-server
+* The `sw360.properties` in the resource-server
 
-**RESTful Tools**
-<br>
+Please note that all the configuratiuons could be provided centrally in the `/etc/sw360/` directory. As such, the `sw360.properties` sits directly in `/etc/sw360/`. For rest-specific configurations the application considers the solution `/etc/sw360/rest`.
+
+# Tools
+
 To get data and interact with the sw360 REST API I strongly recommend the HAL-Browser. <br>
 The HAL-Browser is also deployed on the sw360 development instance.
  
@@ -175,11 +187,6 @@ https://sw360.org/resource/api/projects (or /resource/api/projects)
 ![rest-explorer2](https://user-images.githubusercontent.com/29916928/39579586-6b1d1736-4ee7-11e8-8faf-da71c8776680.png)
 
 <br>
-
-
-### Self-generated Access Key
-
-If you do not do logins base don user name and password anymore, then also the access for the REST API will be different. Basically, you will need a sw360 authorization token to interact with the REST API. This token can be generated by the sw360 authorization-server based on OAuth2. For this step you need to authenticate with sw360 portal credentials. A list of credentials for this development instance can be found here. <br>
 
 # Known Problems
 
