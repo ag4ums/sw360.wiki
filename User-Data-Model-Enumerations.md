@@ -1,5 +1,127 @@
 # Enumerations
 
+This page explains all enumeration values for the internal thrift API for the thrift files as found in:
+
+https://github.com/eclipse/sw360/tree/master/libraries/lib-datahandler/src/main/thrift
+
+Which is comprised of the following methods:
+
+* attachments 
+* codescoop 
+* components 
+* cvesearch 
+* fossology 
+* importstatus 
+* licenseinfo 
+* licenses 
+* moderation 
+* projectimport 
+* projects 
+* schedule 
+* search 
+* sw360 
+* users 
+* vendors 
+* vulnerabilities 
+
+
+## Attachments
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/attachments.thrift
+
+### AttachmentType
+
+| Value  | Description.  |
+|---|---|
+| DOCUMENT | justa document |
+| SOURCE | original course code |
+| DESIGN  | design document  |
+| REQUIREMENT  | requirements document  |
+| CLEARING_REPORT  | OSS licensing reporting  |
+| COMPONENT_LICENSE_INFO_XML  | XML document with licenseing information - e.g. SPDX  |
+| COMPONENT_LICENSE_INFO_COMBINED  | XML document with licensing information covering multiple componnts at once - e.g. SPDX |
+| SCAN_RESULT_REPORT  | Output what a scanner for licenses has found |
+| SCAN_RESULT_REPORT_XML  | Output what a scanner for licenses has found this time in XML |
+| SOURCE_SELF  | Self assembled source code distribution  |
+| BINARY  | Binary of component from vendor  |
+| BINARY_SELF  | Self built binary |
+| DECISION_REPORT  |  documenting importing decisions for using this item |
+| LEGAL_EVALUATION  | Some legal evaluation created for this item |
+| LICENSE_AGREEMENT  | A ruling license agreement for this item, note that this could be for commercial software for example  |
+| SCREENSHOT  | Screenshot, usually screenshot of the Website with licensing information |
+| OTHER  |  anything that dos not match to the given above |
+
+### CheckStatus 
+
+| Value  | Description.  |
+|---|---|
+| NOTCHECKED | Default value after upload. |
+| ACCEPTED | Reviewed and confirmed attachment. |
+| REJECTED | Document or attachment cannot be used. |
+
+## CodeScoop Thrift File
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/codescoop.thrift
+
+## Components 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/components.thrift
+
+## cvesearch 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/cvesearch.thrift
+
+## Fossology 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/fossology.thrift
+
+## Importstatus 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/importstatus.thrift
+
+## License Info 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/licenseinfo.thrift
+
+## Licenses 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/licenses.thrift
+
+## Moderation 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/moderation.thrift
+
+## Projectimport 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/projectimport.thrift
+
+_No enumerations provided_
+
+## Projects 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/projects.thrift
+
+## Schedule 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/schedule.thrift
+
+## Search 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/search.thrift
+
+## General SW360 Thrift
+
+### Software Mainline States
+
+| Value  | Description.  |
+|---|---|
+| OPEN   | Not decided so far  |
+| MAINLINE   | Organisation or person thinks that use of this software is recommended, which included multiple versions.  |
+| SPECIFIC   | The software is not recommended in general, but for special use case or for this particular version it is acceptable.  | 
+| PHASE_OUT   | The software has issues, please consider removing it soon, if in use.   |
+| DENIED   | Software which is not allowed for use. For example, software that does not have licensing. |
+
+
 ## General SW360 Thrift
 
 ### Software Mainline States
@@ -53,34 +175,18 @@
 | OPTIONAL   | Is not mandatory part of the installation.   | Yes |
 | TO_BE_REPLACED | Is there but should be moved out. | Yes |
 
-## Attachments
+## Users 
 
-### AttachmentType
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/users.thrift
 
-| Value  | Description.  |
-|---|---|
-| DOCUMENT | justa document |
-| SOURCE | original course code |
-| DESIGN  | design document  |
-| REQUIREMENT  | requirements document  |
-| CLEARING_REPORT  | OSS licensing reporting  |
-| COMPONENT_LICENSE_INFO_XML  | XML document with licenseing information - e.g. SPDX  |
-| COMPONENT_LICENSE_INFO_COMBINED  | XML document with licensing information covering multiple componnts at once - e.g. SPDX |
-| SCAN_RESULT_REPORT  | Output what a scanner for licenses has found |
-| SCAN_RESULT_REPORT_XML  | Output what a scanner for licenses has found this time in XML |
-| SOURCE_SELF  | Self assembled source code distribution  |
-| BINARY  | Binary of component from vendor  |
-| BINARY_SELF  | Self built binary |
-| DECISION_REPORT  |  documenting importing decisions for using this item |
-| LEGAL_EVALUATION  | Some legal evaluation created for this item |
-| LICENSE_AGREEMENT  | A ruling license agreement for this item, note that this could be for commercial software for example  |
-| SCREENSHOT  | Screenshot, usually screenshot of the Website with licensing information |
-| OTHER  |  anything that dos not match to the given above |
+## Vendors 
 
-### CheckStatus 
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/vendors.thrift
 
-| Value  | Description.  |
-|---|---|
-| NOTCHECKED | Default value after upload. |
-| ACCEPTED | Reviewed and confirmed attachment. |
-| REJECTED | Document or attachment cannot be used. |
+_No enumerations provided_
+
+## Vulnerabilities 
+
+https://github.com/eclipse/sw360/blob/master/libraries/lib-datahandler/src/main/thrift/vulnerabilities.thrift
+
+_No enumerations provided_
