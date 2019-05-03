@@ -179,7 +179,7 @@ Please note that all the configuratiuons could be provided centrally in the `/et
 
 The properties for the `sw360.properties` are:
 
-| Key | Values|
+| Key | Values |
 | --- | --- |
 | rest.write.access.usergroup | general access restriction: there can be a user group level (`USER|CLEARING_ADMIN|...`) defined require dfor write access at minimum |
 | rest.security.client.id | client id for OAuth workflow |
@@ -189,6 +189,15 @@ The properties for the `sw360.properties` are:
 | rest.apitoken.read.validity.days | upper limit for validity for generated read access keys in days |
 | rest.apitoken.write.validity.days | upper limit for validity for generated write access keys in days |
 
+The values in `sw360.properties` are basically overriding values found in `application.yml`. The *.yml files do also contain basic spring settings. The keys, specifically for sw360 are:
+
+| Key | Values |
+| --- | --- |
+| thrift-server-url  | URL where the thrift backend services sit, e.g. http://localhost:8080 |
+| test-user-id  | Only for developing, simple test user short cut, must be pulled off for productive |
+| test-user-passwors | see above  |
+| couchdb-url  | URL of the couhdb server, e.g. https://localhost:5984 |
+| cors: allowed-origin: | value for cross origin ressource sharing  |
 
 # Tools
 
