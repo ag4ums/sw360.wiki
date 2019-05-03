@@ -18,7 +18,7 @@ The following examples show some ideas of the REST API. It can be obtained by
 ```
 https://[hostname]:[port]/resource/api/browser/index.html#/resource/api
 ```
-Note that the printout from below is maybe not the actual printout of your version, it is just a base for discussion.
+Note that the printout from below is maybe not the actual printout of your version:
 ```
 {
   "_links": {
@@ -116,9 +116,9 @@ More Links:
 * OAuth more information: https://oauth.net/2/
 * Decode Bearer tokens at: https://jwt.io/
 
-### Self-generated Access Key
+## Self-Generated Access Key
 
-If you do not do logins base don user name and password anymore, then also the access for the REST API will be different. Basically, a user can go into the "Preferences" section of the sw360 application and generate tokens. Tokens are not spefically encoded but act as access key. The UI allows for
+If you do not do logins base don user name and password anymore, then also the access for the REST API will be different. Basically, a user can go into the "Preferences" section of the sw360 application and generate tokens. Tokens are not specifically encoded but act as access key. The UI allows for
 
 * generate an access key with `READ` and `WRITE` permissions
 * generate the access key with validation date
@@ -132,16 +132,63 @@ curl 'http://localhost:8080/resource/api/projects' -i -H 'Authorization: Token 1
 ```
 (note that accessing the REST API using `http` is not excellent practise). ... which yields the following response:
 ```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: SAMEORIGIN
+Content-Type: application/hal+json;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Fri, 03 May 2019 14:19:53 GMT
 
+{
+  "_embedded" : {
+    "sw360:projects" : [ {
+      "name" : "testing",
+      "version" : "",
+      "projectType" : "CUSTOMER",
+      "visibility" : "EVERYONE",
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:8080/resource/api/projects/68783161b162bc45ee7f1e09101ae50e"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "curies" : [ {
+      "href" : "http://localhost:8080/resource/docs/{rel}.html",
+      "name" : "sw360",
+      "templated" : true
+    } ]
+  }
+}
+```
 # Configuration
 
 The configuration of the REST API has three main areas:
 
 * The `application.yml` in the authorization-server
 * The `application.yml` in the resource-server
-* The `sw360.properties` in the resource-server
+* The `sw360.properties` for both servers
 
 Please note that all the configuratiuons could be provided centrally in the `/etc/sw360/` directory. As such, the `sw360.properties` sits directly in `/etc/sw360/`. For rest-specific configurations the application considers the solution `/etc/sw360/rest`.
+
+The properties for the `sw360.properties` are:
+
+| Key | Values|
+| --- | --- |
+| rest.write.access.usergroup | general access restriction: there can be a user group level (`USER|CLEARING_ADMIN|...`) defined require dfor write access at minimum |
+| rest.security.client.id | client id for OAuth workflow |
+| rest.security.client.secret | client secret for OAuth workflow |
+| rest.access.token.validity.seconds | seconds value for valididty of an access token for the OAuth access |
+| rest.apitoken.generator.enable | canbe `true`or `false` to actually activate the UI-based access key generation |
+| rest.apitoken.read.validity.days | upper limit for validity for generated read access keys in days |
+| rest.apitoken.write.validity.days | upper limit for validity for generated write access keys in days |
+
 
 # Tools
 
