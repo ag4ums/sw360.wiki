@@ -2,6 +2,10 @@ _Welcome to the SW360 Wiki!_
 
 For development, please see the [README.md](https://github.com/eclipse/sw360/blob/master/README.md) file of the project first. Please check also the pages on the right widget of pages. Not every page there has a link on this page!
 
+### Getting started
+
+sw360chat - Slack Channel - https://join.slack.com/t/sw360chat/shared_invite/enQtNjczODE1NjMxNTg4LTU1NDViYTIyOGI2Y2JlZWJhMjFmNDYwY2VkZmVjYmIxZmM4ODU0NjFhNmJlYjgwMDUzNjI2ZTI1NGNkNmI4ZDY
+
 ### Naming Policies for this Wiki
 
 Please start every page with a prefix
