@@ -5,7 +5,8 @@
 
 ***
 
-[[images/liferay_7_welcome_page.png]] [[images/liferay_7_home_page.png]]
+| [[images/liferay_7_welcome_page.png]] | [[images/liferay_7_home_page.png]] |
+|------|------|
 
 ##	!!! ATTENTION !!!
 
