@@ -331,7 +331,26 @@ To create a role:
 	1.	Click `Import`.
 
 
-## Hide portlet decorators
+### Check Theme
+
+For unknown reason Liferay does not always seem to set the theme correctly. Follow these steps to
+check if the correct theme has been configured:
+
+1. 	Open the panel on the left side by clicking the button on the top left.
+1. 	Go to `SW360` -> `Site Builder` -> `Pages`.
+1.	Select `Public Pages` in the left column.
+1.  Click on the `cog`-icon to configure the pages.
+1. 	Inside the `LOOK AND FEEL` section check if the current theme is named `SW360`.
+1.  Otherwise click on `Change Curren Theme` and select theme `SW360`.
+1.	Repeat step 3.-6. with `Private Pages`.
+
+**Note**: In general SW360 should also work with the `Classic Theme` provided by liferay since the 
+theme is mainly to adjust colors. However we do not test the `Classic Theme` extensivly. If you want
+to change the colors of SW360 consider forking the project `liferay-theme` inside the SW360
+repository.
+
+
+### Hide portlet decorators
 
 **OPTIONAL**: This is only needed if you do your daily work as an Liferay administrator (not 
 recommended). In all other cases you may skip this step.
