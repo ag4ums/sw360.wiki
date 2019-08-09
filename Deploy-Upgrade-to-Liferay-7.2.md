@@ -142,8 +142,12 @@ Follow these steps to cleanup your configuration:
 ##	Cleanup Liferay database
 
 Clean you Liferay database by just dropping it and re-creating a new empty 
-database that can be accessed by you configured database user.
+database that can be accessed by you configured database user. This can be done with something like:
 
+```bash
+dropdb -U sw360 sw360pgdb
+createdb sw360pgdb -U sw360
+```
 
 ##	Deploy needed dependencies as OSGi modules
 
