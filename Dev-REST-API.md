@@ -213,6 +213,8 @@ curl -s -S \
 EOF
 ```
 
+This only works with the liferay basic-auth mechanism, SSO is not supported via curl.
+
 ## OAuth2 Access Token
 
 Now with a configured client it is possible to retrieve an access token for the REST API from the authorization server. There is again a difference in SSO environments and Liferay username/password environments.
