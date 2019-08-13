@@ -190,6 +190,29 @@ For SSO users (basic-auth Liferay users can use other tools as well because othe
 
 This way the session cookie of the SSO login will be used for the REST calls. This might also be possible in postman or curl or similar tools if you want to try to copy cookies (depending also on the SSO configuration). As said before, if Liferay username/password credentials can be used to authenticate then a tool like postman or curl can be used for the whole process. Just pass the credentials as basic-auth.
 
+### Client Management via Curl
+
+The above described call to create a rest client can also be done directly via one curl call:
+
+```bash
+SW360_USER=[admin sw360 user]
+SW360_PW=[corresponding sw360 admin user password]
+curl -s -S \
+     --user "${SW360_USER}:${SW360_PW}" \
+     --header "Content-Type: application/json" \
+     --header "Accept: application/json" \
+     -X POST https://[hostname]:[port]/authorization/client-management \
+     -d @- <<EOF
+{
+    "description" : "my first test client",
+    "authorities" : [ "BASIC" ],
+    "scope" : [ "READ" ],
+    "access_token_validity" : 3600,
+    "refresh_token_validity" : 3600
+}
+EOF
+```
+
 ## OAuth2 Access Token
 
 Now with a configured client it is possible to retrieve an access token for the REST API from the authorization server. There is again a difference in SSO environments and Liferay username/password environments.
