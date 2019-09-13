@@ -1,7 +1,7 @@
 *** 
 **DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT**
 
-**NOTE FOR EARLY ADOPTERS**: SW360 master branch still uses Liferay 6.2. In order to follow this guide, you have to checkout the branch `lepokle/#398/liferay-7-jar` from the [Siemens fork](https://github.com/siemens/sw360/tree/lepokle/%23398/liferay-7-jar) of the SW360 repository.
+**NOTE FOR EARLY ADOPTERS**: up to SW360 4.0.1 the Liferay 6.2 CE GA5 is used. In order to follow this guide, you have to work on version 5.0 or later which uses the Liferay CE 7.2 GA1 version (as of Spet 2019)
 
 ***
 
