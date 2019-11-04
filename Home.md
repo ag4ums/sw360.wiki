@@ -4,7 +4,7 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 
 ### Getting started
 
-sw360chat - Slack Channel - https://join.slack.com/t/sw360chat/shared_invite/enQtNjczODE1NjMxNTg4LTU1NDViYTIyOGI2Y2JlZWJhMjFmNDYwY2VkZmVjYmIxZmM4ODU0NjFhNmJlYjgwMDUzNjI2ZTI1NGNkNmI4ZDY
+sw360chat - Slack Channel - https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI
 
 ### Naming Policies for this Wiki
 
