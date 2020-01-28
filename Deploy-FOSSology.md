@@ -1,3 +1,5 @@
+(as of now this is outdated, please wait for new documentation)
+
 ### Configuration of sw360 and FOSSology
 
 To enable interaction between fossology and sw360 we need to prepare both sides. Overview:
