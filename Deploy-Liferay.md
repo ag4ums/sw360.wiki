@@ -1,3 +1,9 @@
+### Important Notice
+
+We are in the process of updating documentation. The documentation below is outdated. For the time being refer to the part `Running SW360 for the First Time` at:
+
+https://github.com/sw360/sw360vagrant/wiki
+
 ### Liferay administrator steps
 
 This part describes how to setup a new liferay instance after you went through the initial Liferay setup: create an admin account, confirm the license and terms and fill out your personal details. Alternatively in the [sw360vagrant](https://github.com/sw360/sw360vagrant) or the [sw360chores](https://github.com/sw360/sw360chores) deployment, the default setup user credentials are `setup@sw360.org` with the unsafe password `sw360fossy`.
