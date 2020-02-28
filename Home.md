@@ -48,6 +48,8 @@ In order to install sw360, you can choose between the following ways:
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
+**Attention** In can form of deploying the SW360: the setup user cannot be used to work with the SW360. The reason for this is that the setup user is missing an organisation assignment, which is required for SW360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you really need to import users or create users with organisation.
+
 ### General
 
 * [Deployment Requirements](Deploy-requirements)
