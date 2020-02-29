@@ -65,9 +65,9 @@ In order to install sw360, you can choose between the following ways:
 
 ### Deployment Guides
 
-* [Install sw360 on Windows using vagrant](Deploy-vagrant-win7)
 * [Setup liferay / sw360](Deploy-Liferay)
-* [Initial startup and setup of SW360](Deploy-initial)
+* [Install SW360 manually](Deploy-Natively)
+* [Install sw360 on Windows using vagrant](Deploy-vagrant-win7)
 
 ### General Topcis
 
@@ -81,7 +81,7 @@ In order to install sw360, you can choose between the following ways:
 
 After installing sw360 more topics may include:
 
-1. [Migrate from Liferay 6.2 and sw360 4.0 or earlier](Deploy-Upgrade to Liferay 7.2)
+1. [Migrate from Liferay 6.2 and sw360 4.0 or earlier](Deploy-Upgrade-to-Liferay-7.2)
 1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
 1. [Initial Suggestions for a Secure Deployment](Deploy-Secure-Deployment)
 1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
