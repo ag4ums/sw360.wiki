@@ -1,10 +1,10 @@
 ```diff
-- note that this is a deprecated functionality.
+- note that only export and import of users is active,
+- everything else is deprecated functionality.
 - The export and import functionality has not been
 - updated at some point and thus will not function
 - properly anymore.
 ```
-
 
 Full Export
 ===========
