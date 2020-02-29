@@ -22,9 +22,21 @@
 
 You need a clone or download of the SW360 repository to follow this guide. The location of the clone will be referred as `SW360_REPOSITORY` in the following.
 
-# Details
+# Deploy CouchDB
 
-## Deploy Liferay 7.2 to your instance
+CouchDB is available on a number of platforms. Please note that the currently used search framework based on Lucene will not work with CouchDB versions or later. As such, please use the versions before 2. One case is to install couchdb as a package from your Linux distro. For example with Ubuntu 16.04, couchdb 1.7.1 is available.
+
+# Deploy CouchDB Lucene
+
+CouchDB Lucene can be downloaded and installed into the same Tomcat container, which is also used by the Liferay installation: 
+
+1. Download [CouchDB Lucene](https://github.com/rnewson/couchdb-lucene/archive/v1.0.2.tar.gz).
+2. Replace the original `couchdb-lucene-1.0.2/src/main/resources/couchdb-lucene.ini` with this file [couchdb-lucene.ini](https://github.com/sw360/sw360vagrant/blob/master/shared/couchdb-lucene.ini) file.
+3. Apply the [patch](https://github.com/sw360/sw360vagrant/blob/master/shared/couchdb-lucene.patch) on `couchdb-lucene-1.0.2/`
+4. Build the `couchdb-lucene-1.0.2/` again with `mvn clean install war:war`
+2. Once available, copy the resultign war file (in the target folder) to the deployment folder of the Tomcat (usually something like `${CATALINA_HOME}/webapps`)
+
+# Deploy Liferay 7.2
 
 1. 	Download Liferay with Tomcat from
     https://sourceforge.net/projects/lportal/files/Liferay%20Portal/7.2.0%20GA1/liferay-ce-portal-tomcat-7.2.0-ga1-20190531153709761.tar.gz/download. Its SHA256 checksum is `0d7dc6bab406e910048bbf4de41189495691625dc43acb65eab5400ec826d124`.
