@@ -63,31 +63,30 @@ In order to install sw360, you can choose between the following ways:
 
 **Attention** In any case, the most experienced confusion is about the Liferay setup user: the setup user cannot be used to work with the SW360 because the setup user is missing an organisation assignment. For every user an organisation assignment is required for SW360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you do need to import users or create users with organisation.
 
-### General
+### Deployment Guides
 
+* [Install sw360 on Windows using vagrant](Deploy-vagrant-win7)
+* [Setup liferay / sw360](Deploy-Liferay)
 * [Initial startup and setup of SW360](Deploy-initial)
-* [Deployment Requirements](Deploy-Requirements)
+
+### General Topcis
+
 * [Deployment Authorization Concept](Deploy-authorization-concept)
 * [Properties explained](Deploy-Configuration-Files)
+* [Setup of connection with Fossology](Deploy-FOSSology)
+* [Deployment Requirements](Deploy-Requirements)
+* [Secure Deployment Notes](Deploy-Secure-Deployment)
 
 ### Special
 
-Once the vagrant deployment is ready, a couple of additional steps need to be applied:
-
-1. [Setup liferay / sw360](Deploy-Liferay)
-1. [Setup of connection with Fossology](Deploy-FOSSology)
-1. [Initial Suggestions for a Secure Deployment](Deploy-Secure-Deployment)
-1. [More information on how to user sw360vagrant on Windows](Deploy-sw360-on-Windows-(with-Vagrant))
-1. [Again, another description special report](Deploy-vagrant-win7): getting sw360 running using vagrant on Win7 machines
-
-### Very Special
-
 After installing sw360 more topics may include:
 
+1. [Migrate from Liferay 6.2 and sw360 4.0 or earlier](Deploy-Upgrade to Liferay 7.2)
+1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
+1. [Initial Suggestions for a Secure Deployment](Deploy-Secure-Deployment)
 1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
 1. [Using costco to modify the couchdb database](Dev-Database-Migration-using-Costco)
-1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
 
 # Developing sw360
 
@@ -156,7 +155,7 @@ sw360 is a server application using Java servlets. It did some faint steps towar
 1. [Our ideas of Google-Summer-of-Code 2019](https://wiki.eclipse.org/Google_Summer_of_Code_2019_Ideas#Eclipse_SW360)
 1. [How Friendly URLs work with the Liferay Portlets](Dev-Liferay-Friendly-URL)
 
-### Testing
+# Testing sw360
 
 Generally, all modules have unit tests and these are executed (including deployment of couchdb) at CI times. In addtion, to test the front end, there are defined integration test cases for a manual check, if the sw360 is working properly in general:
 
