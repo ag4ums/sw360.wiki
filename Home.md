@@ -44,6 +44,14 @@ For using the sw360 as a user, please see the following basic workflows:
 
 # Deploying sw360
 
+Speaking generally, for the deployment of the SW360, it is about deploying a Liferay server application. For its deployment consider the following tasks:
+
+* Get a [Liferay Community Edition bundeled with Tomcat](https://www.liferay.com/de/downloads-community).
+* Install CouchDB (this is where SW360 stores all the source code, SPDX files and metadata), depending on your platform, there are a number of ways to use CouchDB. Note that if you want to have searches, CouchDB Lucene will not likely work with CouchDB 2.0.
+* For productive deployments, you do not want to go with the (Hypersonic) DB bundled with Tomcat, but install some normal DB server. We use PostgreSQL.
+* For searches, consider CouchDB Lucene [CouchDb Lucene](https://github.com/rnewson/couchdb-lucene/archive/v1.0.2.tar.gz).
+* There is a number of additional "prerequisites" for SW360, more detailedly [in the Vagrant deployment setup](https://github.com/sw360/sw360vagrant/blob/master/download-packages.sh).
+
 In order to install sw360, you can choose between the following ways:
 
 * Use the Vagrant-based installation. Please refer to the [sw360 vagrant project](https://github.com/sw360/sw360vagrant) and the included Readme file. Basic prerequisites are
@@ -51,10 +59,9 @@ In order to install sw360, you can choose between the following ways:
   * Vagrant
   * Presumeably a git client
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
-* Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and run a docker-based deployment.
 * Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
 
-**Attention** For every deployment of the SW360: the setup user cannot be used to work with the SW360. The reason for this is that the setup user is missing an organisation assignment, which is required for SW360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you really need to import users or create users with organisation.
+**Attention** In any case, the most experienced confusion is about the Liferay setup user: the setup user cannot be used to work with the SW360 because the setup user is missing an organisation assignment. For every user an organisation assignment is required for SW360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you do need to import users or create users with organisation.
 
 ### General
 
