@@ -4,7 +4,13 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 
 ### Getting started
 
-sw360chat - Slack Channel - https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI
+| Name | URL | Remarks |
+| --- | --- | --- |
+| Main home page | https://sw360.eclipse.org/ | main home page with general info |
+| Project @ Github | https://github.com/eclipse/sw360 | where the music plays |
+| Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
+| Slack Channel | https://sw360chat.slack.com/ | the main chat spot |
+| Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI) | that should bring you in |
 
 ### Naming Policies for this Wiki
 
