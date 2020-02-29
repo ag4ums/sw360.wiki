@@ -117,7 +117,7 @@ downloaded and copied to `${LIFERAY_INSTALL}/deploy`:
 *	[Jackson Databind 2.9.8](https://search.maven.org/remotecontent?filepath=com/fasterxml/jackson/core/jackson-databind/2.9.8/jackson-databind-2.9.8.jar)
     
  
-##	Deploy SW360
+#	Deploy SW360
 
 With the dependencies in place you may deploy SW360 modules now. The following 
 describes a setup where the Apache Tomcat bundled with Liferay will also 
@@ -137,8 +137,7 @@ If you want to copy the artifacts manually, please use the following destination
 * libraries/* goes to `${LIFERAY_INSTALL}/deploy`
 * rest/* goes to `${LIFERAY_INSTALL}/tomcat-9.0.17/webapps`
 
-
-##	Start Liferay
+# Start and Configure Liferay
 
 Starting the new Liferay should be pretty much the same as starting the
 old Liferay version. So calling the following command should be sufficient:
@@ -149,8 +148,7 @@ ${LIFERAY_INSTALL}/tomcat-9.0.17/bin/startup.sh
 you might have to change them since the bundled version of Apache Tomcat has been
 upgrade and thus the folder is now named `tomcat-9.0.17`.
 
-
-##	Configure Liferay Portal
+## Configure Liferay Portal
 
 To apply the following steps, login as default administrator as configured above. If you
 have copied all properties from this guide, the login is `setup@sw360.org` with password 
@@ -166,7 +164,7 @@ with the login data from the property file:
 
 The following sections will now describe the single steps to configure Liferay.
 
-###	User Association
+## User Association
 
 1. 	Open the panel on the left side by clicking the button on the top left.
 1.	Go to `Control Panel` -> `Configuration` -> `Instance settings`.
@@ -179,8 +177,7 @@ access the content on it. This is important for the import of the users later on
 would keep this settings afterwards as well. Otherwise you would have to assign all new users
 manually.
 
-
-## 	Import SW360 site
+## Import SW360 site
 
 1. 	Open the panel on the left side by clicking the button on the top left.
 1. 	Go to `SW360` -> `Publishing` -> `Import`.
@@ -212,8 +209,7 @@ manually.
 		Author`.
 	1.	Click `Import`.
 
-
-### Check Theme
+## Check Theme
 
 For unknown reason Liferay does not always seem to set the theme correctly. Follow these steps to
 check if the correct theme has been configured:
@@ -231,8 +227,7 @@ theme is mainly to adjust colors. However we do not test the `Classic Theme` ext
 to change the colors of SW360 consider forking the project `liferay-theme` inside the SW360
 repository.
 
-
-### Hide portlet decorators
+## Hide portlet decorators
 
 **OPTIONAL**: This is only needed if you do your daily work as an Liferay administrator (not 
 recommended). In all other cases you may skip this step.
@@ -247,7 +242,7 @@ irritating when doing normal SW360 work. Normal Liferay user will not see the de
 1.  Switch on the option `Hide Portlet Decorators for Edit` under `Settings`.
 1.	Do step 3.-5. for `Private Pages` as well.
 
-## 	Import users
+## Import users
 
 **Note**: You will not see some content like projects or components as the default Liferay 
 administrator which is most likely `setup@sw360.org`. Please do no worry, if you see emtpy tables on these pages before completing the installation with users.
@@ -259,7 +254,7 @@ administrator which is most likely `setup@sw360.org`. Please do no worry, if you
 1.	Scroll down to section `UPLOAD USERS`, select a user file from the very
 	beginning and click `Upload Users` on the right side. [A user file can be found here in the sw360vagrant project](https://github.com/sw360/sw360vagrant/blob/master/shared/test_users_with_passwords_12345.csv)
 
-##	Finish upgrade
+## Finish upgrade
 
 1.	Please log out as setup administrator.
 1.	Please log in as one of the other SW360 users now and check the content, especially the 		projects and components.
