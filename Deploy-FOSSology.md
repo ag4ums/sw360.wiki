@@ -1,8 +1,8 @@
 ```diff
-- the following part covers the old ssh-based interaction
+- The following part covers the old ssh-based interaction
 - with FOSSology. It si not part of the recent versions of
 - SW360 anymore. Whenever you can, consider the REST-based
-_ connection with FOSSology
+- connection with FOSSology
 ```
 
 ### Configuration of sw360 and FOSSology
