@@ -1,23 +1,12 @@
 *** 
-**NOTE**: up to SW360 4.0.1 the Liferay 6.2 CE GA5 is used. In order to follow this guide, you have to work on version 5.0 or later which uses the Liferay 7.2 Community Edition GA1 version (as of Sept 2019)
+**NOTE**: In order to follow this guide, you have to work on sw360 version 5.0 or later which uses the Liferay 7.2 Community Edition GA1 version (as of Sept 2019).
 ***
 
 | [[images/liferay_7_welcome_page.png]] | [[images/liferay_7_home_page.png]] |
 |------|------|
 
-##	!!! ATTENTION !!!
-
-This upgrade is written for SW360 installations where SW360 is the only site 
-in Liferay and Liferay run by Apache Tomcat.  All Liferay settings will be discarded during this guide and replaced by fresh settings tailored to SW360.
-
-Do not follow this guide if you are running any other sites inside your Liferay
-installation or you are not using Apache Tomcat as applicaton server.
-
-
 # 	Quick overview:
 
-1. 	[Make a backup](#make-a-backup)
-1. 	[Export your users](#export-your-users)
 1. 	[Deploy Liferay 7.2 to your instance](#deploy-liferay-7.2-to-your-instance)
 1. 	[Adapt and cleanup properties](#adapt-and-cleanup-properties)
 1. 	[Cleanup Liferay database](#cleanup-liferay-database)
@@ -29,32 +18,13 @@ installation or you are not using Apache Tomcat as applicaton server.
 1. 	[Re-Import users](#re-import-users)
 1. 	[Finish upgrade](#finish-upgrade)
 
-# 	Prerequisites
+# Prerequisites
 
-You need a clone of the SW360 repository https://github.com/siemens/sw360/tree/lepokle/%23398/liferay-7-jar to follow this guide.
-The location of the clone will be referred as `SW360_REPOSITORY` in the following.
+You need a clone or download of the SW360 repository to follow this guide. The location of the clone will be referred as `SW360_REPOSITORY` in the following.
 
-# 	Details
+# Details
 
-## 	Make a backup
-
-You really should know how to backup your installation. In doubt, make a 
-backup of at least the following things:
-
-* /etc/sw360
-* Your SW360 database (couchdb)
-* Your Liferay installation folder
-* Your Liferay database
-    
-
-## 	Export your users
-
-1. 	Inside SW360, go to `Admin` -> `Users`.
-1. 	Click the blue download button near the bottom and download the CSV file.
-1. 	Save it for later import.
- 
-
-## 	Deploy Liferay 7.2 to your instance
+## Deploy Liferay 7.2 to your instance
 
 1. 	Stop your current Liferay installation.
 1. 	Download Liferay with Tomcat from
@@ -72,40 +42,18 @@ backup of at least the following things:
 
 ## 	Adapt and cleanup properties
 
-After cleanup you should have the following files in `/etc/sw360`.
+From the sw360 repository you should have (at least) the following files in `/etc/sw360`:
 
-*	`portal-ext.properties`: Custom properties for Liferay Portal.
 *	`couchdb.properties`: Database connection for SW360.
 *	`sw360.properties`: Custom properties for SW360 application.
 
-Follow these steps to cleanup your configuration:
+In additon, copy the following property file form the Liferay installation:
 
-1. 	Check for the following files inside `/etc/sw360` as well as in your
-	old Liferay installation folder:
+*	`portal-ext.properties`: Custom properties for Liferay Portal.
 
-	* `portal.properties`
-	* `portal-ext.properties`
-	* `portal-bundle.properties`
+Please check if your `/etc/sw360/portal-ext.properties` now overrides some of the properties in `${LIFERAY_INSTALL}/portal-ext.properties` and comment or remove them if necessary.
 
-	Please move the content of all of these files into the file
-	`/etc/sw360/portal-ext.properties`.
-
-1.  Check now `/etc/sw360/portal-ext.properties` and remove the
-	following options. The functionality of these options is now configured 
-	via `/etc/sw360/sw360.properties`. Remember the value of the options before removing 
-	them. This way you are able to do the same configuration in `sw360.properties` later on:
-
-	* `auto.login.hooks`
-	* `login.events.post`
-	* `servlet.service.events.pre`
-	
-1.	Please check if you have added any other options that are no longer 
-	supported. You'll find the supported options on 
-	https://github.com/liferay/liferay-portal/blob/7.2.0-ga1/portal-impl/src/portal.properties.
-
-1. 	Please check if your `/etc/sw360/portal-ext.properties` now overrides some of the properties in `${LIFERAY_INSTALL}/portal-ext.properties` and comment or remove them if necessary.
-
-1. 	Update `sw360.properties`
+1. 	Adjust `sw360.properties`
 
 	You may skip this step if you did not customize one of the following 
 	options from the previous step:
@@ -136,15 +84,9 @@ Follow these steps to cleanup your configuration:
 	No other options have to be touched for this upgrade.
 
 
-##	Cleanup Liferay database
+##	Create Liferay Database in Case
 
-Clean you Liferay database by just dropping it and re-creating a new empty 
-database that can be accessed by you configured database user. This can be done with something like:
-
-```bash
-dropdb -U sw360 sw360pgdb
-createdb sw360pgdb -U sw360
-```
+Liferay comes with a Hypersonic database. This can be absolutely fine. In case you would like to change it. Please refer to the Liferay documentation how to install Liferay with another database.
 
 ##	Deploy needed dependencies as OSGi modules
 
@@ -294,34 +236,19 @@ irritating when doing normal SW360 work. Normal Liferay user will not see the de
 1.  Switch on the option `Hide Portlet Decorators for Edit` under `Settings`.
 1.	Do step 3.-5. for `Private Pages` as well.
 
-## 	Re-Import users
+## 	Import users
 
 **Note**: You will not see some content like projects or components as the default Liferay 
-administrator. So no worry if you see emtpy tables on these pages before completing
-the upgrade!
+administrator which is most likely `setup@sw360.org`. Please do no worry, if you see emtpy tables on these pages before completing the installation with users.
 
 1. 	Open the panel on the left side by clicking the button on the top left.
 1. 	Click on `SW360` on the top right to go to the homepage.
 1.	Click on `Start` inside the "Welcome" section.
 1.	Go to `Admin` -> `User` (URL: `/group/guest/users`).
-1.	Scroll down to section `UPLOAD USERS`, select your exported users file from the very
-	beginning and click `Upload Users` on the right side.
-
+1.	Scroll down to section `UPLOAD USERS`, select a user file from the very
+	beginning and click `Upload Users` on the right side. [A user file can be found here in the sw360vagrant project](https://github.com/sw360/sw360vagrant/blob/master/shared/test_users_with_passwords_12345.csv)
 
 ##	Finish upgrade
 
 1.	Please log out as setup administrator.
-1.	Please log in as an SW360 administrator now and check the content, especially the 		projects and components.
-1.	If you had another Liferay administrator account before, it should be available now as
-	well. You may use it to disable the setup administrator account:
-	1.	Login with your administrator account (not the setup one).
-	1. 	Open the panel on the left side by clicking the button on the top left.
-	1.	Go to `Control Panel` -> `Users` -> `Users and Organizations`
-	1.	Search the account with name `Setup Administrator`, click on three points on the
-		right side of that account and select `Deactivate`.
-
-The upgrade to Liferay 7 is now finised.
-
-***
-**DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT**
-***
+1.	Please log in as one of the other SW360 users now and check the content, especially the 		projects and components.
