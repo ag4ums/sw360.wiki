@@ -1,3 +1,11 @@
+```diff
+- note that this is a deprecated functionality.
+- The export and import functionality has not been
+- updated at some point and thus will not function
+- properly anymore.
+```
+
+
 Full Export
 ===========
 
@@ -90,12 +98,17 @@ The command line call to use it from the Siemens network looks like this:
 ## Attachments
 
 Here we have a mixed strategy, as there is a CSV export for the attachments, which only stores the meta information about the files. The files themselves need to be brought into a new instance via the sw360attachments.couch database.
+
 The ids of the attachments are also in the CSV, so they are not portable without the sw360attachments.couch. This is meant as a form of recovery, but it should not be used on an instance that has been worked on, so only a fresh set up.
+
 This will overwrite the auto generated attachments from the component CSV if the have the same URL as one of the imported attachments. This feature is needed to render the procedure idempotent.
 
 The admin interface provides the possibility to delete attachment contents that do not have a project, component or release with an attachment that references it.
+
 If you copy the sw360attachments.couch to your instance and then click this before you import than the db should be empty afterwards. 
+
 If there was no error after importing the csv, running this job should yield no deletions if there was no error and the exported attachments where complete.
+
 In general this should only be necessary if errors have occurred. 
 It is a good idea to run this before you export the attachments.
 
