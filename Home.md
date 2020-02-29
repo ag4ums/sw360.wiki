@@ -66,9 +66,9 @@ In order to install sw360, you can choose between the following ways:
 ### General
 
 * [Initial startup and setup of SW360](Deploy-initial)
-* [Deployment Requirements](Deploy-requirements)
+* [Deployment Requirements](Deploy-Requirements)
 * [Deployment Authorization Concept](Deploy-authorization-concept)
-* sw360.properties explained
+* [Properties explained](Deploy-Configuration-Files)
 
 ### Special
 
