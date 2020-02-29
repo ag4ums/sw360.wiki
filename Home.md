@@ -67,7 +67,7 @@ In order to install sw360, you can choose between the following ways:
 
 * [Setup liferay / sw360](Deploy-Liferay)
 * [Install SW360 manually](Deploy-Natively)
-* [Install sw360 on Windows using vagrant](Deploy-vagrant-win7)
+* [Install sw360 on Windows using vagrant](Deploy-sw360-on-Windows-(with-Vagrant))
 
 ### General Topcis
 
