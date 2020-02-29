@@ -13,7 +13,7 @@ When there is a continuous deployment and continuous delivery directly deployed 
 * 40GB normal file system
 * 10Mbit Ethernet link
 
-In this case, the sw360 solution runs fairly well for clicking and creation of a few data sets.
+In this case, the sw360 solution runs fairly well for clicking around and creation of a few data sets. Note that Tomcat should have 2GB.
 
 ### Staging instances
 
