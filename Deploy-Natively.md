@@ -15,7 +15,7 @@
 1. 	[Deploy SW360](#deploy-sw360)
 1. 	[Configure Liferay Portal](#configure-liferay-portal)
 1. 	[Import SW360 site](#import-sw360-site)
-1. 	[Re-Import users](#re-import-users)
+1. 	[Import users](#re-import-users)
 1. 	[Finish upgrade](#finish-upgrade)
 
 # Prerequisites
@@ -26,7 +26,6 @@ You need a clone or download of the SW360 repository to follow this guide. The l
 
 ## Deploy Liferay 7.2 to your instance
 
-1. 	Stop your current Liferay installation.
 1. 	Download Liferay with Tomcat from
     https://sourceforge.net/projects/lportal/files/Liferay%20Portal/7.2.0%20GA1/liferay-ce-portal-tomcat-7.2.0-ga1-20190531153709761.tar.gz/download. Its SHA256 checksum is `0d7dc6bab406e910048bbf4de41189495691625dc43acb65eab5400ec826d124`.
 1. 	Extract it to the folder you wish Liferay to start from. This folder will 
