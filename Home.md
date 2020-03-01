@@ -1,4 +1,4 @@
-_Welcome to the SW360 Wiki!_
+# Welcome to the SW360 Wiki!
 
 For development, please see the [README.md](https://github.com/eclipse/sw360/blob/master/README.md) file of the project first. Please check also the pages on the right widget of pages. Not every page there has a link on this page!
 
@@ -16,9 +16,10 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 
 Please start every page with a prefix
 
-1. User: topics suitable for admins and end users
-1. Admin: for setting up and configure and maintain
-1. Dev: All topics for developers
+1. **Deploy**: All things about deployment
+1. **Dev**: All topics for developers
+1. **Test**: Also a topic for developers, but also around testing
+1. **User**: topics suitable for admins and end users
 
 # Using sw360
 
