@@ -127,3 +127,5 @@ sw360_1                | 15-Jan-2020 12:33:38.480 INFO [main] org.apache.catalin
 ```
 
 You should be able to login at <https://localhost:8443> with the default credentials `setup@sw360.org` and the password `sw360fossy` (found [here](https://github.com/eclipse/sw360/wiki/Deploy-Liferay#liferay-administrator-steps)).
+
+Please go ahead now with the setup of the Liferay - links can be found in the main wiki page.
