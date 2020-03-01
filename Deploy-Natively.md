@@ -18,6 +18,8 @@
 1. 	[Import users](#re-import-users)
 1. 	[Finish upgrade](#finish-upgrade)
 
+If you are familiar with Vagrant and Puppet, you can also follow the scripted deployment instructions in the [sw360/sw360vagrant](https://github.com/sw360/sw360vagrant) project.
+
 # Prerequisites
 
 You need a clone or download of the SW360 repository to follow this guide. The location of the clone will be referred as `SW360_REPOSITORY` in the following.
