@@ -6,10 +6,11 @@
 |------|------|
 
 # 	Quick overview:
-1.      [Install CouchDB](#deploy-couchdb)
-1.      [Install CouchDB Lucene](#deploy-couchdb-lucene)
-1. 	[Deploy Liferay 7.2 to your instance](#deploy-liferay-7.2-to-your-instance)
-1. 	[Start Liferay](#start-liferay)
+
+1. [Install CouchDB](#deploy-couchdb)
+1. [Install CouchDB Lucene](#deploy-couchdb-lucene)
+1. [Deploy Liferay 7.2 to your instance](#deploy-liferay-7.2-to-your-instance)
+1. [Start Liferay](#start-liferay)
 1. 	[Deploy needed dependencies as OSGi modules](#deploy-needed-dependencies-as-OSGi-modules)
 1. 	[Deploy SW360](#deploy-sw360)
 1. 	[Configure Liferay Portal](#configure-liferay-portal)
