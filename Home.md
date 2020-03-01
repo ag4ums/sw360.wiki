@@ -45,7 +45,7 @@ For using the sw360 as a user, please see the following basic workflows:
 
 # Deploying sw360
 
-Speaking generally, for the deployment of the SW360, it is about deploying a Liferay server application. Regardless of the deployment the following main elements need to be considered:
+For the deployment of the SW360, it is about deploying a Liferay server application. Please understand, that apart from trying sw360 for a short while, for deployments of SW360 in organisation you will need knowledge about how to deploy Java server applications. Regardless of the deployment the following main elements need to be considered:
 
 * A [Liferay Community Edition bundeled with Tomcat](https://www.liferay.com/de/downloads-community).
 * Install CouchDB (this is where SW360 stores all the source code, SPDX files and metadata), depending on your platform, there are a number of ways to use CouchDB. Note that if you want to have searches, CouchDB Lucene will not likely work with CouchDB 2.0.
