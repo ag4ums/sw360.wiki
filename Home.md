@@ -65,11 +65,11 @@ In order to install sw360, you can choose between the following ways:
 
 ### Deployment Guides
 
-* [Install sw360 using Docker](https://github.com/sw360/sw360chores): Please have a look at the sw360chores project itself how to go ahead with the installation.
+* [Install sw360 with Docker](Deploy-Docker)
+* [More Install Information using Docker](https://github.com/sw360/sw360chores): Please have a look at the sw360chores project itself how to go ahead with the installation.
 * [Install sw360 using Vagrant and Puppet](https://github.com/sw360/sw360vagrant): Please have a look at the sw360vagrant project itself how to go ahead with the installation.
 * [Install sw360 on Windows using vagrant](Deploy-sw360-on-Windows-(with-Vagrant)). some particular notes for the Windows platform.
 * [Install sw360 manually](Deploy-Natively)
-
 * [Setup liferay / sw360](Deploy-Liferay)
 
 ### General Topcis
