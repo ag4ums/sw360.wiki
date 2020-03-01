@@ -1,5 +1,5 @@
 ```diff
-+ credits for this instructions go to C. Moulin.
++ credits for these instructions go to C. Moulin.
 ```
 
 # A quick how-to for testing SW360
