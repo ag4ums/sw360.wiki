@@ -6,7 +6,7 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 
 | Name | URL | Remarks |
 | --- | --- | --- |
-| Main home page | https://sw360.eclipse.org/ | main home page with general info |
+| Main home page | https://www.eclipse.org/sw360/ | main home page with general info |
 | Project @ Github | https://github.com/eclipse/sw360 | where the music plays |
 | Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
 | Slack Channel | https://sw360chat.slack.com/ | the main chat spot |
