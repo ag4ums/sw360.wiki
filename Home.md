@@ -68,7 +68,11 @@ In order to install sw360, you can choose between the following ways:
 
 ### Frequently Experienced Problems
 
-The most experienced confusion is about the Liferay setup user: the setup user cannot be used to work with the sw360 because the setup user is missing an organisation assignment. For every user an organisation assignment is required for sw360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you do need to import users or create users with organisation.
+1. The most experienced confusion is about the Liferay setup user: the setup user cannot be used to work with the sw360 because the setup user is missing an organisation assignment. For every user an organisation assignment is required for sw360 to work properly. Unfortunately, you cannot assign a liferay setup user to an organisation. So you do need to import users or create users with organisation.
+
+2. Currently, you need Java 8, we test it with OpenJDK. Newer versions may work, but currently, reports tell that for example Java 11 does not work.
+
+3. Thrift: for compiling the software you need to install [Apache Thrift](https://github.com/apache/thrift) (a command line tool). We test with version 0.11. Version 0.12 works as well and is for example the version of choice for macosx platforms (because it is available on homebrew). 
 
 ### Deployment Guides
 
