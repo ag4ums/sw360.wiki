@@ -11,9 +11,9 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 | Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
 | Slack Channel | https://sw360chat.slack.com/ | the main chat spot |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI) | that should bring you in |
-| sw360 / sw360antenna Telco Monday | https://www.zoom.us/j/848877652 | Every Monday at 14:00 (pm) CET, everybody is welcome! |
-| sw360 / sw360antenna Telco Wednesday | https://www.zoom.us/j/848877652 | Every Wednesday 10:00 (am) CET, everybody is welcome! |
-| sw360 / sw360antenna "Monthly Issues" | https://www.zoom.us/j/848877652 | Every First Wednesday of the Months 10:30 (am) CET, Setup issue plan for this month |
+| sw360 / sw360antenna Telco Monday | https://us04web.zoom.us/j/9381796161 | Every Monday at 14:00 (pm) CET, everybody is welcome! |
+| sw360 / sw360antenna Telco Wednesday | https://us04web.zoom.us/j/9381796161 | Every Wednesday 10:00 (am) CET, everybody is welcome! |
+| sw360 / sw360antenna "Monthly Issues" | https://us04web.zoom.us/j/9381796161 | Every First Wednesday of the Months 10:30 (am) CET, Setup issue plan for this month |
 
 
 ### Naming Policies for this Wiki
