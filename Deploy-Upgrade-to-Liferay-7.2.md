@@ -321,7 +321,3 @@ the upgrade!
 		right side of that account and select `Deactivate`.
 
 The upgrade to Liferay 7 is now finised.
-
-***
-**DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT**
-***
