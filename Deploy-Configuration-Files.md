@@ -19,6 +19,8 @@ The following table shall give an overview about the general sw360 configuration
 
 | Property Key | Default|
 |:-----------|:------------|
+| licenseinfo.spdxparser.use-license-info-from-files | true/false |
+| mainline.state.enabled.for.user | true/false |
 | key.auth.email | EMAIL |
 | key.auth.extid | EXTID |
 | key.auth.givenname | GIVENNAME |
