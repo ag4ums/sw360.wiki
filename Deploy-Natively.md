@@ -57,7 +57,7 @@ CouchDB Lucene can be downloaded and installed into the same Tomcat container, w
 ```
 test@liferay.com
 test
-``
+```
 
 ## 	Adapt and cleanup properties
 
