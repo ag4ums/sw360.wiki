@@ -52,6 +52,12 @@ CouchDB Lucene can be downloaded and installed into the same Tomcat container, w
 	`default.admin.`. This will define a default administrator used to do the setup in the following 
 	steps. You will be rememembered to change or deactivate this user at the end of the upgrade.
 
+**Note** In case the `sw360.properties` do not kick in and you need to login to a "factory-new" liferay instance, the initial user credentials to login are:
+
+```
+test@liferay.com
+test
+``
 
 ## 	Adapt and cleanup properties
 
