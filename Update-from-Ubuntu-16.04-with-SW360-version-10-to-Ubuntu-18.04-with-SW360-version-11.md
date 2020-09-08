@@ -16,5 +16,5 @@ There is maybe the remark to overwrite the current apache configuration. We prop
 
 `# sudo do-release-upgrade`
 
-Answer "yes" for the download of packages and also confirm the update of the glibc, of course.
+Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this.
 
