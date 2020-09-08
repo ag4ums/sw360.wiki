@@ -2,11 +2,15 @@ We are covering the update for ubuntu here, because that is our main / agreed ba
 
 With the update to Java 11, we upgraded from Ubuntu 16.04 to Ubuntu 18.04, both LTS version. This OS is used for example by the https://github.com/sw360/sw360vagrant project.
 
+### Initial steps
+
+In order to "calibrate the system" just run the update / upgrade cycle once:
+
 `# apt update`
 
 `# apt upgrade`
 
-* keep the currently installed apache version
+There is maybe the remark to overwrite the current apache configuration. We propose to keep the currently installed apache files.
 
 `# sudo do-release-upgrade`
 
