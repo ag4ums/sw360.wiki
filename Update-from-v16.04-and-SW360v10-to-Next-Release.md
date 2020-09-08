@@ -66,3 +66,32 @@ Again, In order to "calibrate the system" you copuld run the update / upgrade cy
 `# apt upgrade`
 
 It will list a large number of packages to be removed and thus it  cleans up the system. But it should be executed at the end, because it would remove the exitsing couchdb installation.
+
+#### From Java 8 to Java 11
+
+First check, what is installed.
+
+`# sudo apt list openjdk* --installed`
+
+Then you could check what is available:
+
+`# sudo apt list openjdk*`
+
+It should be that OpenJDK 8 is installed and both OpenJDK 8 and 11 are available. Then, remove the OpenJDK 8 and install 11:
+
+```
+sudo apt remove openjdk-8-jdk
+sudo apt remove openjdk-8-jre
+sudo apt remove openjdk-8-jdk-headless
+sudo apt remove openjdk-8-jre-headless
+```
+
+check if nothing is installed:
+
+`# sudo apt list openjdk* --installed`
+
+Then install the openjdk-11-jdk
+ 
+
+
+
