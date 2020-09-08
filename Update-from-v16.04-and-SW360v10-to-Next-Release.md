@@ -2,6 +2,16 @@ We are covering the update for ubuntu here, because that is our main / agreed ba
 
 With the update to Java 11, we upgraded from Ubuntu 16.04 to Ubuntu 18.04, both LTS version. This OS is used for example by the https://github.com/sw360/sw360vagrant project.
 
+So the update covers the following:
+
+| orign  | target  |
+|---|---|
+| Ubuntu 16.04 LTS  | Ubuntu 18.04 LTS  |
+| CoucbdDB 1.X (comes with Ubuntu)  | CouchDB 2.X (not with Ubuntu anymore) |
+| Postgresql 9.X (comes with Ubuntu)  | Postgresql 10.X  (comes with Ubuntu)  |
+| OpenJDK 8 (comes with Ubuntu) | openJDK 11 (comes with Ubuntu) |
+
+
 ### Initial steps
 
 In order to "calibrate the system" just run the update / upgrade cycle once:
