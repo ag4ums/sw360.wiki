@@ -28,8 +28,6 @@ There is maybe the remark to overwrite the current apache configuration. We prop
 
 Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this. Some for `sysctl.conf`.
 
-
-
 #### Manual Update of PostgreSQL
 
 For some strange reason, the existing 9.5 will not be upgraded, instead this message comes:
@@ -59,4 +57,12 @@ For some strange reason, the existing 9.5 will not be upgraded, instead this mes
 
 In general, whenever there is functionality you need, consider keeping existing settings fiels.
 
+#### Clean Up
 
+Again, In order to "calibrate the system" just run the update / upgrade cycle once:
+
+`# apt update`
+
+`# apt upgrade`
+
+It will list a large number of packages to be removed and thus it  cleans up the system.
