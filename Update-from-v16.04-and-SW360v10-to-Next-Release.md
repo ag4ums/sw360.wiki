@@ -28,3 +28,22 @@ There is maybe the remark to overwrite the current apache configuration. We prop
 
 Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this. Some for `sysctl.conf`.
 
+#### Manual Update of PostgreSQL
+
+For some strange reason, the existing 9.5 will not be upgraded, instead this message comes:
+
+```
+ Obsolete major version 9.5                                                                                                                                              │
+ │                                                                                                                                                                         │
+ │ The PostgreSQL version 9.5 is obsolete, but the server or client packages are still installed. Please install the latest packages (postgresql-10 and                    │
+ │ postgresql-client-10) and upgrade the existing  clusters with pg_upgradecluster (see manpage).                                                                          │
+ │                                                                                                                                                                         │
+ │ Please be aware that the installation of postgresql-10 will automatically create a default cluster 10/main. If you want to upgrade the 9.5/main cluster, you need to    │
+ │ remove the already existing 10 cluster (pg_dropcluster --stop 10 main, see manpage for details).                                                                        │
+ │                                                                                                                                                                         │
+ │ The old server and client packages are no longer supported. After the existing clusters are upgraded, the postgresql-9.5 and postgresql-client-9.5 packages should be   │
+ │ removed.                                                                                                                                                                │
+ │                                                                                                                                                                         │
+ │ Please see /usr/share/doc/postgresql-common/README.Debian.gz for details.
+```
+
