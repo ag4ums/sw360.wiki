@@ -91,6 +91,8 @@ check if nothing is installed:
 `# sudo apt list openjdk* --installed`
 
 Then install the openjdk-11-jdk
+
+`# sudo apt install openjdk-11-jdk`
  
 
 
