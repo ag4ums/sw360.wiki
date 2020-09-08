@@ -47,6 +47,28 @@ For some strange reason, the existing 9.5 will not be upgraded, instead this mes
  │ Please see /usr/share/doc/postgresql-common/README.Debian.gz for details.
 ```
 
+After installation pls see what is the status:
+
+`sudo apt list postgre* --installed`
+
+It could return something like this:
+
+```
+postgresql/bionic-updates,bionic-security,now 10+190ubuntu0.1 all [installed]
+postgresql-10/bionic-updates,bionic-security,now 10.14-0ubuntu0.18.04.1 amd64 [installed,automatic]
+postgresql-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
+postgresql-client-10/bionic-updates,bionic-security,now 10.14-0ubuntu0.18.04.1 amd64 [installed,automatic]
+postgresql-client-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
+postgresql-client-common/bionic-updates,bionic-security,now 190ubuntu0.1 all [installed,automatic]
+postgresql-common/bionic-updates,bionic-security,now 190ubuntu0.1 all [installed,automatic]
+postgresql-contrib-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
+```
+
+So, remove the postgresql 9.5:
+
+`sudo apt remove postgresql-9.5`
+
+
 #### Keeping More Seetings Files
 
 **apache.conf:** Keep also the mod security conf files that are asked to update during installation
