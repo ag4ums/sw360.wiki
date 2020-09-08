@@ -59,10 +59,10 @@ In general, whenever there is functionality you need, consider keeping existing 
 
 #### Clean Up
 
-Again, In order to "calibrate the system" just run the update / upgrade cycle once:
+Again, In order to "calibrate the system" you copuld run the update / upgrade cycle once:
 
 `# apt update`
 
 `# apt upgrade`
 
-It will list a large number of packages to be removed and thus it  cleans up the system.
+It will list a large number of packages to be removed and thus it  cleans up the system. But it should be executed at the end, because it would remove the exitsing couchdb installation.
