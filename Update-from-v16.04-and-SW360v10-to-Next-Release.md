@@ -28,6 +28,8 @@ There is maybe the remark to overwrite the current apache configuration. We prop
 
 Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this. Some for `sysctl.conf`.
 
+
+
 #### Manual Update of PostgreSQL
 
 For some strange reason, the existing 9.5 will not be upgraded, instead this message comes:
@@ -46,4 +48,15 @@ For some strange reason, the existing 9.5 will not be upgraded, instead this mes
  │                                                                                                                                                                         │
  │ Please see /usr/share/doc/postgresql-common/README.Debian.gz for details.
 ```
+
+#### Keeping More Seetings Files
+
+**apache.conf:** Keep also the mod security conf files that are asked to update during installation
+
+**sshd:** Changes on the ssh / sshd conf files should be kept in case you have setup up dome remote public priovate key login (sually the case for server installation). Otherwise you re locked out maybe.
+
+**Maven:** if you changes maven, for example with your proxy settings, keep it too.
+
+In general, whenever there is functionality you need, consider keeping existing settings fiels.
+
 
