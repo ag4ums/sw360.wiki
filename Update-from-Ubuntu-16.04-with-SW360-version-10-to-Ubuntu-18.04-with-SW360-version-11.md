@@ -10,7 +10,11 @@ In order to "calibrate the system" just run the update / upgrade cycle once:
 
 `# apt upgrade`
 
+### Ubuntu Release Upgrade
+
 There is maybe the remark to overwrite the current apache configuration. We propose to keep the currently installed apache files.
 
 `# sudo do-release-upgrade`
+
+Answer "yes" for the download of packages and also confirm the update of the glibc, of course.
 
