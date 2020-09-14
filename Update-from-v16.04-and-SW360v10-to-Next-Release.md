@@ -96,9 +96,7 @@ postgresql-common/bionic-updates,bionic-security,now 190ubuntu0.1 all [installed
 postgresql-contrib-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
 ```
 
-So, remove the postgresql 9.5:
-
-`sudo apt remove postgresql-9.5`
+So, the postgresql must stay in fact, because the migration tool needs to be executing on a running postgresql 9.5 instance. Just having popstgresql 10 and a database from psotgresqlö 9.5 will not work.
 
 
 #### Keeping More Seetings Files
