@@ -1,5 +1,35 @@
 *work in progress*
 
+## Overview
+
+1. Make a backup
+2. Execute sw360 migration scripts from 19 to 21
+3. save mod_mellon files for apache config, actually, save entire /etc/apache2 folder
+4. do do release upgrade
+5. add openjdk11 update java home, optionally remove openjdk8
+6. add old config file contents to apache2 new config files
+7. update postgresql
+8. migrate postgresql database https://stackoverflow.com/questions/47029055/how-do-i-upgrade-my-postgresql-9-5-to-9. postgresql-10-on-ubuntu-16-04
+9. couchdb update
+10. remove test databases
+11. couchup running
+12. update thrift (uninstall & install the new)
+13. prepare 7.3.3 dbupgrade tool (setup the three config files)
+14. run liferay update utility
+15. add portal-ext.properties to now liferay_install locationf rom old liferay
+16. copy data/document_library
+17. update /etc/ini.d/tomcat with new path
+18. update liferay_install variable
+19. add libtrift for java in deploy https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
+20. add java libraries into deploy from modules of old liferay
+21. store old configuration.ini file inside the web app.
+22. add couchdb-lucene patched (do not take it from old, must be 2.1)
+23. login with setup user
+24. disable e-mail verificatiopn (in user authentication control panel area of instance settings)
+25. Enable jquery and font awesome
+
+## Introduction
+
 We are covering the update for ubuntu here, because that is our main / agreed base system for running sw360. sw360 may run on a varienty of other linux distributions or OSes such as macosx, but in order to avoid problem we agreed on having a reference OS, which are the ubuntu long term releases.
 
 With the update to Java 11, we upgraded from Ubuntu 16.04 to Ubuntu 18.04, both LTS version. This OS is used for example by the https://github.com/sw360/sw360vagrant project.
