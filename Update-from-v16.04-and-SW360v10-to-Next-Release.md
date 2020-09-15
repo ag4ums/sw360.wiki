@@ -121,7 +121,15 @@ The installer will ask a couple of questions:
 2. Admin user: **Warning** The couchdb migration utility does not support authentication! Please do not enter an admin password, but apply it later. You can set the password for CouchDB in `couchdb.properties` and place it centrally in `/etc/sw360`
 3. Migration: yes you need to use `couchup` for migrating the databases
 
+In case you added an admin and need to remove it, try:
+
+`curl -X DELETE http://admin:password@127.0.0.1:5984/_config/admins/admin`
+
+where the two occurrences `admin` is the name of the admin user in the URL, whatever the user was called.
+
 #### Migration of CouchDB Databases
+
+As a preparation: the CouchDB migration works by copying the databases, so the file system needs at least as much free space as the CouchDB databases use.
 
 CouchDB offers a migration utility. It is advised that you remove all test databases as they do not seem to work with the migration utility. Important links are:
 
