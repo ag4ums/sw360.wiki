@@ -44,60 +44,13 @@ So the update covers the following:
 | OpenJDK 8 (comes with Ubuntu) | openJDK 11 (comes with Ubuntu) |
 
 
-### Initial steps
+## Initial steps
 
 In order to "calibrate the system" just run the update / upgrade cycle once:
 
 `# apt update`
 
 `# apt upgrade`
-
-### Ubuntu Release Upgrade
-
-There is maybe the remark to overwrite the current apache configuration. We propose to keep the currently installed apache files.
-
-`# sudo do-release-upgrade`
-
-Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this. Some for `sysctl.conf`.
-
-#### Manual Update of PostgreSQL
-
-For some strange reason, the existing 9.5 will not be upgraded, instead this message comes:
-
-```
- Obsolete major version 9.5                                                                                                                                              │
- │                                                                                                                                                                         │
- │ The PostgreSQL version 9.5 is obsolete, but the server or client packages are still installed. Please install the latest packages (postgresql-10 and                    │
- │ postgresql-client-10) and upgrade the existing  clusters with pg_upgradecluster (see manpage).                                                                          │
- │                                                                                                                                                                         │
- │ Please be aware that the installation of postgresql-10 will automatically create a default cluster 10/main. If you want to upgrade the 9.5/main cluster, you need to    │
- │ remove the already existing 10 cluster (pg_dropcluster --stop 10 main, see manpage for details).                                                                        │
- │                                                                                                                                                                         │
- │ The old server and client packages are no longer supported. After the existing clusters are upgraded, the postgresql-9.5 and postgresql-client-9.5 packages should be   │
- │ removed.                                                                                                                                                                │
- │                                                                                                                                                                         │
- │ Please see /usr/share/doc/postgresql-common/README.Debian.gz for details.
-```
-
-After installation pls see what is the status:
-
-`sudo apt list postgre* --installed`
-
-It could return something like this:
-
-```
-postgresql/bionic-updates,bionic-security,now 10+190ubuntu0.1 all [installed]
-postgresql-10/bionic-updates,bionic-security,now 10.14-0ubuntu0.18.04.1 amd64 [installed,automatic]
-postgresql-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
-postgresql-client-10/bionic-updates,bionic-security,now 10.14-0ubuntu0.18.04.1 amd64 [installed,automatic]
-postgresql-client-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
-postgresql-client-common/bionic-updates,bionic-security,now 190ubuntu0.1 all [installed,automatic]
-postgresql-common/bionic-updates,bionic-security,now 190ubuntu0.1 all [installed,automatic]
-postgresql-contrib-9.5/now 9.5.23-0ubuntu0.16.04.1 amd64 [installed,local]
-```
-
-So, the postgresql must stay in fact, because the migration tool needs to be executing on a running postgresql 9.5 instance. Just having popstgresql 10 and a database from psotgresqlö 9.5 will not work.
-
 
 #### Keeping More Seetings Files
 
@@ -109,15 +62,81 @@ So, the postgresql must stay in fact, because the migration tool needs to be exe
 
 In general, whenever there is functionality you need, consider keeping existing settings fiels.
 
-#### Clean Up
+## Ubuntu Release Upgrade
 
-Again, In order to "calibrate the system" you copuld run the update / upgrade cycle once:
+There is maybe the remark to overwrite the current apache configuration. We propose to keep the currently installed apache files.
 
-`# apt update`
+`# sudo do-release-upgrade`
 
-`# apt upgrade`
+Answer "yes" for the download of packages and also confirm the update of the glibc, of course. Update the `system.conf`(install maintainer's version), depending on if you actually edited this. Some for `sysctl.conf`.
 
-It will list a large number of packages to be removed and thus it  cleans up the system. But it should be executed at the end, because it would remove the exitsing couchdb installation.
+## Migration of PostgreSQL
+
+The existing 9.5 will not be upgraded, instead this message comes: After the release upgrade, you can check again if postgresql is installed:
+
+`sudo apt list postgre* --installed`
+
+Postgresql 9.5 should be the only installed. The old postgresql 9.5 must stay in fact, because the migration tool needs to be executing on a running postgresql 9.5 instance. Just having popstgresql 10 and a database only from psotgresql 9.5 will not work. You can go ahead install postgresql 10:
+
+`sudo apt install postgresql-10`
+
+Then, apply the instruction to update from 9.5 to 10.0 from this page: https://stackoverflow.com/questions/47029055/how-do-i-upgrade-my-postgresql-9-5-to-postgresql-10-on-ubuntu-16-04
+
+```
+# service postgresql stop
+...
+# pg_dropcluster --stop 10 main
+...
+# pg_upgradecluster -m upgrade 9.5 main
+...
+# pg_dropcluster 9.5 main --stop
+...
+# apt-get autoremove --purge postgresql-9.5 
+...
+# service postgresql start
+```
+(note that # means you need to be root or execute with sudo)
+
+## Migration of CouchDB
+
+CouchDB is not part of the Ubuntu package management anymore. Thus, you need to add the Apache CouchDb package repository to install it, first the key for signing:
+
+`curl -L https://couchdb.apache.org/repo/bintray-pubkey.asc | sudo apt-key add -`
+
+The add the repo to the sources:
+
+`echo "deb https://apache.bintray.com/couchdb-deb bionic main" | sudo tee -a /etc/apt/sources.list`
+
+Then, add its contents to the package database by updating apt:
+
+`sudo apt-get update -y`
+
+Ultimately install CouchDB, we tried with 2.1.2 initiall not to make a too far jump from 1.X, later versions may work as well. Note that for upgrading to CouchDB 3.X you would need an upgrade to 2.X first.
+
+`sudo apt-get install -y couchdb=2.1.2~bionic`
+
+The installer will ask a couple of questions:
+
+1. Bind address: for CouchDB and SW360 `127.0.0.1` (localhost) is a good bind address, if you would like to access the server from a remote computer because your sw360 runs as a server in the network, you would need to change accordingly.
+2. Admin user: **Warning** The couchdb migration utility does not support authentication! Please do not enter an admin password, but apply it later. You can set the password for CouchDB in `couchdb.properties` and place it centrally in `/etc/sw360`
+3. Migration: yes you need to use `couchup` for migrating the databases
+
+#### Migration of CouchDB Databases
+
+CouchDB offers a migration utility. It is advised that you remove all test databases as they do not seem to work with the migration utility. Important links are:
+
+* https://docs.couchdb.org/en/2.3.1/install/upgrading.html
+* https://github.com/apache/couchdb/pull/483
+
+For some reason after installation, the `couchup`utility is not part of the path, so execute:
+
+`/opt/couchdb/bin/couchup list`
+
+It lists all DBs found. Then, go ahead with:
+
+
+
+
 
 #### From Java 8 to Java 11
 
