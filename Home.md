@@ -86,7 +86,7 @@ In order to install sw360, you can choose between the following ways:
 ### Special Deployment Guides
 
 * [Migrate from Liferay 6.2 and sw360 4 to Liferay 7.2 and sw360 5](Deploy-Upgrade-to-Liferay-7.2)
-* [Migrate from Liferay 7.2 and sw360 10 to Liferay 7.3 and sw360 11](Deploy-Upgrade-to-Liferay 7.3-and-Java-11)
+* [Migrate from Liferay 7.2 and sw360 10 to Liferay 7.3 and sw360 11](Deploy-Upgrade-to-Liferay-7.3-and-Java-11)
 * [Install sw360 on Windows using vagrant](Deploy-sw360-on-Windows-(with-Vagrant)). some particular notes for the Windows platform.
 * [Install sw360 with Docker](Deploy-Docker)
 * [More Install Information using Docker with sw360chores](https://github.com/sw360/sw360chores) : Please have a look at the sw360chores project itself how to go ahead with the installation. Note that currently (Sept 2020) the docker setup is currently wip and thus does not work out of the box.
