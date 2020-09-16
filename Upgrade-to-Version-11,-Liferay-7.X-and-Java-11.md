@@ -309,7 +309,7 @@ You will need to checkout new Java-11 based version of the SW360, which is eithe
 
 This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same:
 
-`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
+`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
 
 Skipping tests has the reason that usually, the sw360 is tested in the CI and thus, local tests are note necessary, if the code has not been changed locally. Note that the REST API documentation framework is based on building test cases and thus for deploying a version with REST API documentation, tests should be executed:
 
