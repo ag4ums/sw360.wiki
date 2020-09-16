@@ -262,3 +262,18 @@ wget https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift
 mv libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
 ```
 
+The the existing prerequisites needs to be copied from the `osgi/modules` from the old liferay installation:
+
+```
+cp commons-lang-2.4.jar $LIFERAY_HOME/deploy
+cp commons-io-2.6.jar $LIFERAY_HOME/deploy
+cp commons-csv-1.4.jar $LIFERAY_HOME/deploy
+cp commons-collections4-4.1.jar $LIFERAY_HOME/deploy
+cp commons-codec-1.12.jar $LIFERAY_HOME/deploy
+cp commons-logging-1.2.jar $LIFERAY_HOME/deploy
+cp gson-2.8.5.jar $LIFERAY_HOME/deploy
+cp guava-21.0.jar $LIFERAY_HOME/deploy
+cp jackson-annotations-2.9.8.jar $LIFERAY_HOME/deploy
+cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
+cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
+```
