@@ -52,7 +52,7 @@ In order to "calibrate the system" just run the update / upgrade cycle once:
 
 `# sudo apt upgrade`
 
-#### Keeping More Seetings Files
+### Keeping More Seetings Files
 
 **apache.conf:** Keep also the mod security conf files that are asked to update during installation
 
@@ -127,7 +127,7 @@ In case you added an admin and need to remove it, try:
 
 where the two occurrences `admin` is the name of the admin user in the URL, whatever the user was called.
 
-#### Migration of CouchDB Databases
+### Migration of CouchDB Databases
 
 As a preparation: the CouchDB migration works by copying the databases, so the file system needs at least as much free space as the CouchDB databases use.
 
@@ -196,7 +196,7 @@ Download Liferay from this link and unpack it, ideally in the `/opt` directory, 
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
 ` to `LIFERAY_INSTALL=/opt/java-11-openjdk-amd64`.
 
-#### Migration of existing data
+### Migration of existing data
 
 First, you will need to copy the `portal-ext.properties` from the old liferay folder to the new liferay folder (or new `$LIFERAY_HOME`):
 
@@ -220,7 +220,7 @@ Completed Liferay core upgrade process in 96 seconds
 Checking to see if all upgrades have completed... done.
 ```
 
-#### Auto start
+### Auto start
 
 For auto start, you need an according init.d entry. It could be a file like `/etc/init.d/tomcat`. The file could be created if not there already, with the following contents:
 
