@@ -79,7 +79,7 @@ In order to install sw360, you can choose between the following ways:
 * [Install sw360 using Vagrant and Puppet](https://github.com/sw360/sw360vagrant): Please have a look at the sw360vagrant project itself how to go ahead with the installation.
 * [Initial Setup of Liferay 6.2 and sw360](Deploy-Liferay): From the beginning until sw360 version 4
 * [Initial Setup of Liferay 7.2 and sw360](Deploy-Liferay7): From sw360 version 5 onwards and until sw360 version 10
-* [Initial Setup of Liferay 7.3 and sw360](Deploy-Liferay7.3): From new description from sw360 version 11 onwards 
+* [Initial Setup of Liferay 7.3 and sw360](Deploy-Liferay7.3): From sw360 version 11 onwards 
 * [Install sw360 manually with Liferay 7.2](Deploy-Natively): From sw360 version 5 onwards and until sw360 version 10
 * [Install sw360 manually with Liferay 7.3](Deploy-Natively-11): From sw360 version 11 onwards
 
