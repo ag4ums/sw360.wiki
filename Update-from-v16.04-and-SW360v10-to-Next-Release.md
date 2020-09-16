@@ -140,11 +140,25 @@ For some reason after installation, the `couchup`utility is not part of the path
 
 `/opt/couchdb/bin/couchup list`
 
-It lists all DBs found. Then, go ahead with:
+It lists all DBs found. The go ahead with:
 
+`/opt/couchdb/bin/couchup replicate -a`
 
+It should replicate all databases in `/var/lib/couchdb`. Please refer to the couchup documentation, for the subsequent steps. A few remarks from our experience:
 
+1. The rebuold of the couchdb does not work for our test databases. Please refer to the documentation how to do this manually if you like.
+2. The couchup utility crashes for large DB sizes with a time out error. Consider using the timeout option: `/opt/couchdb/bin/couchup replicate -a --timeout==10000` (with almost infinite timeout here)
+3. On very large attachment database sizes (500GB), the couchdb configuration must be changed. We increased almost every related value by factor 10 (timeouts, memory, etc) in `/opt/couchdb/etc/default.ini` and good success with this.
 
+## Update Thrift
+
+For thrift, we need version 0.13. The installation script `scripts/install-thrift.sh`allows for uninstalling old versions:
+
+`sudo ./install-thrift.sh --uninstall`
+
+and then install 
+
+`sudo ./install-thrift.sh`
 
 #### From Java 8 to Java 11
 
