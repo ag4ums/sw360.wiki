@@ -74,20 +74,22 @@ In order to install sw360, you can choose between the following ways:
 
 3. Thrift: for compiling the software you need to install [Apache Thrift](https://github.com/apache/thrift) (a command line tool). We test with version 0.13.
 
-### Deployment Guides
+### General Deployment Guides
 
 * [Install sw360 using Vagrant and Puppet](https://github.com/sw360/sw360vagrant): Please have a look at the sw360vagrant project itself how to go ahead with the installation.
-* [Initial Setup of Liferay and sw360](Deploy-Liferay): From the beginning until sw360 version 4 and Liferay 6.2
-* [Initial Setup of Liferay and sw360](Deploy-Liferay7): From sw360 version 5 onwards and Liferay 7 until sw360 version 10
-* [Initial Setup of Liferay and sw360](Deploy-Liferay7.3): The new description from sw360 version 11 onwards and Liferay 7.3
+* [Initial Setup of Liferay 6.2 and sw360](Deploy-Liferay): From the beginning until sw360 version 4
+* [Initial Setup of Liferay 7.2 and sw360](Deploy-Liferay7): From sw360 version 5 onwards and until sw360 version 10
+* [Initial Setup of Liferay 7.3 and sw360](Deploy-Liferay7.3): FThe new description from sw360 version 11 onwards and 
+* [Install sw360 manually with Liferay 7.2](Deploy-Natively): From sw360 version 5 onwards and until sw360 version 10
+* [Install sw360 manually with Liferay 7.3](Deploy-Natively-11): From sw360 version 11 onwards
 
 ### Special Deployment Guides
 
-* [Migrate from Liferay 6  and sw360 4 to Liferay 7 and sw360 5](Deploy-Upgrade-to-Liferay-7.2)
+* [Migrate from Liferay 6.2 and sw360 4 to Liferay 7.2 and sw360 5](Deploy-Upgrade-to-Liferay-7.2)
+* [Migrate from Liferay 7.2 and sw360 10 to Liferay 7.3 and sw360 11](Deploy-Upgrade-to-Liferay 7.3-and-Java-11)
 * [Install sw360 on Windows using vagrant](Deploy-sw360-on-Windows-(with-Vagrant)). some particular notes for the Windows platform.
-* [Install sw360 manually](Deploy-Natively)
 * [Install sw360 with Docker](Deploy-Docker)
-* [More Install Information using Docker](https://github.com/sw360/sw360chores): Please have a look at the sw360chores project itself how to go ahead with the installation.
+* [More Install Information using Docker with sw360chores](https://github.com/sw360/sw360chores) : Please have a look at the sw360chores project itself how to go ahead with the installation. Note that currently (Sept 2020) the docker setup is currently wip and thus does not work out of the box.
 
 ### General Topcis
 
