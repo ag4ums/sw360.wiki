@@ -194,7 +194,7 @@ Skipping tests has the reason that usually, the sw360 is tested in the CI and th
 
 ```
 # cd rest
-# mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/
+# mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/
 ```
 
 ## Final Steps in Liferay
