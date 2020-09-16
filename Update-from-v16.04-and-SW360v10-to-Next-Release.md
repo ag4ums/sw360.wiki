@@ -277,3 +277,14 @@ cp jackson-annotations-2.9.8.jar $LIFERAY_HOME/deploy
 cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
 cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 ```
+
+## Install Couchdb Lucene
+
+SW360 uses for searching the contents of the couchdb databases a lucene-based server named couchdb-lucene. The main thing is that it requires pathing for the use in the normal SW3360 setups. The reason for the patch is that the developers presume that couchdb-lucene runs as the only component in the application server, while in the sw360 setup, there is a setup in which couchdb-lucene runs along with other components in the same application container.
+
+Start with downloading the couchdb-lucene and rename the archive so the resulting URL path element will be `couchdb-lucene`:
+
+`wget https://github.com/rnewson/couchdb-lucene/archive/v2.1.0.tar.gz ./couchdb-lucene.tar.gz`
+
+Now, for CouchDB 2.X the hook for integration of a search component has chaned compared to CouchDB 1.X. Accordingly, the old couchdb-lucene component must be replaced with the latest version.
+
