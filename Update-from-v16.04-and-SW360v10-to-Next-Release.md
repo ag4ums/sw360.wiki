@@ -196,4 +196,19 @@ Download Liferay from this link and unpack it, ideally in the `/opt` directory, 
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
 ` to `LIFERAY_INSTALL=/opt/java-11-openjdk-amd64`.
 
- 
+#### Migration of existing data
+
+First, you will need to copy the `portal-ext.properties` from the old liferay folder to the new liferay folder (or new `$LIFERAY_HOME`):
+
+`cp /$old-liferay/portal-ext.properties $LIFERAY/portal-ext.properties
+
+For a version upgrade from Liferay CE 7.2 to Liferay 7.3, migration scripts must be applied, they are located in `$LIFERAY_HOME/
+tools/portal-tools-db-upgrade-client`. From there the following files needs to be adapted:
+
+* `app-server.properties`: most likely uncomment tomcat, because we re using liferay with tomcat.
+* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`
+* `portal-upgrade-ext.properties`: just the liferay home, you can leave it as it is
+
+If everything is done (and the postgresql migration took place), execute:
+
+``
