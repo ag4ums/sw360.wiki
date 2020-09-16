@@ -206,9 +206,49 @@ For a version upgrade from Liferay CE 7.2 to Liferay 7.3, migration scripts must
 tools/portal-tools-db-upgrade-client`. From there the following files needs to be adapted:
 
 * `app-server.properties`: most likely uncomment tomcat, because we re using liferay with tomcat.
-* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`
+* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`, or it is stored in `portal-ext.properties` right where the JDBC driver is selected.
 * `portal-upgrade-ext.properties`: just the liferay home, you can leave it as it is
 
 If everything is done (and the postgresql migration took place), execute:
 
-``
+`./db_upgrade.sh`
+
+It should return a battery of `INFO` log level messages end with:
+
+```
+Completed Liferay core upgrade process in 96 seconds
+Checking to see if all upgrades have completed... done.
+```
+
+#### Auto start
+
+For auto start, you need an according init.d entry. It could be a file like `/etc/init.d/tomcat`. The file could be created if not there already, with the following contents:
+
+```
+#!/bin/bash
+
+### BEGIN INIT INFO
+# Provides:        tomcat7
+# Required-Start:  $network
+# Required-Stop:   $network
+# Default-Start:   2 3 4 5
+# Default-Stop:    0 1 6
+# Short-Description: Start/Stop Tomcat server
+### END INIT INFO
+
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+
+start() {
+ su -l siemagrant -c /opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/bin/startup.sh
+}
+
+stop() {
+ su -l siemagrant -c /opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/bin/shutdown.sh
+}
+
+case $1 in
+  start|stop) $1;;
+  restart) stop; start;;
+  *) echo "Run as $0 <start|stop|restart>"; exit 1;;
+esac
+```
