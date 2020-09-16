@@ -323,6 +323,10 @@ mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/lifera
 
 ## Final Steps in Liferay
 
-Liferay CE 7.3 bring some changes that still require manually applied settings to the running liferay server. Thus, you could start the liferay server or just restart the entire machine.
+Liferay CE 7.3 bring some changes that still require manually applied settings to the running liferay server. Thus, you could start the liferay server or just restart the entire machine. The following two things need to be adaptedin liferay after successful startup in order to get the migration done:
+
+1. The automatic verification of e-mail adresses maybe be needed to be switched off, because it kicks in also for existing users. This can be done in "Control Panerl" -> "Instance Settings" -> "User Authentication" -> ""
+
+2. The JavaScript components jquery and fontawesone (that come with liferay) must be manually enabled now. For this got into "Control Panel" -> "System Settings" -> "3rd Party SW". and from then select the two JavaScript components from the left and enable them accordingly.
 
 
