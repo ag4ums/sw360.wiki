@@ -257,5 +257,8 @@ esac
 
 For old installations, libtrfit is not there (which causes an error at container startup), it should be downloaded and deployed:
 
-`wget https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar`
+```
+wget https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
+mv libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
+```
 
