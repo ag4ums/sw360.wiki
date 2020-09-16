@@ -146,18 +146,18 @@ https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13
 If you have downloaded every thing, copy them to the `deploy` folder of your liferay installation:
 
 ```
-cp libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
-cp commons-lang-2.4.jar $LIFERAY_HOME/deploy
-cp commons-io-2.6.jar $LIFERAY_HOME/deploy
-cp commons-csv-1.4.jar $LIFERAY_HOME/deploy
-cp commons-collections4-4.1.jar $LIFERAY_HOME/deploy
-cp commons-codec-1.12.jar $LIFERAY_HOME/deploy
-cp commons-logging-1.2.jar $LIFERAY_HOME/deploy
-cp gson-2.8.5.jar $LIFERAY_HOME/deploy
-cp guava-21.0.jar $LIFERAY_HOME/deploy
-cp jackson-annotations-2.9.8.jar $LIFERAY_HOME/deploy
-cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
-cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
+# cp libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
+# cp commons-lang-2.4.jar $LIFERAY_HOME/deploy
+# cp commons-io-2.6.jar $LIFERAY_HOME/deploy
+# cp commons-csv-1.4.jar $LIFERAY_HOME/deploy
+# cp commons-collections4-4.1.jar $LIFERAY_HOME/deploy
+# cp commons-codec-1.12.jar $LIFERAY_HOME/deploy
+# cp commons-logging-1.2.jar $LIFERAY_HOME/deploy
+# cp gson-2.8.5.jar $LIFERAY_HOME/deploy
+# cp guava-21.0.jar $LIFERAY_HOME/deploy
+# cp jackson-annotations-2.9.8.jar $LIFERAY_HOME/deploy
+# cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
+# cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 ```
 
 ## Install Couchdb Lucene
@@ -166,7 +166,7 @@ SW360 uses for searching the contents of the couchdb databases a lucene-based se
 
 Start with downloading the couchdb-lucene and rename the archive so the resulting URL path element will be `couchdb-lucene`:
 
-`wget https://github.com/rnewson/couchdb-lucene/archive/v2.1.0.tar.gz ./couchdb-lucene.tar.gz`
+`# wget https://github.com/rnewson/couchdb-lucene/archive/v2.1.0.tar.gz ./couchdb-lucene.tar.gz`
 
 Please refer to the script in sw360vagrant how to apply the patch to couchdb-lucene:
 
@@ -186,13 +186,13 @@ You will need to checkout new Java-11 based version of the SW360, which is eithe
 
 This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same directory:
 
-`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
+`# mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
 
 Skipping tests has the reason that usually, the sw360 is tested in the CI and thus, local tests are note necessary, if the code has not been changed locally. Note that the REST API documentation framework is based on building test cases and thus for deploying a version with REST API documentation, tests should be executed:
 
 ```
-cd rest
-mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/
+# cd rest
+# mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/
 ```
 
 ## Final Steps in Liferay
