@@ -52,19 +52,19 @@ For using the sw360 as a user, please see the following basic workflows:
 For the deployment of the SW360, it is about deploying a Liferay server application. Please understand, that apart from trying sw360 for a short while, for deployments of SW360 in your organisation you will need knowledge about how to deploy Java server applications. Regardless of the deployment approach the following main elements need to be considered:
 
 * A [Liferay Community Edition bundeled with Tomcat](https://www.liferay.com/de/downloads-community).
-* Install CouchDB (this is where SW360 stores all the source code, SPDX files and metadata), depending on your platform, there are a number of ways to use CouchDB. Note that if you want to have searches, CouchDB Lucene will not likely work with CouchDB 2.0.
-* For productive deployments, you do not want to go with the (Hypersonic) DB bundled with Tomcat, but install some normal DB server. We use PostgreSQL.
+* Install CouchDB (this is where SW360 stores all the source code, SPDX files and metadata), depending on your platform, there are a number of ways to use CouchDB. Currently, we tested with CouchDB 2.1.2, other versions of CouchDB may work as well.
+* For productive deployments, you do not want to go with the (Hypersonic) DB bundled with Tomcat, but install some normal DB server. We use PostgreSQL. The relation DB server is used by Liferay and should be thus compatible to it.
 * For searches, consider CouchDB Lucene [CouchDb Lucene](https://github.com/rnewson/couchdb-lucene/archive/v1.0.2.tar.gz).
-* There is a number of additional "prerequisites" for SW360, more detailedly [in the Vagrant deployment setup](https://github.com/sw360/sw360vagrant/blob/master/download-packages.sh).
+* There is a number of additional "prerequisites" for SW360, more detailed [in the Vagrant deployment setup](https://github.com/sw360/sw360vagrant/blob/master/download-packages.sh).
 
 In order to install sw360, you can choose between the following ways:
 
 * Use the Vagrant-based installation. Please refer to the [sw360 vagrant project](https://github.com/sw360/sw360vagrant) and the included Readme file. Basic prerequisites are
   * VirtualBox
-  * Vagrant
+  * Vagrant and some vagrant plugins
   * Presumeably a git client
 * You could install the sw360portal project natively on the machine. This will require more work in order to install the prerequisites. The above mentioned vagrant project documents very precisely what to do in order to install the sw360portal.
-* Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend)
+* Checkout the docker suite [sw360chores](https://github.com/sw360/sw360chores) and generate a pre-built container where you can deploy the `*.war` files of sw360portal (both frontend and backend). **Important** this is work in progress now and likely not working out of the box.
 
 ### Frequently Experienced Problems
 
@@ -72,17 +72,22 @@ In order to install sw360, you can choose between the following ways:
 
 2. Currently, you need Java 11, we test it with OpenJDK. Newer or older versions may work, but currently, reports tell that for example Java 8 does not work.
 
-3. Thrift: for compiling the software you need to install [Apache Thrift](https://github.com/apache/thrift) (a command line tool). We test with version 0.13. Version 0.12 used to work as well and is for example the version of choice for macosx platforms (because it is available on homebrew), it is unclear if it still works. 
+3. Thrift: for compiling the software you need to install [Apache Thrift](https://github.com/apache/thrift) (a command line tool). We test with version 0.13.
 
 ### Deployment Guides
 
-* [Install sw360 with Docker](Deploy-Docker)
-* [More Install Information using Docker](https://github.com/sw360/sw360chores): Please have a look at the sw360chores project itself how to go ahead with the installation.
 * [Install sw360 using Vagrant and Puppet](https://github.com/sw360/sw360vagrant): Please have a look at the sw360vagrant project itself how to go ahead with the installation.
+* [Initial Setup of Liferay and sw360](Deploy-Liferay): From the beginning until sw360 version 4 and Liferay 6.2
+* [Initial Setup of Liferay and sw360](Deploy-Liferay7): From sw360 version 5 onwards and Liferay 7 until sw360 version 10
+* [Initial Setup of Liferay and sw360](Deploy-Liferay7.3): The new description from sw360 version 11 onwards and Liferay 7.3
+
+### Special Deployment Guides
+
+* [Migrate from Liferay 6  and sw360 4 to Liferay 7 and sw360 5](Deploy-Upgrade-to-Liferay-7.2)
 * [Install sw360 on Windows using vagrant](Deploy-sw360-on-Windows-(with-Vagrant)). some particular notes for the Windows platform.
 * [Install sw360 manually](Deploy-Natively)
-* [Initial Setup of Liferay and sw360](Deploy-Liferay): The classic description until sw360 version 4 and Luferay 6.2
-* [Initial Setup of Liferay and sw360](Deploy-Liferay7): The new description from sw360 version 5 onwards and Liferay 7 
+* [Install sw360 with Docker](Deploy-Docker)
+* [More Install Information using Docker](https://github.com/sw360/sw360chores): Please have a look at the sw360chores project itself how to go ahead with the installation.
 
 ### General Topcis
 
@@ -92,11 +97,10 @@ In order to install sw360, you can choose between the following ways:
 * [Deployment Requirements](Deploy-Requirements)
 * [Secure Deployment Notes](Deploy-Secure-Deployment)
 
-### Special
+### Special Topics
 
 After installing sw360 more topics may include:
 
-1. [Migrate from Liferay 6  and sw360 4 to Liferay 7 and sw360 5](Deploy-Upgrade-to-Liferay-7.2)
 1. [Special Coverage of Country Codes](Deploy-configuration-country-codes), when countries are displayed, then it uses country codes in the DB 
 1. [How to export data and import it to a new instance](Deploy-Export-and-Import)
 1. [How to migrate an existing sw360portal to a new instance](Deploy-Migrating-to-a-new-Server)
