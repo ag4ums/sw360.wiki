@@ -89,36 +89,6 @@ Download Liferay from this link and unpack it, ideally in the `/opt` directory, 
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
 ` to `LIFERAY_INSTALL=/opt/liferay-ce-portal-7.3.3-ga4.
 
-### Migration of existing database
-
-First, you will need to copy the `portal-ext.properties` from the old liferay folder to the new liferay folder (or new `$LIFERAY_HOME`):
-
-`cp /$old-liferay/portal-ext.properties $LIFERAY/portal-ext.properties
-
-For a version upgrade from Liferay CE 7.2 to Liferay 7.3, migration scripts must be applied, they are located in `$LIFERAY_HOME/
-tools/portal-tools-db-upgrade-client`. From there the following files needs to be adapted:
-
-* `app-server.properties`: most likely uncomment tomcat, because we re using liferay with tomcat.
-* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`, or it is stored in `portal-ext.properties` right where the JDBC driver is selected.
-* `portal-upgrade-ext.properties`: just the liferay home, you can leave it as it is
-
-If everything is done (and the postgresql migration took place), execute:
-
-`./db_upgrade.sh`
-
-It should return a battery of `INFO` log level messages end with:
-
-```
-Completed Liferay core upgrade process in 96 seconds
-Checking to see if all upgrades have completed... done.
-```
-
-### More Migration
-
-The liferay migration covers apparently only the database, but not the files in the `$LIFERAY_HOME/data` folder. It would have been nicer, if that would have been covered too. Instead these must be copied manually. In fact, for the migration, it is advised to copy only the `/old-liferay/data/document_library` to the new location. Something like (different pwd ...):
-
-`cp -r _attic/liferay-portal-7.2.1-ga2/data/document_library/ liferay-ce-portal-7.3.3-ga4/data/`
-
 ### Auto Start
 
 For auto start, you need an according init.d entry. It could be a file like `/etc/init.d/tomcat`. The file could be created if not there already, with the following contents:
@@ -160,16 +130,18 @@ When you have downloaded the liferay distribution, Tomcat is likely configured w
 
 ## Install Prerequisites
 
-For old installations, libtrfit is not there (which causes an error at container startup), it should be downloaded and deployed:
+There are some install libraries to be downloaded and installed as OSGi modules. You can check the download script from the sw360vaghrant project for list of URLs that help you.
+
+https://github.com/sw360/sw360vagrant/blob/master/download-packages.sh
+
+An URL for libtrift is:
+
+https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
+
+If you have downloaded every thing, copy them to the `deploy` folder of your liferay installation:
 
 ```
-wget https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
-mv libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
-```
-
-The the existing prerequisites needs to be copied from the `osgi/modules` from the old liferay installation:
-
-```
+cp libthrift-0.13.0.jar $LIFEARY_HOME/deploy/
 cp commons-lang-2.4.jar $LIFERAY_HOME/deploy
 cp commons-io-2.6.jar $LIFERAY_HOME/deploy
 cp commons-csv-1.4.jar $LIFERAY_HOME/deploy
@@ -185,7 +157,7 @@ cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 
 ## Install Couchdb Lucene
 
-SW360 uses for searching the contents of the couchdb databases a lucene-based server named couchdb-lucene. The main thing is that it requires pathing for the use in the normal SW3360 setups. The reason for the patch is that the developers presume that couchdb-lucene runs as the only component in the application server, while in the sw360 setup, there is a setup in which couchdb-lucene runs along with other components in the same application container.
+SW360 uses for searching the contents of the couchdb databases a lucene-based server named couchdb-lucene. The main issue here is that it requires a patch for the use in the normal SW3360 setups. The reason for the patch is that the developers presume that couchdb-lucene runs as the only component in the application server, while in the sw360 setup, there is a setup in which couchdb-lucene runs along with other components in the same application container.
 
 Start with downloading the couchdb-lucene and rename the archive so the resulting URL path element will be `couchdb-lucene`:
 
@@ -201,15 +173,13 @@ Please note that the patching issue is well known in the project and it is uncle
 * https://github.com/rnewson/couchdb-lucene/pull/162
 * https://github.com/rnewson/couchdb-lucene/pull/152
 
-Now, for CouchDB 2.X the hook for integration of a search component has chaned compared to CouchDB 1.X. Accordingly, the old couchdb-lucene component must be replaced with the latest version.
-
 ## Deploy New SW360
 
-You will need to checkout new Java-11 based version of the SW360, which is either tagged version 11 or some few commits before that. Then build in the sw360 project root using:
+You will need to checkout new Java-11 based version of the SW360, which is either tagged version 11 (or later) or some few commits before that. Then build in the sw360 project root using:
 
 `mvn clean install -DskipTests`
 
-This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same:
+This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same directory:
 
 `mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
 
@@ -222,9 +192,7 @@ mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/lifera
 
 ## Final Steps in Liferay
 
-Liferay CE 7.3 bring some changes that still require manually applied settings to the running liferay server. Thus, you could start the liferay server or just restart the entire machine. The following two things need to be adaptedin liferay after successful startup in order to get the migration done:
+Liferay CE 7.3 will need to have some manual steps applied in order to complete the setup. Unfortunately, these cannot be automated (if you know how, please let us know). For earlier versions of Liferay, please refer to the main wiki page. For Liferay CE 7.3.3 please continue here:
 
-1. The automatic verification of e-mail adresses maybe be needed to be switched off, because it kicks in also for existing users. This can be done in "Control Panerl" -> "Instance Settings" -> "User Authentication" -> ""
-
-2. The JavaScript components jquery and fontawesone (that come with liferay) must be manually enabled now. For this got into "Control Panel" -> "System Settings" -> "Thrid Party". and from then select the two JavaScript components from the left and enable them accordingly.
+https://github.com/eclipse/sw360/wiki/Deploy-Liferay7.3
 
