@@ -67,7 +67,8 @@ For thrift, we need version 0.13. The installation script in `scripts/install-th
 
 In case there is thrift in the package management of the OS you re running on, just make sure, you have version 0.13
 
-## From OpenJDK 8 to 
+## OpenJDK 11 
+
 First check, what is installed.
 
 `# sudo apt list openjdk* --installed`
@@ -127,6 +128,10 @@ Te user `siemagrant` is used in the sw360vagrant project. it is the username of 
 ### Adjust Memory
 
 When you have downloaded the liferay distribution, Tomcat is likely configured with very basic memory settings. For trying sw360, the standard memory settings are OK. But of course, the memory settings in `$LIFERAY_HOME/tomcat-X.0.XX/bin/setenv.sh` should be adapted again.
+
+### PostgreSQL instead of Hypersonic
+
+Liferay CE comes with the hypersonic database. Just for making a long-term setup in the berginning, we are advising to use postgresql from the start. The settings for postgrsql can be found in `portal-ext.properties`. Please do not forget to create the user and the database in the database server first. 
 
 ## Install Prerequisites
 
