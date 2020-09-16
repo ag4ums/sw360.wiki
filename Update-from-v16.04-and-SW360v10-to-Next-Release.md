@@ -48,9 +48,9 @@ So the update covers the following:
 
 In order to "calibrate the system" just run the update / upgrade cycle once:
 
-`# apt update`
+`# sudo apt update`
 
-`# apt upgrade`
+`# sudo apt upgrade`
 
 #### Keeping More Seetings Files
 
@@ -160,7 +160,7 @@ and then install
 
 `sudo ./install-thrift.sh`
 
-#### From Java 8 to Java 11
+## From OpenJDK 8 to OpenJDK 11
 
 First check, what is installed.
 
@@ -183,10 +183,17 @@ check if nothing is installed:
 
 `# sudo apt list openjdk* --installed`
 
-Then install the openjdk-11-jdk
+Then install the openjdk-11-jdk:
 
 `# sudo apt install openjdk-11-jdk`
+
+Then the `$JAVA_HOME` needs to be updated. Please check for your installation how to set the `$JAVA_HOME` correctly.
+
+## Updating Liferay
+
+Download Liferay from this link and unpack it, ideally in the `/opt` directory, so resulting path would look like `liferay-ce-portal-7.3.3-ga4`.
+
+Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
+` to `LIFERAY_INSTALL=/opt/java-11-openjdk-amd64`.
+
  
-
-
-
