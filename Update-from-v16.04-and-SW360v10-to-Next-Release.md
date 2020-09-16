@@ -255,6 +255,10 @@ esac
 
 Te user `siemagrant` is used in the sw360vagrant project. it is the username of the user where the liefray / sw360 server should run under. In the ideal case, it is unprivileged user.
 
+### Adjust Memory
+
+When you have downloaded the liferay distribution, Tomcat is likely configured with very basic memory settings. For trying sw360, the standard memory settings are OK. But of course, the memory settings in `$LIFERAY_HOME/tomcat-X.0.XX/bin/setenv.sh` should be adapted again.
+
 ## Install Prerequisites
 
 For old installations, libtrfit is not there (which causes an error at container startup), it should be downloaded and deployed:
@@ -300,7 +304,7 @@ Please note that the patching issue is well known in the project and it is uncle
 
 Now, for CouchDB 2.X the hook for integration of a search component has chaned compared to CouchDB 1.X. Accordingly, the old couchdb-lucene component must be replaced with the latest version.
 
-## Final SW360
+## Deploy New SW360
 
 You will need to checkout new Java-11 based version of the SW360, which is either tagged version 11 or some few commits before that. Then build in the sw360 project root using:
 
