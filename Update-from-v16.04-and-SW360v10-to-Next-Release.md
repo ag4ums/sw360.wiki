@@ -252,3 +252,10 @@ case $1 in
   *) echo "Run as $0 <start|stop|restart>"; exit 1;;
 esac
 ```
+
+## Install Prerequisites
+
+For old installations, libtrfit is not there (which causes an error at container startup), it should be downloaded and deployed:
+
+`wget https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar`
+
