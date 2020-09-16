@@ -250,7 +250,7 @@ case $1 in
 esac
 ```
 
-Te user `siemagrant` is used in the sw360vagrant project. it is the username of the user where the liefray / sw360 server should run under. In the ideal case, it is unprivileged user.
+Te user `siemagrant` is used in the sw360vagrant project. it is the username of the user where the liefray / sw360 server runs under in vagrant. Regardless how the user is named, it is important that liferay runs under an unprivileged user (for security reasons).
 
 ### Adjust Memory
 
