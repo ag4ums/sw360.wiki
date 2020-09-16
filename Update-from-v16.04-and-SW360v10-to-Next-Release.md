@@ -1,32 +1,6 @@
 *work in progress*
 
-## Overview
 
-1. Make a backup
-2. Execute sw360 migration scripts from 19 to 21
-3. save mod_mellon files for apache config, actually, save entire /etc/apache2 folder
-4. do do release upgrade
-5. add openjdk11 update java home, optionally remove openjdk8
-6. add old config file contents to apache2 new config files
-7. update postgresql
-8. migrate postgresql database https://stackoverflow.com/questions/47029055/how-do-i-upgrade-my-postgresql-9-5-to-9. postgresql-10-on-ubuntu-16-04
-9. couchdb update
-10. remove test databases
-11. couchup running
-12. update thrift (uninstall & install the new)
-13. prepare 7.3.3 dbupgrade tool (setup the three config files)
-14. run liferay update utility
-15. add portal-ext.properties to now liferay_install locationf rom old liferay
-16. copy data/document_library
-17. update /etc/ini.d/tomcat with new path
-18. update liferay_install variable
-19. add libtrift for java in deploy https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
-20. add java libraries into deploy from modules of old liferay
-21. store old configuration.ini file inside the web app.
-22. add couchdb-lucene patched (do not take it from old, must be 2.1)
-23. login with setup user
-24. disable e-mail verificatiopn (in user authentication control panel area of instance settings)
-25. Enable jquery and font awesome
 
 ## Introduction
 
@@ -43,6 +17,44 @@ So the update covers the following:
 | Postgresql 9.X (comes with Ubuntu)  | Postgresql 10.X  (comes with Ubuntu)  |
 | OpenJDK 8 (comes with Ubuntu) | openJDK 11 (comes with Ubuntu) |
 
+## Overview
+
+The upgrade consists of quite some tasks, as an overview:
+
+1. Make a backup
+  * best is a full disk backup.
+  * at least, Backup your apache (or Web server) config
+2. Execute sw360 migration scripts
+  * have a look at https://github.com/eclipse/sw360/tree/master/scripts/migrations for details
+3. Linux release upgrade
+5. Java 11 update
+  * install openjdk 11
+  * correct java home environment variable  
+6. update postgresql in case it is required to update
+  * and migrate postgresql database https://stackoverflow.com/questions/47029055/how-do-i-upgrade-my-postgresql-9-5-to-9. postgresql-10-on-ubuntu-16-04
+7. Install CouchDB 2.X
+  * we tested with release 2.1.2
+  * use couchup migration utility to migrate from 1.X databases
+8. update thrift (uninstall & install the new) to 0.13
+9. Update to liferay ce 7.3.3
+  * prepare the upgrade utility with your existing setup
+  * run liferay update utility when coming from liferay ce 7.2
+10. add your existing `portal-ext.properties` to now liferay_install location
+11. copy from old liferay installatiomn the `data/document_library` to the new liferay
+12. update /etc/ini.d/tomcat with path of new liferay
+13. update `$liferay_install` variable
+14. add Java prerequisites to OSGi container
+  * new libtrift for java in deploy https://repo1.maven.org/maven2/org/apache/thrift/libthrift/0.13.0/libthrift-0.13.0.jar
+  * add existing java libraries into deploy from `osgimodules` of old liferay
+15. Update couchdb-lucene
+  * download version 2.1
+  * patch it
+  * take over custom settings from `configuration.ini`to new couchdb-lucene
+16. Deploy new version of sw360
+17. Adjust Liferay
+  * login with setup user
+  * disable new e-mail verificatiopn (in user authentication control panel area of instance settings)
+  * enable jquery and font awesome
 
 ## Initial steps
 
