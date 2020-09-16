@@ -253,6 +253,8 @@ case $1 in
 esac
 ```
 
+Te user `siemagrant` is used in the sw360vagrant project. it is the username of the user where the liefray / sw360 server should run under. In the ideal case, it is unprivileged user.
+
 ## Install Prerequisites
 
 For old installations, libtrfit is not there (which causes an error at container startup), it should be downloaded and deployed:
@@ -286,5 +288,37 @@ Start with downloading the couchdb-lucene and rename the archive so the resultin
 
 `wget https://github.com/rnewson/couchdb-lucene/archive/v2.1.0.tar.gz ./couchdb-lucene.tar.gz`
 
+Please refer to the script in sw360vagrant how to apply the patch to couchdb-lucene:
+
+https://github.com/sw360/sw360vagrant/blob/master/shared/scripts/install-lucene.sh
+
+Please note that the patching issue is well known in the project and it is unclear why it is not merged:
+
+* https://github.com/rnewson/couchdb-lucene/issues/161 "allow context-root other than "/" when running in servlet container"
+* https://github.com/rnewson/couchdb-lucene/pull/162
+* https://github.com/rnewson/couchdb-lucene/pull/152
+
 Now, for CouchDB 2.X the hook for integration of a search component has chaned compared to CouchDB 1.X. Accordingly, the old couchdb-lucene component must be replaced with the latest version.
+
+## Final SW360
+
+You will need to checkout new Java-11 based version of the SW360, which is either tagged version 11 or some few commits before that. Then build in the sw360 project root using:
+
+`mvn clean install -DskipTests`
+
+This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same:
+
+`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.2.1-ga2/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -DskipTests`
+
+Skipping tests has the reason that usually, the sw360 is tested in the CI and thus, local tests are note necessary, if the code has not been changed locally. Note that the REST API documentation framework is based on building test cases and thus for deploying a version with REST API documentation, tests should be executed:
+
+```
+cd rest
+mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.2.1-ga2/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/
+```
+
+## Final Steps in Liferay
+
+Liferay CE 7.3 bring some changes that still require manually applied settings to the running liferay server. Thus, you could start the liferay server or just restart the entire machine.
+
 
