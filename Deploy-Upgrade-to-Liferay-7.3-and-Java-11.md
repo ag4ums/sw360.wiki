@@ -178,14 +178,14 @@ Then install the openjdk-11-jdk:
 
 `# sudo apt install openjdk-11-jdk`
 
-Then the `$JAVA_HOME` needs to be updated. Please check for your installation how to set the `$JAVA_HOME` correctly.
+Then the `$JAVA_HOME` needs to be updated, most likely it is defined in `/etc/environment`. Please check for your installation how to set the `$JAVA_HOME` correctly.
 
 ## Updating Liferay
 
 Download Liferay from this link and unpack it, ideally in the `/opt` directory, so resulting path would look like `liferay-ce-portal-7.3.3-ga4`.
 
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
-` to `LIFERAY_INSTALL=/opt/java-11-openjdk-amd64`.
+` to `LIFERAY_INSTALL=/opt/liferay-ce-portal-7.3.3-ga4`.
 
 ### Migration of existing database
 
