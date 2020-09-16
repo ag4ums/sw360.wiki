@@ -309,13 +309,13 @@ You will need to checkout new Java-11 based version of the SW360, which is eithe
 
 This will install new artfacts, such as lib-datahandler in your maven repostiory. Then apply in the same:
 
-`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.2.1-ga2/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -DskipTests`
+`mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -DskipTests`
 
 Skipping tests has the reason that usually, the sw360 is tested in the CI and thus, local tests are note necessary, if the code has not been changed locally. Note that the REST API documentation framework is based on building test cases and thus for deploying a version with REST API documentation, tests should be executed:
 
 ```
 cd rest
-mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.2.1-ga2/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.2.1-ga2/tomcat-9.0.17/webapps/
+mvn clean package -P deploy -Dbase.deploy.dir=. -Dliferay.deploy.dir=/opt/liferay-portal-7.3.3-ga4/deploy/ -Dbackend.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/ -Drest.deploy.dir=/opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/webapps/
 ```
 
 ## Final Steps in Liferay
@@ -324,6 +324,6 @@ Liferay CE 7.3 bring some changes that still require manually applied settings t
 
 1. The automatic verification of e-mail adresses maybe be needed to be switched off, because it kicks in also for existing users. This can be done in "Control Panerl" -> "Instance Settings" -> "User Authentication" -> ""
 
-2. The JavaScript components jquery and fontawesone (that come with liferay) must be manually enabled now. For this got into "Control Panel" -> "System Settings" -> "3rd Party SW". and from then select the two JavaScript components from the left and enable them accordingly.
+2. The JavaScript components jquery and fontawesone (that come with liferay) must be manually enabled now. For this got into "Control Panel" -> "System Settings" -> "Thrid Party". and from then select the two JavaScript components from the left and enable them accordingly.
 
 
