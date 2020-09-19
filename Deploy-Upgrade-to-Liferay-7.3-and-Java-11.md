@@ -182,7 +182,11 @@ Then the `$JAVA_HOME` needs to be updated, most likely it is defined in `/etc/en
 
 ## Updating Liferay
 
-Download Liferay from this link and unpack it, ideally in the `/opt` directory, so resulting path would look like `liferay-ce-portal-7.3.3-ga4`.
+Download Liferay from this link
+
+https://sourceforge.net/projects/lportal/files/Liferay%20Portal/7.3.3%20GA4/liferay-ce-portal-tomcat-7.3.3-ga4-20200701015330959.tar.gz
+
+and unpack it, ideally in the `/opt` directory, so resulting path would look like `liferay-ce-portal-7.3.3-ga4`.
 
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
 ` to `LIFERAY_INSTALL=/opt/liferay-ce-portal-7.3.3-ga4`.
