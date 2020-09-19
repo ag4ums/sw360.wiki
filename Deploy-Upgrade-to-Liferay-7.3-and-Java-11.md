@@ -201,7 +201,7 @@ For a version upgrade from Liferay CE 7.2 to Liferay 7.3, migration scripts must
 tools/portal-tools-db-upgrade-client`. From there the following files needs to be adapted:
 
 * `app-server.properties`: most likely uncomment tomcat, because we re using liferay with tomcat.
-* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`, or it is stored in `portal-ext.properties` right where the JDBC driver is selected.
+* `portal-upgrade-database.properties`: uncomment postgresql section and add database user, default from installation is `liferay/liferay`, or it is stored in `portal-ext.properties` right where the JDBC driver is selected. Please note that your `portal-ext.properties` file in `$LIFERAY_INSTALL`can have the following line `include-and-override=/etc/sw360/portal-ext.properties`. In this case, consider the `portal-ext.properties`at that location.
 * `portal-upgrade-ext.properties`: just the liferay home, you can leave it as it is
 
 If everything is done (and the postgresql migration took place), execute:
