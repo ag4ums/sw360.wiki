@@ -240,11 +240,11 @@ For auto start, you need an according init.d entry. It could be a file like `/et
 PATH=/sbin:/bin:/usr/sbin:/usr/bin
 
 start() {
- su -l siemagrant -c /opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/bin/startup.sh
+ su -l siemagrant -c /opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/bin/startup.sh
 }
 
 stop() {
- su -l siemagrant -c /opt/liferay-portal-7.3.3-ga4/tomcat-9.0.33/bin/shutdown.sh
+ su -l siemagrant -c /opt/liferay-ce-portal-7.3.3-ga4/tomcat-9.0.33/bin/shutdown.sh
 }
 
 case $1 in
