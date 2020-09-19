@@ -81,7 +81,7 @@ And install OpenJDK 11
 
 `# sudo apt install openjdk-11-jdk`
 
-Then the `$JAVA_HOME` needs to be updated, most likely in `/etc/environment`. Please check for your installation how to set the `$JAVA_HOME` correctly.
+Then the `$JAVA_HOME` needs to be updated, most likely in `/etc/environment`. Please check for your installation how to set the `$JAVA_HOME` correctly (most likely: `JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64`).
 
 ## Liferay CE 7.3.3
 
