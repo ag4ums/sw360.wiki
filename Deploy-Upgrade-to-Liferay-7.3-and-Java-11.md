@@ -191,11 +191,13 @@ and unpack it, ideally in the `/opt` directory, so resulting path would look lik
 Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFERAY_INSTALL=/opt/liferay-portal-7.2.0-ga1/
 ` to `LIFERAY_INSTALL=/opt/liferay-ce-portal-7.3.3-ga4`.
 
-### Migration of existing database
-
 First, you will need to copy the `portal-ext.properties` from the old liferay folder to the new liferay folder (or new `$LIFERAY_HOME`):
 
 `cp /$old-liferay/portal-ext.properties $LIFERAY/portal-ext.properties
+
+
+### Migration of existing database
+
 
 For a version upgrade from Liferay CE 7.2 to Liferay 7.3, migration scripts must be applied, they are located in `$LIFERAY_HOME/
 tools/portal-tools-db-upgrade-client`. From there the following files needs to be adapted:
