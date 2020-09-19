@@ -193,7 +193,7 @@ Then, you need to update the `$LIFERAY_INSTALL` in `/etc/environment` from `LIFE
 
 First, you will need to copy the `portal-ext.properties` from the old liferay folder to the new liferay folder (or new `$LIFERAY_HOME`):
 
-`cp /$old-liferay/portal-ext.properties $LIFERAY/portal-ext.properties`
+`# cp /$old-liferay/portal-ext.properties $LIFERAY_INSTALL/portal-ext.properties`
 
 ### Migration of existing database
 
@@ -206,7 +206,7 @@ tools/portal-tools-db-upgrade-client`. From there the following files needs to b
 
 If everything is done (and the postgresql migration took place), execute:
 
-`./db_upgrade.sh`
+`# ./db_upgrade.sh`
 
 It should return a battery of `INFO` log level messages end with:
 
@@ -219,7 +219,7 @@ Checking to see if all upgrades have completed... done.
 
 The liferay migration covers apparently only the database, but not the files in the `$LIFERAY_HOME/data` folder. It would have been nicer, if that would have been covered too. Instead these must be copied manually. In fact, for the migration, it is advised to copy only the `/old-liferay/data/document_library` to the new location. Something like (different pwd ...):
 
-`cp -r _attic/liferay-portal-7.2.1-ga2/data/document_library/ liferay-ce-portal-7.3.3-ga4/data/`
+`# cp -r _attic/liferay-portal-7.2.1-ga2/data/document_library/ liferay-ce-portal-7.3.3-ga4/data/`
 
 ### Auto Start
 
