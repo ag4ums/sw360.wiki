@@ -332,4 +332,6 @@ Liferay CE 7.3 bring some changes that still require manually applied settings t
 
 2. The JavaScript components jquery and fontawesone (that come with liferay) must be manually enabled now. For this got into "Control Panel" -> "System Settings" -> "Thrid Party". and from then select the two JavaScript components from the left and enable them accordingly.
 
+## Known Issues
 
+Right after updating, the sw360 will not show up data at all, but sometimes nothing or "portlet unavailable". The problem is the re-indexing of the DB and the search index which takes a while. You can trigger reindexing in the systems. A lazy way is call all (main) views so the database stumbles accross it and starts the indexing tasks (see job view in the couchdb admin interface of Futon). The sam eis for searches, the first searches will fail and the lucene will do some internal updates. leaving the system working for some time and follow the log will help. Could take 30 minutes.
