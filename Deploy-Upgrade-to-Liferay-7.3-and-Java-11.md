@@ -334,4 +334,10 @@ Liferay CE 7.3 bring some changes that still require manually applied settings t
 
 ## Known Issues
 
+### Database Availability Right after Update
+
 Right after updating, the sw360 will not show up data at all, but sometimes nothing or "portlet unavailable". The problem is the re-indexing of the DB and the search index which takes a while. You can trigger reindexing in the systems. A lazy way is call all (main) views so the database stumbles accross it and starts the indexing tasks (see job view in the couchdb admin interface of Futon). The sam eis for searches, the first searches will fail and the lucene will do some internal updates. leaving the system working for some time and follow the log will help. Could take 30 minutes.
+
+### E-Mail Verification Trap
+
+Liferay has automatically enabled password verification for all accounts right after migration - it is a huge pain. What kind of trap thinking is this to enable such feature by default right after migration from an instance where it was not there? In case you have attached the system to an external login solution, but your liferay is not configured to send mails, then it is a trap, because you cannot verify the e-mail address and thus, cannot login. You need to disable the external login solution and use the original initial setup user to login (which is not asked for verification by e-mail) to disable to very unhandy feature (see above). 
