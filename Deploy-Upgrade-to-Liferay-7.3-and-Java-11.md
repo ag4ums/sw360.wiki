@@ -43,15 +43,15 @@ In order to "calibrate the system" just run the update / upgrade cycle once:
 
 `# sudo apt upgrade`
 
-### Keeping More Seetings Files
+### Keeping More Settings Files
 
 **apache.conf:** Keep also the mod security conf files that are asked to update during installation
 
-**sshd:** Changes on the ssh / sshd conf files should be kept in case you have setup up dome remote public priovate key login (sually the case for server installation). Otherwise you re locked out maybe.
+**sshd:** Changes on the ssh / sshd conf files should be kept in case you have setup up dome remote public private key login (usually the case for server installation). Otherwise you re locked out maybe.
 
-**Maven:** if you changes maven, for example with your proxy settings, keep it too.
+**Maven:** if you change Maven, for example with your proxy settings, keep it too.
 
-In general, whenever there is functionality you need, consider keeping existing settings fiels.
+In general, whenever there is functionality you need, consider keeping existing settings files.
 
 ## Ubuntu Release Upgrade
 
@@ -67,7 +67,7 @@ The existing 9.5 will not be upgraded, instead this message comes: After the rel
 
 `sudo apt list postgre* --installed`
 
-Postgresql 9.5 should be the only installed. The old postgresql 9.5 must stay in fact, because the migration tool needs to be executing on a running postgresql 9.5 instance. Just having popstgresql 10 and a database only from psotgresql 9.5 will not work. You can go ahead install postgresql 10:
+Postgresql 9.5 should be the only installed. The old postgresql 9.5 must stay in fact, because the migration tool needs to be executing on a running postgresql 9.5 instance. Just having popstgresql 10 and a database only from postgresql 9.5 will not work. You can go ahead install postgresql 10:
 
 `sudo apt install postgresql-10`
 
