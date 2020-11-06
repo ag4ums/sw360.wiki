@@ -76,6 +76,7 @@ In order to install sw360, you can choose between the following ways:
 
 ### General Deployment Guides
 
+* [Comprehensive blog post on SW360 Installation in Japanese](https://qiita.com/K-Hama/items/1582b4e1bf248025eabb)
 * [Install sw360 using Vagrant and Puppet](https://github.com/sw360/sw360vagrant): Please have a look at the sw360vagrant project itself how to go ahead with the installation.
 * [Initial Setup of Liferay 6.2 and sw360](Deploy-Liferay): From the beginning until sw360 version 4
 * [Initial Setup of Liferay 7.2 and sw360](Deploy-Liferay7): From sw360 version 5 onwards and until sw360 version 10
