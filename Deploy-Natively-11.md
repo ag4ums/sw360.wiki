@@ -164,6 +164,15 @@ If you have downloaded every thing, copy them to the `deploy` folder of your lif
 # cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 ```
 
+if you use PostgreSQL as your database, you need to install  postgres.jar in Liferay. 
+
+```
+# wget https://jdbc.postgresql.org/download/postgresql-42.2.9.jar postgresql-42.2.9.jar
+# cp postgresql-42.2.9.jar $LIFERAY_HOME/tomcat-9.0.33/lib/ext
+```
+
+[Note] In case you use other database with Liferay, you need to set other jar file of corresponding database.
+
 ## Install Couchdb Lucene
 
 SW360 uses for searching the contents of the couchdb databases a lucene-based server named couchdb-lucene. The main issue here is that it requires a patch for the use in the normal SW3360 setups. The reason for the patch is that the developers presume that couchdb-lucene runs as the only component in the application server, while in the sw360 setup, there is a setup in which couchdb-lucene runs along with other components in the same application container.
