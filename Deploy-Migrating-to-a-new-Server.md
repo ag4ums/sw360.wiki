@@ -1,3 +1,5 @@
+_(For Couchdb 1.x and Liferay 6.X only)_
+
 The following scenario:
 
 There is an existing machine with sw360 installed. However, the machine requires a new installation from scratch. The contents of the server A should be moved to a new server B. This article will explain what to do.
