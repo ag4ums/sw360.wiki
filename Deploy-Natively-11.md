@@ -154,14 +154,14 @@ If you have downloaded every thing, copy them to the `deploy` folder of your lif
 # cp commons-lang-2.4.jar $LIFERAY_HOME/deploy
 # cp commons-io-2.6.jar $LIFERAY_HOME/deploy
 # cp commons-csv-1.4.jar $LIFERAY_HOME/deploy
-# cp commons-collections4-4.1.jar $LIFERAY_HOME/deploy
+# cp commons-collections4-4.4.jar $LIFERAY_HOME/deploy
 # cp commons-codec-1.12.jar $LIFERAY_HOME/deploy
 # cp commons-logging-1.2.jar $LIFERAY_HOME/deploy
 # cp gson-2.8.5.jar $LIFERAY_HOME/deploy
 # cp guava-21.0.jar $LIFERAY_HOME/deploy
-# cp jackson-annotations-2.9.8.jar $LIFERAY_HOME/deploy
-# cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
-# cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
+# cp jackson-annotations-2.11.3.jar $LIFERAY_HOME/deploy
+# cp jackson-core-2.11.3.jar $LIFERAY_HOME/deploy
+# cp jackson-databind-2.11.3.jar $LIFERAY_HOME/deploy
 ```
 
 if you use PostgreSQL as your database, you need to install  postgres.jar in Liferay. 
