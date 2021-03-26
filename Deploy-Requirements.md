@@ -63,5 +63,14 @@ Outbound ports for http / https may be required for downloading system updates. 
 
 As for the software, the sw360 can be run on many platforms, even on Windows seven. We have the following reference platform for development:
 
+until 5:
+
 * OpenJDK 8
 * Unbunu 16.04 LTS
+
+after 5:
+
+* openjdk 11
+* ubuntu 18.04 LTS
+
+More information about requirements can be found here: https://github.com/sw360/sw360vagrant/wiki
