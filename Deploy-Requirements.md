@@ -70,6 +70,11 @@ until 5:
 
 after 5:
 
+* openjdk 8
+* ubuntu 18.04 LTS
+
+after 11:
+
 * openjdk 11
 * ubuntu 18.04 LTS
 
