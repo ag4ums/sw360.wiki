@@ -285,7 +285,7 @@ cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
 cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 ```
 
-note that with the [commit](https://github.com/eclipse/sw360/commit/71348b4fffa6e3e5fd761a3f63590a0a60663827) to sw360-12.0.0-M1 you need also another dependecy for apache poi:
+note that with the [commit](https://github.com/eclipse/sw360/commit/71348b4fffa6e3e5fd761a3f63590a0a60663827) to sw360-13.0.0-M1 you need also another dependency for apache poi:
 
 ```
 cp commons-compress-1.20.jar $LIFERAY_HOME/deploy
