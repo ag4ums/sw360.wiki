@@ -285,6 +285,12 @@ cp jackson-core-2.9.8.jar $LIFERAY_HOME/deploy
 cp jackson-databind-2.9.8.jar $LIFERAY_HOME/deploy
 ```
 
+note that with the [commit](https://github.com/eclipse/sw360/commit/71348b4fffa6e3e5fd761a3f63590a0a60663827) to sw360-12.0.0-M1 you need also another dependecy for apache poi:
+
+```
+cp commons-compress-1.20.jar $LIFERAY_HOME/deploy
+```
+
 ## Install Couchdb Lucene
 
 SW360 uses for searching the contents of the couchdb databases a lucene-based server named couchdb-lucene. The main thing is that it requires pathing for the use in the normal SW3360 setups. The reason for the patch is that the developers presume that couchdb-lucene runs as the only component in the application server, while in the sw360 setup, there is a setup in which couchdb-lucene runs along with other components in the same application container.
