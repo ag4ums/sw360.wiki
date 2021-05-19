@@ -14,11 +14,11 @@ The setup admin is the Liferay administrator, which can configure the entire lif
 
 #### SW360 Admin (Liferay Role)
 
-The SW360 admin can change all data and promote users for more access rights, such as promoting a user to role `CLEARING_ADMIN`
+The SW360 admin can change all data and promote users for more access rights, such as promoting a user to role `CLEARING_ADMIN`. This role can change data from other groups, limited by visibility setting of a project.
 
 #### Clearing Admin (Liferay Role)
 
-The clearing admin can change all component and release records and project records of the same group.
+The clearing admin can change all component and release records and project records of the same group. This can be seen as group administrator.
 
 #### Security Admin (Liferay Role)
 
