@@ -81,6 +81,7 @@ In order to install sw360, you can choose between the following ways:
 * [Initial Setup of Liferay 7.3 and sw360](Deploy-Liferay7.3): From sw360 version 11 onwards 
 * [Install sw360 manually with Liferay 7.2](Deploy-Natively): From sw360 version 5 onwards and until sw360 version 10
 * [Install sw360 manually with Liferay 7.3](Deploy-Natively-11): From sw360 version 11 onwards
+* [Generate Documentation (sw360docs) into Artefacts](Deploy-sw360docs): From sw360 version 13.5 onwards
 
 ### Special Deployment Guides
 
