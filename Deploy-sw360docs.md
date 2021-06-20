@@ -1,5 +1,9 @@
 The sw360 is a markdown based documentation part which is available on every sw360 instance at the footer with the link named "SW360 Docs". It provides the documentation about the sw360 application.
 
+[[screenshots/Screenshot 2021-06-20 at 21.40.27.png]]
+
+[[screenshots/Screenshot 2021-06-20 at 21.41.14.png]]
+
 ## Technical Introduction
 
 The format of the documentation is in mkdocs and placed in frontend in the sw360-portlet sub project folder. It is there on the source side. However, when it is built, then the documentation is generated into the resources side.It should be on the portlet project and some path accordingly, but that is technical debt, and right now it is on the resources side. (see https://github.com/eclipse/sw360/issues/1275)
