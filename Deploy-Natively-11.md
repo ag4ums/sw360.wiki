@@ -2,19 +2,21 @@
 
 We are covering the update for ubuntu 18.04 LTS here, because that is our main / agreed base system for running sw360. sw360 may run on a varienty of other linux distributions or OSes such as macosx, but in order to avoid problem we agreed on having a reference OS, which are the ubuntu long term releases. The author of this guide also uses macosx and homebrew which also works fairly well.
 
+Please note that during the time, the dependencies are updated and the version info might change.
+
 ## Overview
 
 The installation consists of quite some tasks, as an overview:
 
 5. Java 11
 6. Postgresql, if we want to use it instead of hypersonic db
-7. CouchDB 2.X
-8. Thrift to 0.13, required
-9. Liferay CE 7.3.3
+7. CouchDB 2.X at the time of starting this guide, but 3.1.X seems to work well
+8. Thrift to 0.13, later updated to 0.14
+9. Liferay CE 7.3.3 and 7.3.4 has been also tested
 10. Adjust `/etc/ini.d/tomcat` with path of new liferay
 13. Adjust `$liferay_install` variable
 14. add Java prerequisites to OSGi container
-15. Install couchdb-lucene
+15. Install couchdb-lucene (2.1)
 16. Deploy new version of sw360
 17. Go ahead with Liferay steps
 
@@ -31,6 +33,8 @@ In order to "calibrate the system" just run the update / upgrade cycle once:
 You can go ahead install postgresql 10:
 
 `sudo apt install postgresql-10`
+
+or whatever package version is suitable here, for example version 12 for ubuntu 20.04. 
 
 The configuration for Liferay will come later.
 
