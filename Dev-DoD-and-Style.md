@@ -10,7 +10,7 @@ The definition of done helps to set a common understanding for solving a ticket.
 # Definition of Done
 
 * File headers in file OK
-  * EPL-1.0 license header
+  * EPL-2.0 license header
   * Or, if the file is too small, configuration file: license note (see code style)
   * Copyright and author
 
