@@ -11,7 +11,7 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 | Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
 | Slack Channel | https://sw360chat.slack.com/ | the main chat spot |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI) | that should bring you in |
-| sw360 / sw360antenna Telco Wednesday | https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ1MzUzNWUtMWQyYy00YWU1LTk2OWMtZjdlNTc4MmEwZDhk%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22001d06a4-acaf-4da8-96d8-9e1d554488fa%22%7d | Every Wednesday 10:00 (am) CET, everybody is welcome! |
+| sw360 / sw360antenna Telco Wednesday | [Community meeting link to join](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmQ1MzUzNWUtMWQyYy00YWU1LTk2OWMtZjdlNTc4MmEwZDhk%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22001d06a4-acaf-4da8-96d8-9e1d554488fa%22%7d) | Every Wednesday 10:00 (am) CET, everybody is welcome! |
 
 
 ### Naming Policies for this Wiki
