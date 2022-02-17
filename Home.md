@@ -9,7 +9,7 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 | Main home page | https://www.eclipse.org/sw360/ | main home page with general info |
 | Project @ Github | https://github.com/eclipse/sw360 | where the music plays |
 | Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
-| Slack Channel | https://sw360chat.slack.com/ | the main chat spot |
+| Slack Channel | https://sw360chat.slack.com/ | the main chat spot, everybody is welcome |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI) | that should bring you in |
 | sw360 / sw360antenna Telco Wednesday <td rowspan="2">new: https://meet.jit.si/sw360-community <br/>backup: https://us04web.zoom.us/j/9381796161</td>  | Every Wednesday 10:00 (am) CET, everybody is welcome! |
 
