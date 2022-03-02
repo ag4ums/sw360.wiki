@@ -11,7 +11,7 @@ For development, please see the [README.md](https://github.com/eclipse/sw360/blo
 | Developer mailing list | sw360-dev@eclipse.org | for developers, discussion about developing |
 | Slack Channel | https://sw360chat.slack.com/ | the main chat spot, everybody is welcome |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/sw360chat/shared_invite/enQtNzg5NDQxMTQyNjA5LThiMjBlNTRmOWI0ZjJhYjc0OTk3ODM4MjBmOGRhMWRmN2QzOGVmMzQwYzAzN2JkMmVkZTI1ZjRhNmJlNTY4ZGI) | that should bring you in |
-| sw360 developer meeting | Official: https://meet.jit.si/sw360-community <br>backup: https://us04web.zoom.us/j/9381796161  | Every Wednesday 10:00 (am) CET, everybody is welcome!
+| sw360 developer meeting | [Meeting Info](sw360-Developer-Meeting) | Everyone is welcome!
 
 
 ### Naming Policies for this Wiki
