@@ -10,6 +10,8 @@
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
 ## Next Agenda ( 2022.03.09 )
+- [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
+- Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
 
 No items yet for next meeting
 
