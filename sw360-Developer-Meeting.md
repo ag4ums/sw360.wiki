@@ -12,6 +12,7 @@
 ## Next Agenda ( 2022.03.09 )
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
 - Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
+- Status of CVE endpoints
 
 ## Meeting Minutes
 
