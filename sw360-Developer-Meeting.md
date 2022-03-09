@@ -13,6 +13,7 @@
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
 - Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
 - Status of CVE endpoints
+- Commiters 101: Merge on master process ( reviewers x timing ) ?
 
 ## Meeting Minutes
 
