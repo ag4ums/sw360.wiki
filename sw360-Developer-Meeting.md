@@ -13,10 +13,11 @@
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
 - Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
 
-No items yet for next meeting
-
 ## Meeting Minutes
 
+### 2022.03.09
+Chair: 
+Meeting Notes: [@Helio](https://github.com/heliocastro)
 
 ### 2022.03.02
 
