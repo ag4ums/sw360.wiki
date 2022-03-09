@@ -12,7 +12,7 @@
 - Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
 - Status of CVE endpoints
 - Commiters 101: Merge on master process ( reviewers x timing ) ?
-- Reduce the amount of ways to install sw360 ?
+- Reduce the amount of ways to deploy sw360 ?
 
 ## Meeting Minutes
 
