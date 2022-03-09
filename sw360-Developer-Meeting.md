@@ -1,5 +1,3 @@
-# sw360 Developer Meeting
-
 * **When**: Every Wednesday
 * **Time**: 
   * 10:00 CET ( Central European Time )
