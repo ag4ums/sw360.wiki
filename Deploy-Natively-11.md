@@ -223,5 +223,5 @@ Skipping tests has the reason that usually, the sw360 is tested in the CI and th
 
 Liferay CE 7.3 will need to have some manual steps applied in order to complete the setup. Unfortunately, these cannot be automated (if you know how, please let us know). For earlier versions of Liferay, please refer to the main wiki page. For Liferay CE 7.3.3 please continue here:
 
-https://github.com/eclipse/sw360/wiki/Deploy-Liferay7.3
+https://github.com/eclipse/ag4ums/wiki/Deploy-Liferay7.3
 
